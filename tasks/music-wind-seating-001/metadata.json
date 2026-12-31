@@ -1,0 +1,121 @@
+{
+  "task_id": "music-wind-seating-001",
+  "status": "pending_evaluation",
+  "review_id": "music-wind-seating-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Locating wind instruments",
+    "abilities": [
+      "1.2.1",
+      "2.2",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "skill": "Spatial localization"
+  },
+  "source": {
+    "platform": "Library of Congress",
+    "id": "gdcwebcasts.201204mus2000",
+    "url": "https://www.loc.gov/item/2024697307/",
+    "title": "The President’s Own United States Marine Band, Concert",
+    "uploader": "Library of Congress",
+    "performance_date": "2020-12-04",
+    "work": "Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto – Vivace, anonymous wind nonet arrangement",
+    "performer": "United States Marine Band",
+    "program": "https://wwws.loc.gov/concerts/pdf/2020-dec-4-5-rehearing-beethoven-program.pdf#page=6",
+    "media_url": "https://tile.loc.gov/storage-services/service/gdc/gdcwebcasts/20/12/04/mu/s2/00/0/201204mus2000/201204mus2000_1280x720_2000.mp4",
+    "original_sha256": null,
+    "source_interval_decoded_f32le_sha256": "d84ca3b9585f2a6ec2e6c9278079b8ff050349e35b40e334733d4c67fff5638b",
+    "hash_scope": "Only the excerpt was decoded. The interval digest covers stereo float32 little-endian interleaved samples before PCM16 conversion, not the entire webcast.",
+    "rights_note": "Credit: Library of Congress. The catalogue flags the webcast as download restricted. For local review only. Check permissions before any redistribution."
+  },
+  "modality": "Audio with still images",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ff96d4290982bc138b6c5d7ef3ea34f6fbd1e25c00bfceafa0f50bf10e0f480d",
+      "bytes": 15360044
+    },
+    {
+      "path": "environment/assets/image1.jpg",
+      "sha256": "b1e2dfb67ed4e904e28412bd71762a73161014452312fe00ca50f5960b472830",
+      "bytes": 135316
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        2960,
+        3040
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 80.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "source_sample_rate_hz": 48000,
+    "segment_lengths_s": [
+      80
+    ],
+    "mono_mix": false,
+    "master_gain": 1,
+    "notes": "Decode the original AAC stereo stream and round to 16-bit PCM. Preserve left and right in source order without downmixing, panning, gain changes or fades. The still is a schematic reconstructed from the frontal view at 3013 s, not a video frame. Seat spacing is approximate.",
+    "stereo_check": {
+      "frames_per_channel": 3840000,
+      "left_right_pearson": 0.1190832,
+      "side_to_mid_db": -1.03909,
+      "peak_absolute_pcm16": 26576,
+      "side_to_mid_definition": "10 log10(sum((L-R)^2) / sum((L+R)^2))",
+      "interpretation": "The channels differ. The seating labels come from the image evidence. Recoverability from the mix alone has not been established."
+    }
+  },
+  "ground_truth_check": {
+    "method": "Match the nine positions in the frontal view to player and instrument close-ups and the concert program. In audience order A–B play oboes, C–D bassoons, E contrabassoon, F–G horns and H–I clarinets. Keep the camera perspective fixed when comparing shots.",
+    "frames": [
+      {
+        "time_s": 3013,
+        "description": "Frontal wide shot. From audience left to right the nine seats are A through I. The contrabassoon is at E. The two horns are at F and G.",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0c37e911a96e61b5d9b87dfb3d9dfb7e85bdfef12855692c6871c44075b2ac2d"
+      },
+      {
+        "time_s": 2973,
+        "description": "Two clarinets. Match their mouthpieces, bells and players to the two seats on the audience right, H and I.",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "082891b1c9b62b0aa7a30a827cd74f0ff6af83a2afa39b5299c040a49ec3b0f6"
+      },
+      {
+        "time_s": 2983,
+        "description": "Oblique view across both oboes toward the horn and clarinet players. Use the frontal shot for left and right.",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "ac3ff74940f0e2161ade9f1e41fbae282fc20ab473f9fd7d5560238705b0f1de"
+      },
+      {
+        "time_s": 3023,
+        "description": "The oboist in seat B and the adjacent bassoonist in seat C. Compare the short double reed and the long curved bocal.",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "91182f33cb2422e56a58a05fd55ac61e97302fedb8db30bf5598aa3556e1d95e"
+      },
+      {
+        "time_s": 3733,
+        "description": "Same seating in the second movement, outside the input interval. Both bassoons (C, D) sit to the audience left of the contrabassoon (E).",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "8b60ee3907ad5cfb079f06734bb76e6cc4ae59711061d7941aec6ca1fbd84102"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Require the exact three pairs for clarinets, bassoons and oboes in that order. Ignore order inside pairs and normalize letter case and surrounding whitespace. No partial credit."
+}

@@ -1,0 +1,189 @@
+{
+  "input_clips": [
+    {
+      "clip": "A",
+      "source_id": "sens3-m12-p2",
+      "source_interval_s": [
+        26.36,
+        29.36
+      ],
+      "input_interval_s": [
+        0,
+        3
+      ],
+      "input_audio_sample_frames": [
+        0,
+        144000
+      ],
+      "pcm_sha256": "de842681faff3a3977484b17289250814fd4f0aec4cdb35fc6838a13ba9c5edf",
+      "source_clip": "F06",
+      "source_wav_sha256": "187b0925542898d55a5a3e31b0a11aba65358102eb7c3a4c3b9a6d053ec68a13",
+      "source_split_group": "sens3-material-12",
+      "processing": {
+        "intermediate_sha256": "a427205b500d46388aa95b2c0a237bd2182e1640453bad6634aa29a053c379d7",
+        "filter": "700 Hz fourth-order Butterworth, zero-phase, 10 ms fades; mono resampled 44100 to 48000 with scipy.signal.resample_poly(160,147), then duplicated.",
+        "gain_db": 60.847,
+        "source_video_start_frame": 1168,
+        "camera_fps": 44,
+        "sensor_start_s": 26.5,
+        "audio_lag_ms": -140,
+        "ir_lag_ms": 30,
+        "audio_speed_r": 0.7056,
+        "video_position_r": 0.9945
+      },
+      "force_trace": "tests/evidence/A/force-trace.csv",
+      "total_bins": 300,
+      "valid_bins": 257,
+      "max_median_shift_100ms": 0.003248,
+      "max_median_shift_1s_subclips": 0.006454
+    },
+    {
+      "clip": "B",
+      "source_id": "sens3-m01-p2",
+      "source_interval_s": [
+        16.33,
+        19.33
+      ],
+      "input_interval_s": [
+        3,
+        6
+      ],
+      "input_audio_sample_frames": [
+        144000,
+        288000
+      ],
+      "pcm_sha256": "c40607d300d172d1cfd59fb2a0ba34ef1dcbcfcda871bee524351cee3c68952f",
+      "source_clip": "F07",
+      "source_wav_sha256": "e4c5fe329f3544c24ef1dda5f9cd020d370c465c13a840781e4c515ec6293c92",
+      "source_split_group": "sens3-material-01",
+      "processing": {
+        "intermediate_sha256": "b4ac1b283ea9385617782ec128cd2274a2fb8ee835b2d8a4409696e50ddfdf99",
+        "filter": "700 Hz fourth-order Butterworth, zero-phase, 10 ms fades; mono resampled 44100 to 48000 with scipy.signal.resample_poly(160,147), then duplicated.",
+        "gain_db": 53.24,
+        "source_video_start_frame": 726,
+        "camera_fps": 44,
+        "sensor_start_s": 16.45,
+        "audio_lag_ms": -120,
+        "ir_lag_ms": 30,
+        "audio_speed_r": 0.7378,
+        "video_position_r": 0.9931
+      },
+      "force_trace": "tests/evidence/B/force-trace.csv",
+      "total_bins": 300,
+      "valid_bins": 285,
+      "max_median_shift_100ms": 0.000546,
+      "max_median_shift_1s_subclips": 0.007974
+    },
+    {
+      "clip": "C",
+      "source_id": "sens3-m30-p2",
+      "source_interval_s": [
+        26.16,
+        29.16
+      ],
+      "input_interval_s": [
+        6,
+        9
+      ],
+      "input_audio_sample_frames": [
+        288000,
+        432000
+      ],
+      "pcm_sha256": "c36d35eb09e81856935da7f4f685d2b474c3596ac926a41028ef88b730312b70",
+      "source_clip": "F08",
+      "source_wav_sha256": "0ba8b38d38df944bcc675ac35e7c6987dfa96fdc9ad6b33ff1bac9ad4998c168",
+      "source_split_group": "sens3-material-30",
+      "processing": {
+        "intermediate_sha256": "fbc94ba58eb4bd8e1988d6ac31ab9979474198c9a49316b522620531b1f66c97",
+        "filter": "700 Hz fourth-order Butterworth, zero-phase, 10 ms fades; mono resampled 44100 to 48000 with scipy.signal.resample_poly(160,147), then duplicated.",
+        "gain_db": 53.617,
+        "source_video_start_frame": 1160,
+        "camera_fps": 44,
+        "sensor_start_s": 26.3,
+        "audio_lag_ms": -140,
+        "ir_lag_ms": 30,
+        "audio_speed_r": 0.608,
+        "video_position_r": 0.9853
+      },
+      "force_trace": "tests/evidence/C/force-trace.csv",
+      "total_bins": 300,
+      "valid_bins": 260,
+      "max_median_shift_100ms": 0.000406,
+      "max_median_shift_1s_subclips": 0.002323
+    },
+    {
+      "clip": "D",
+      "source_id": "sens3-m13-p2",
+      "source_interval_s": [
+        4.06,
+        7.06
+      ],
+      "input_interval_s": [
+        9,
+        12
+      ],
+      "input_audio_sample_frames": [
+        432000,
+        576000
+      ],
+      "pcm_sha256": "49cceff2546e2732134b754d631ed49adaede705d7cff23424f9448c1f14c64c",
+      "source_clip": "F09",
+      "source_wav_sha256": "103688e2602563d4ac608e4181dbb59c306b3fa0b0278e5025234e4f0cd5dd17",
+      "source_split_group": "sens3-material-13",
+      "processing": {
+        "intermediate_sha256": "b5bfdb185209b48ba3c38d9a0aeb0500cb3ee2c012e46dafc70e8f1146f19fcf",
+        "filter": "700 Hz fourth-order Butterworth, zero-phase, 10 ms fades; mono resampled 44100 to 48000 with scipy.signal.resample_poly(160,147), then duplicated.",
+        "gain_db": 63.005,
+        "source_video_start_frame": 183,
+        "camera_fps": 44,
+        "sensor_start_s": 4.2,
+        "audio_lag_ms": -140,
+        "ir_lag_ms": 90,
+        "audio_speed_r": 0.6738,
+        "video_position_r": 0.9842
+      },
+      "force_trace": "tests/evidence/D/force-trace.csv",
+      "total_bins": 300,
+      "valid_bins": 236,
+      "max_median_shift_100ms": 0.002783,
+      "max_median_shift_1s_subclips": 0.002013
+    },
+    {
+      "clip": "E",
+      "source_id": "sens3-m26-p1",
+      "source_interval_s": [
+        22.51,
+        25.51
+      ],
+      "input_interval_s": [
+        12,
+        15
+      ],
+      "input_audio_sample_frames": [
+        576000,
+        720000
+      ],
+      "pcm_sha256": "52e49bc673a2a67440da8bfc975b0aeaf39bface4fb21f04a2e5b694257bc789",
+      "source_clip": "F10",
+      "source_wav_sha256": "95a86d37665398fa769caea29071bcfa70160932748599343fcb29c85834db0e",
+      "source_split_group": "sens3-material-26",
+      "processing": {
+        "intermediate_sha256": "5884ca5e06de244e3eba7b0f06d701d2eabbe703aeae2526f5a7566210913378",
+        "filter": "700 Hz fourth-order Butterworth, zero-phase, 10 ms fades; mono resampled 44100 to 48000 with scipy.signal.resample_poly(160,147), then duplicated.",
+        "gain_db": 59.963,
+        "source_video_start_frame": 1000,
+        "camera_fps": 44,
+        "sensor_start_s": 22.65,
+        "audio_lag_ms": -140,
+        "ir_lag_ms": 20,
+        "audio_speed_r": 0.8606,
+        "video_position_r": 0.9879
+      },
+      "force_trace": "tests/evidence/E/force-trace.csv",
+      "total_bins": 300,
+      "valid_bins": 261,
+      "max_median_shift_100ms": 0.000837,
+      "max_median_shift_1s_subclips": 0.014189
+    }
+  ]
+}

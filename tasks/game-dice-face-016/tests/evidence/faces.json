@@ -1,0 +1,8 @@
+{
+  "source_id": "R02",
+  "initial": 6,
+  "final": 5,
+  "initial_evidence": "tests/evidence/frame-01.jpg",
+  "final_evidence": "tests/evidence/frame-04.jpg",
+  "ordering": "single die"
+}

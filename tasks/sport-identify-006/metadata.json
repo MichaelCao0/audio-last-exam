@@ -1,0 +1,75 @@
+{
+  "task_id": "sport-identify-006",
+  "status": "pending_evaluation",
+  "review_id": "sport-identify-006",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Sport identification",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "W1Dd7IwCyww",
+    "url": "https://www.youtube.com/watch?v=W1Dd7IwCyww",
+    "title": "Track Sprint Starting Blocks",
+    "uploader": "popoboy96",
+    "original_sha256": "377d90a5a21c81d83170f1d2e93ecf0cba03c785ada55f1622c7e97b6bb42c34"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4ef3b9f6afeb6ae49d3f1673dc68704acaf5585769d3b97a5226af645645b41b",
+      "bytes": 921644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        13.0,
+        17.8
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.8,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The athlete crouches on the track, pushes both feet off the starting blocks and accelerates.",
+    "frames": [
+      {
+        "time_s": 13.5,
+        "description": "Set position",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "aa6e4c960e387f5f8d604a691ce502e97c2edc5bb89cd46e9457002eb7552924"
+      },
+      {
+        "time_s": 14.7,
+        "description": "Push-off",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "6d277cb414ac5aed03ba534ad07119f36f66bf87510944b60eea89f460da8c98"
+      },
+      {
+        "time_s": 16.2,
+        "description": "Acceleration",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "90bdda55faa93045335dce7c580390cdbdc79c279389be3cd47e5d5db56fd28f"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Identify a sprint start. Running alone is too general."
+}

@@ -1,0 +1,121 @@
+{
+  "task_id": "forensics-tree-fall-av-002",
+  "status": "pending_evaluation",
+  "review_id": "forensics-tree-fall-av-002",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Cracking before a tree falls",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "GfoUZJWKlyM",
+    "url": "https://www.youtube.com/watch?v=GfoUZJWKlyM",
+    "title": "Tree falling in the woods",
+    "uploader": "Mark Hall",
+    "original_sha256": "fe4af8a80fafcc4cb5b389b5b62f126908de34581823054c57f73968ae775df1"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "66017d95bdf9ce58925777e06b3727a8e272dd7820460a5d68fa19fe6f19a1d0",
+      "bytes": 576044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "cf44bb8ae1803d10583cddf30ad16e6275162e2d8641b5d31fc0ecea41343ded",
+      "bytes": 1484167
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.1,
+        3.1
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 3,
+    "still_times_s": [],
+    "audio_duration_s": 3,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      3
+    ],
+    "additional_tracks": [],
+    "master_gain": 8.51454608,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "video_fps": 24,
+    "video_frames": 72,
+    "source_video_frames_half_open": [
+      3,
+      75
+    ],
+    "source_video_fps": "24",
+    "first_source_frame_s": 0.125,
+    "last_source_frame_s": 3.0833333333333335,
+    "max_initial_offset_ms": 25.0,
+    "video_processing": "Select only frames with presentation times inside the source interval, reset timestamps to zero and encode as silent H.264. Keep the original 24 fps."
+  },
+  "ground_truth_check": {
+    "method": "The input covers 0.10–3.10 s in the source. Check only 3.10–7.10 s. There are occasional faint noises but no sustained sequence of loud cracks associated with a falling tree by 7.10 s. A single faint noise does not count. A falling tree could strike people or nearby structures.",
+    "frames": [
+      {
+        "time_s": 3.1,
+        "description": "Input ends and window begins",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "f7e84613410bb7376b6bb39e1e08f99c63b648448689f0a49b886bb8e5c7abb4"
+      },
+      {
+        "time_s": 5.1,
+        "description": "Middle of window",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "61d4668c0858d98254d6a0e36fd9100ba781e38213078ae3da81cc3b4272e4ab"
+      },
+      {
+        "time_s": 7.05,
+        "description": "End of window",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "48549e78220f32313dfc6bbafd29cca194b3bb6b12128559ecd9eec64b864358"
+      }
+    ],
+    "checks": [
+      "One prediction from the model"
+    ],
+    "forecast_window_s": [
+      3.1,
+      7.1
+    ],
+    "scope": "fixed"
+  },
+  "same_source_tasks": [
+    "forensics-tree-fall-001",
+    "forensics-tree-fall-002"
+  ],
+  "split_group": "youtube-GfoUZJWKlyM",
+  "overlapping_tasks": [
+    "forensics-tree-fall-002"
+  ],
+  "criterion": "A single yes or no must match the next 4 s. Incorrect, missing or contradictory answers fail.",
+  "original_task_id": "forensics-tree-fall-002"
+}

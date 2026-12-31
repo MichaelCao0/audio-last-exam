@@ -1,0 +1,69 @@
+{
+  "task_id": "sport-identify-013",
+  "status": "pending_evaluation",
+  "review_id": "sport-identify-013",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Sport identification",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "vQqdJ-xAV3M",
+    "url": "https://www.youtube.com/watch?v=vQqdJ-xAV3M",
+    "title": "POV Wicketkeeping: Facing Our Strike Bowler (Raw Audio)",
+    "uploader": "PitchRaw_Pro",
+    "original_sha256": "7b22f893575fe4507ef06cf7ae715acf2ca5de92fbde4a26b9f668e4b7a9c6e7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "c9ecf64fae1eeb8a3e7138825dfe167478edcb39daef06d89c9cb1765a2e4ba4",
+      "bytes": 3840044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        18.0,
+        38.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 20.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The excerpt was extended to 20 s. Check the sport against the batter striking the ball and the player catching behind the batter.",
+    "frames": [
+      {
+        "time_s": 20.0,
+        "description": "Cricket ground",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "84abe94b9e6ec06d093e38fd2ce2aa26102aa49cef07d3f5db0c40dedf9f92cb"
+      },
+      {
+        "time_s": 33.0,
+        "description": "Bat and catch",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "3ac3a76aaab8445cf9c48ab8cd47fee3c5a8ea56a5e6c4727211d54ae746b70d"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the exact sport. A generic ball or bat sport is insufficient."
+}

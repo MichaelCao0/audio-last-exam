@@ -1,0 +1,121 @@
+{
+  "task_id": "sport-badminton-contact-002",
+  "status": "pending_evaluation",
+  "review_id": "sport-badminton-contact-002",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Tracking doubles players",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "2.2",
+      "2.3",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Reconstructing actions"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "user-provided",
+    "id": "local-badminton-34600585265",
+    "url": null,
+    "title": "第一人称男双,沉浸式防守、杀球",
+    "uploader": null,
+    "watermark": "花生和沙沙 · bilibili",
+    "original_sha256": "d25047414e584a479da1029a65ccbdf10f5926f1f2887883b7eb85b8ed7fb949"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "fcc1065eb07f3ead6a7c6d500ebbedc9c32bcde1ae6dc5cc5d57810298d47633",
+      "bytes": 998444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.0,
+        5.2
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 5.2,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "source_sample_rate_hz": 44100,
+    "segment_lengths_s": [
+      5.2
+    ],
+    "mono_mix": false,
+    "master_gain": 1,
+    "notes": "Resample the original audio to 48 kHz stereo. Keep samples [0, 249600) per channel, including the serve and the final return. Apply a 20 ms cosine-squared fade-out over the final 960 samples. The excerpt ends before the next opposing hit and speech. No video or stills are supplied."
+  },
+  "ground_truth_check": {
+    "method": "Review the original video frame by frame over [0, 5.2) s. Exclude the opening serve near 0.70 s. The wearer raises the racket without contact around 2.30 s, then makes two overhead returns near 3.63 s and 4.83 s. For each return, track the incoming shuttle, the foreground racket and the outgoing shuttle. Frame times use the original video timestamps, starting at 0.100 s.",
+    "frames": [
+      {
+        "time_s": 0.7,
+        "description": "The camera wearer releases the shuttle for the opening serve. Exclude this stroke.",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "c2e2d9037af9e551b934365d84be4a4bb37523160c3b5160fd01ca3b4670be74"
+      },
+      {
+        "time_s": 2.3,
+        "description": "Racket raised in readiness, with no shuttle contact by the wearer.",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "8d924a9c990b755ddb6867303c3ea14811997c444272d747876ac6ad083ffc5e"
+      },
+      {
+        "time_s": 3.633,
+        "description": "First counted overhead return, with the approaching shuttle beside the racket head.",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "8b0ce9aadf58710785a18f344029c3de90a121fa12a7a43cc8fe62ab80041019"
+      },
+      {
+        "time_s": 3.7,
+        "description": "Follow-through of the first return as the shuttle travels back toward the net.",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "f24fb08f048e705f0a08a6370d9998e265909cbb1ab8e875f5a4a6276a3e9fd2"
+      },
+      {
+        "time_s": 4.833,
+        "description": "Second counted overhead return, with the shuttle at the racket face.",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "2bac53ac3a3ee2bae2b043a0f44afb032a1cdf63f012f4e9c192ebf2ac48b259"
+      },
+      {
+        "time_s": 4.867,
+        "description": "The shuttle separates from the racket on the second return.",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "641d0a5b815f0547e21b8d317ed832f4f146df4f14c0d91e0c588b2d0a38801b"
+      },
+      {
+        "time_s": 4.9,
+        "description": "Follow-through of the same second return.",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "91c7aa25dcd611a66a5e509e56e636eda1707ba4353c461a3e40e9836c8268f8"
+      },
+      {
+        "time_s": 5.367,
+        "description": "Outside the 5.20 s excerpt. The far-side player reaches for the return. This later stroke is excluded.",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "3b4ebbcdc06d58afa094b1439fa4a73f31d5a839a9fa187bf53b855b67a18e56"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Count only post-serve racket contacts by the camera wearer before 5.200 s. Each return counts once. Exclude the serve, preparation, missed swings, other players and nearby courts."
+}

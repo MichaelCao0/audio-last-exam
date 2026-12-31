@@ -1,0 +1,75 @@
+{
+  "task_id": "sport-identify-003",
+  "status": "pending_evaluation",
+  "review_id": "sport-identify-003",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Sport identification",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "kUTzDAu0O48",
+    "url": "https://www.youtube.com/watch?v=kUTzDAu0O48",
+    "title": "Rowing at 60spm",
+    "uploader": "Cameron Buchan",
+    "original_sha256": "331d21531673b388e26d457049285dff0bc58291293e11f92aadb5e8a786e801"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "76ff56cb8f6bd36e18276f19cbd7990f91a93a8f7c34f1e648b1472876ecd198",
+      "bytes": 1536044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        25.0,
+        33.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The athlete holds one oar in each hand. Visible riggers and a sliding seat identify rowing.",
+    "frames": [
+      {
+        "time_s": 26.59,
+        "description": "Rigger",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0b565545de17d4c40e15ccbcc3f2f4ce8ff765f3fd12866c6d5b50f8073d6b45"
+      },
+      {
+        "time_s": 28.12,
+        "description": "One oar in each hand",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "dd6e9d9cf52f95b6bf1a82e0ed0d1c29977ef24cca257e437bf9cc642ecffa0d"
+      },
+      {
+        "time_s": 31.4,
+        "description": "Recovery stroke",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "e32f195d40308c13e69ac1585090c02bc277d61ae07c9fbfb0b1c4e710fc57e8"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Identify the specific sport. General terms such as water sports or paddling are insufficient."
+}

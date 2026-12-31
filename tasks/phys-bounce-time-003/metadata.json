@@ -1,0 +1,137 @@
+{
+  "task_id": "phys-bounce-time-003",
+  "status": "pending_evaluation",
+  "review_id": "phys-bounce-time-003",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Ranking rebound times",
+    "abilities": [
+      "1.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning"
+    ],
+    "skill": "Sequence reconstruction"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "5rYrQHqoCHI",
+    "url": "https://www.youtube.com/watch?v=5rYrQHqoCHI",
+    "title": "Different Bouncing Ball References",
+    "uploader": "Nikki Everett",
+    "original_sha256": "502b1202285cbc31177f8539b010da0d8359862f73cb014d3c74abb87ec4cd7f"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f3c8bb1d4182ce179e6fbd9768f332205ee6e7eafe9039f46ea9e6620e4fa071",
+      "bytes": 253484
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        19.99,
+        20.43
+      ],
+      [
+        14.93,
+        15.37
+      ],
+      [
+        1.14,
+        1.58
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 1.32,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.44,
+      0.44,
+      0.44
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The first two contacts are about 0.92, 0.76 and 1.07 s apart, respectively. Measure only the first rebound of the corresponding ball in each source.",
+    "frames": [
+      {
+        "time_s": 20.19,
+        "description": "A, first impact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "994029fa1f11215ad54995e823bd5e6a90a34a371d9147dfd17cb4e8d2e4ed19"
+      },
+      {
+        "time_s": 21.11,
+        "description": "A, second impact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "c1251c753c8b013260b7fc6092d7bd00e511cc60528f344c69e01e5f63b4e204"
+      },
+      {
+        "time_s": 15.13,
+        "description": "B, first impact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "21217be352a419d7d4ef969504c25dec75bffe3a8272056909d6c14482e84bec"
+      },
+      {
+        "time_s": 15.89,
+        "description": "B, second impact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "ba5c4118b09057137a836b3a8b978afc60b612dc1d2c704ffc87dcd40326c39e"
+      },
+      {
+        "time_s": 1.34,
+        "description": "C, first impact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "1ec92d59564f70ae4b83fa7d03d8b0c5376233965a35378526c68cba5545f65b"
+      },
+      {
+        "time_s": 2.41,
+        "description": "C, second impact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "186db32cc2f2ea52680c67761c41ad4d8d56b58571ea6925c500b61345744ea9"
+      }
+    ],
+    "checks": [
+      "B, A, C in that order"
+    ],
+    "impact_pairs_s": [
+      [
+        20.19,
+        21.11
+      ],
+      [
+        15.13,
+        15.89
+      ],
+      [
+        1.34,
+        2.41
+      ]
+    ]
+  },
+  "overlapping_tasks": [
+    "phys-bounce-time-002"
+  ],
+  "criterion": "The order must match the measured first rebound intervals and include all three labels."
+}

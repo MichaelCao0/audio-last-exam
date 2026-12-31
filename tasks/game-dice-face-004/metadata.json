@@ -1,0 +1,94 @@
+{
+  "task_id": "game-dice-face-004",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-face-004",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Final value of a single die",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "R01",
+    "url": "",
+    "title": "Guess the dice / Video 1.mp4",
+    "uploader": "Contributor-supplied footage",
+    "original_sha256": "8c390578e2ccbeb23cb792172880073f3c9a263232d14031e6b0987b80716db4"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "57d1a58f2898c70b2f7e5ca11e7762bf769a0ff0a6d78302b6386a0c7e65406f",
+      "bytes": 2470124
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        12.865
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 12.865,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      12.865
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.7570901793869003,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "A single die shows 4 before covering and 3 after uncovering. The footage verifies both states. Inference from shaking sounds alone remains exploratory.",
+    "frames": [
+      {
+        "time_s": 1.0,
+        "description": "Close-up before shaking",
+        "source_id": "R01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "7374c29755c89229e78891f3f25fb76da82f73083100b69cc8da1dbd056744fd"
+      },
+      {
+        "time_s": 2.55,
+        "description": "Covering the die",
+        "source_id": "R01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "8d450f7fb3ecda0862f7a771ee8da78c855b0aecf41caa84324b963e83a2751c"
+      },
+      {
+        "time_s": 12.36,
+        "description": "Close-up after uncovering",
+        "source_id": "R01",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "c904a4b03bedf49ef357279007cfe86adefda0d24453bf521e1148c700946081"
+      }
+    ],
+    "checks": [
+      "Final value"
+    ],
+    "record_sha256": "e6113758077534672c810b70ee786b74d8bf74c77a6d95398f2ea69e2ee8d4c1",
+    "label_basis": "Use the original footage supplied by the camera operator. Check the upward faces before covering and after uncovering the dice. The first and last evidence frames are enlarged crops."
+  },
+  "overlapping_tasks": [],
+  "criterion": "Only the exact upward value after uncovering is correct."
+}

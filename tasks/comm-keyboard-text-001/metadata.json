@@ -1,0 +1,77 @@
+{
+  "task_id": "comm-keyboard-text-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-keyboard-text-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Keystroke transcription",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "XN_HwPFPSeE",
+    "url": "https://www.youtube.com/watch?v=XN_HwPFPSeE",
+    "title": "90 wpm - what 90 words per minute typing looks like",
+    "uploader": "Game Dev Circuit",
+    "original_sha256": "7aab7a7cbf297eb62810d53a3e941ef159fab5c905f51a01d7e5752639c8321b"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ca7393e4385dd4c377e17bc5ff2fecf1164b278660e41e4d1952d4300f18880f",
+      "bytes": 430124
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        4.18,
+        6.42
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 2.24,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Compare the text on screen at the start and end of the excerpt. The word actually typed in the source is than.",
+    "frames": [
+      {
+        "time_s": 4.18,
+        "description": "Before typing",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "a57ac05784c972414d485efdf62f57c32b1ef7f40198f3f952d03e2823b7fb2a"
+      },
+      {
+        "time_s": 6.366,
+        "description": "After typing",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "7e6ae6b683448431f6c7db8d443fad027be911a08d7a9be27aec088efd11424c"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Match all words, spellings and their order. Ignore case and excess spaces."
+}

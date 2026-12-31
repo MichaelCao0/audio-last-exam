@@ -1,0 +1,77 @@
+{
+  "task_id": "game-dice-count-001",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-count-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Counting dice in a cup",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "1DZ_b29KAys",
+    "url": "https://www.youtube.com/watch?v=1DZ_b29KAys",
+    "title": "ASMR Dice rolling fun sounds !!!",
+    "uploader": "ASMR Utopian FEET cafe with Sis",
+    "original_sha256": "ce0fe8fe8e2eb8b479cc25b5f71b1a2e02c0980167341d67a81bcb96802ba464"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "c2be01bc87ebb2eb6ccc3b2b2d60af18e0b7d6b7c03bc9a5a50091cb070780c7",
+      "bytes": 1801004
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        211.8,
+        221.18
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 9.38,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The audio stops before the pour. Check the release at 222.4 s and count each die after settling at 224 s. Background speech is audible.",
+    "frames": [
+      {
+        "time_s": 216.0,
+        "description": "Cup shaken",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "f745572194c2854f3d38c10825caf65a050f2f4e95eb6fa0437a71812934eb85"
+      },
+      {
+        "time_s": 222.4,
+        "description": "Dice released",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "23393e4a9e4c45802c376a03825637d5f39154e9a7cb24f02a24ea785317fe9b"
+      },
+      {
+        "time_s": 224.0,
+        "description": "Six dice at rest",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "fd63b56a43f0513a7f325fac344d12ddcff24ddabadf82770ca7e8092163d8ee"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give one exact count. Exclude objects outside the cup."
+}

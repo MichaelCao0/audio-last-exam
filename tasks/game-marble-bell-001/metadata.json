@@ -1,0 +1,84 @@
+{
+  "task_id": "game-marble-bell-001",
+  "status": "pending_evaluation",
+  "review_id": "game-marble-bell-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Track direction",
+    "abilities": [
+      "2.1",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "y4fQwKaSGcY",
+    "url": "https://www.youtube.com/watch?v=y4fQwKaSGcY",
+    "title": "The Most Satisfying Wooden Marble Run",
+    "uploader": "M&H Racing",
+    "original_sha256": "3973c6d64a48cf8f3fb22040931a27b67bc3a1957fad0eabe1d8c8263f3dd69f"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "e2fb4454584664ff3474fc758034c7289c2c8e5d4c7b5cd44fd8926e0b7e7f3c",
+      "bytes": 1228844
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "a8c935f1a240a8e4923721eb491a3881dc28ecfd116b4d2b6539f0c57e269a97",
+      "bytes": 1241689
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        15.0,
+        21.4
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 2.8,
+    "still_times_s": [],
+    "audio_duration_s": 6.4,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The wooden ball travels from right to left in a straight groove. After the hanging bell, the first bend around 19.1 s leads away from the camera. From the ball's perspective this is a right turn. Ignore the later reverse bend.",
+    "frames": [
+      {
+        "time_s": 18.45,
+        "description": "Rolling right to left in the straight groove",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "00a01c3313412deb69b32ea9c1fc50ca86d4724628aa4fb3c5cb21af6aa7da54"
+      },
+      {
+        "time_s": 18.69,
+        "description": "Passing the bell before turning",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "38ce002de1364e293864dfeda7d260ddddeee08fbbab80c3f96cfe035458e986"
+      },
+      {
+        "time_s": 19.62,
+        "description": "First bend leads away from the camera",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "e4d860d814db58bd4204209d8722e3e7f16c582fb4515bf3dc5571a6fa7fa9d2"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Judge only the first turn relative to the incoming direction. Give either left or right."
+}

@@ -1,0 +1,77 @@
+{
+  "task_id": "bio-food-prep-001",
+  "status": "pending_evaluation",
+  "review_id": "bio-food-prep-001",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Ingredient and knife cut",
+    "abilities": [
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "zgUF7l2UG5M",
+    "url": "https://www.youtube.com/watch?v=zgUF7l2UG5M",
+    "title": "How to DICE ONION Like a Ninja | $vegchop | Vegetable Chopping Channel | Satisfying ASMR #SHORTS",
+    "uploader": "Vegetable Chopping Channel",
+    "original_sha256": "f5516471fe9609d91a7deb179b382ae873d4ca2871b6d5845af2720bdacb9e30"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "654ce01693258626f1c999ff94cce3c3cd937d9f51df2db97a3daa1081aeceb1",
+      "bytes": 1536044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        19.9,
+        27.9
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The red onion was cut lengthwise earlier. Crosswise cuts now separate it into small cubes.",
+    "frames": [
+      {
+        "time_s": 20.49,
+        "description": "Onion",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "c02739f9f8dd63cbff3b7071ef6dc63c6a8fe8150715e211c631d44ce0d998ef"
+      },
+      {
+        "time_s": 23.5,
+        "description": "Crosswise cuts",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "4120bcdf5db19b0dbb5e840b536f583662f93c6726d580d27d0e057493b5af8b"
+      },
+      {
+        "time_s": 27.6,
+        "description": "Diced onion",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "f8beda22187bd1674c86cbd702cee293eb485451d8d71529abf65515a6c74c46"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both the ingredient and the final cut must be correct."
+}

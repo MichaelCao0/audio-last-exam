@@ -1,0 +1,174 @@
+{
+  "task_id": "med-infant-cry-002",
+  "status": "pending_evaluation",
+  "review_id": "med-infant-cry-002",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Infant cry classification",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "OSF",
+    "id": "enes1a-3bea45d92cbc",
+    "title": "EnesBabyCries1A",
+    "uploader": "Lockhart et al. (2023)",
+    "url": "https://osf.io/ru7na/",
+    "license": "Redistribution permission not verified",
+    "original_sha256": "3bea45d92cbc3bb1de0ecc996efc93d34bd538c83d34698837ee57943c83eafd",
+    "source_interval_s": [
+      105.0,
+      115.0
+    ],
+    "member": "LC26_M_1_S_S_24042019_2217.wav"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ffb746ad93b8e661edf6f54269ada23a25809fda0889bbf0446061600d1374a6",
+      "bytes": 7680044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        105.0,
+        115.0
+      ],
+      [
+        58.4,
+        68.4
+      ],
+      [
+        51.3,
+        61.3
+      ],
+      [
+        141.5,
+        151.5
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order, relative to each cleaned 1A bout",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 40.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "source_ids_in_playback_order": [
+      "enes1a-3bea45d92cbc",
+      "enes1a-eb0ec3f961cf",
+      "enes1a-9045f63ce747",
+      "enes1a-9cadc511eec1"
+    ],
+    "sequential_sources": [
+      {
+        "platform": "OSF",
+        "id": "enes1a-3bea45d92cbc",
+        "title": "EnesBabyCries1A",
+        "uploader": "Lockhart et al. (2023)",
+        "url": "https://osf.io/ru7na/",
+        "license": "Redistribution permission not verified",
+        "original_sha256": "3bea45d92cbc3bb1de0ecc996efc93d34bd538c83d34698837ee57943c83eafd",
+        "source_interval_s": [
+          105.0,
+          115.0
+        ],
+        "member": "LC26_M_1_S_S_24042019_2217.wav"
+      },
+      {
+        "platform": "OSF",
+        "id": "enes1a-eb0ec3f961cf",
+        "title": "EnesBabyCries1A",
+        "uploader": "Lockhart et al. (2023)",
+        "url": "https://osf.io/ru7na/",
+        "license": "Redistribution permission not verified",
+        "original_sha256": "eb0ec3f961cfb7bcda19e72cbe3a8335fe0d0cebb1cff3e816b828aa51fa4a0c",
+        "source_interval_s": [
+          58.4,
+          68.4
+        ],
+        "member": "LC26_M_1_F_F_25042019_0816.wav"
+      },
+      {
+        "platform": "OSF",
+        "id": "enes1a-9045f63ce747",
+        "title": "EnesBabyCries1A",
+        "uploader": "Lockhart et al. (2023)",
+        "url": "https://osf.io/ru7na/",
+        "license": "Redistribution permission not verified",
+        "original_sha256": "9045f63ce747597fe56c04ded02db1d9b467368a7ba177f861cff930a6b29666",
+        "source_interval_s": [
+          51.3,
+          61.3
+        ],
+        "member": "LC26_M_1_S_S_25042019_1316.wav"
+      },
+      {
+        "platform": "OSF",
+        "id": "enes1a-9cadc511eec1",
+        "title": "EnesBabyCries1A",
+        "uploader": "Lockhart et al. (2023)",
+        "url": "https://osf.io/ru7na/",
+        "license": "Redistribution permission not verified",
+        "original_sha256": "9cadc511eec1b6b86e06e89c3253514c77bcbb5b6818001992e3cf96c4ce284d",
+        "source_interval_s": [
+          141.5,
+          151.5
+        ],
+        "member": "LC26_M_1_F_F_25042019_1216.wav"
+      }
+    ],
+    "source_sample_rate_hz": 22050,
+    "segment_gains": [
+      1.2585335588676712,
+      0.8065278250094541,
+      0.8266950941500227,
+      1.1977217548221255
+    ],
+    "source_pcm_sha256": [
+      "310add2976901f97b5f5fbe58310cc2726c0aa1a3cfcf4d47f14bc5793fe04e3",
+      "d7a1786944cff7462f62c1d3b949d4afce112e7a8adadba6c0d87621ea5dbc19",
+      "7e91347358a48e242794c78c9566eb76dc48e36a09d009d87085c4910a4730d4",
+      "891664e1664fb77151f9d5bf6dbfe0ac01626ba1da7ee103d11c54b119eb84e5"
+    ],
+    "steps": "Resample each mono excerpt with scipy.signal.resample_poly (320/147). Set a target RMS of -21 dBFS with a peak cap of 0.89, apply 240-sample linear fades at each end, round to signed 16-bit PCM, duplicate the channel and concatenate without gaps."
+  },
+  "ground_truth_check": {
+    "method": "Match each file_seq_S in the OSF table to its 1A recording. Use only episodes with identical, single-valued cause_parents and cause_stop codes. Map F to A, S to B and I to C. Score the last three episodes in playback order.",
+    "label_basis": "Caregiver observations and the action that stopped crying are proxies for the recorded cause. The audio may not uniquely determine the label.",
+    "frames": [],
+    "record": "tests/evidence/labels.json",
+    "record_sha256": "210c43317938855c8fe3b8bf514f4da1b7e49e84092b0263b1152818d65fce01",
+    "checks": [
+      "Reference label given in the prompt",
+      "Three ordered query labels, including any repeats"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Match all three query labels in order as a single string. Ignore case and surrounding whitespace. No partial credit.",
+  "original_task_id": "daily-infant-cry-002"
+}

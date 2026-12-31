@@ -1,0 +1,77 @@
+{
+  "task_id": "phys-bounce-count-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-bounce-count-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Bounce prediction",
+    "abilities": [
+      "2.3"
+    ],
+    "ability_names": [
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "A6I3JI4vJv0",
+    "url": "https://www.youtube.com/watch?v=A6I3JI4vJv0",
+    "title": "Animation Reference: Bouncing ball - ping pong",
+    "uploader": "katluk",
+    "original_sha256": "720bdd1f9233da9075dbb86ab6e345740baba804c3dc0be878661c6e05e155e7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "e079075bb8a66e1ddd685403aa7096eb871b020fdedbdad8a074271377dc2c89",
+      "bytes": 40364
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.32,
+        0.53
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.21,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Impact peaks occur at 0.43, 0.73, 1.015, 1.275, 1.525, 1.755, 1.975, 2.18 and 2.37 s in the source. The window ends at 2.43 s. The tenth impact occurs at 2.55 s.",
+    "frames": [
+      {
+        "time_s": 0.43,
+        "description": "First impact",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "f9bc941b2fcc13b41956de938a2779f01dd90d1c9cf1d46afcd0a2ca78ae0b8a"
+      },
+      {
+        "time_s": 2.37,
+        "description": "Ninth impact",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "39285221d866bff187ffb9f47a6a0bf5cf4d7edf04b95c64eeaf4a89b6b7aca1"
+      },
+      {
+        "time_s": 2.55,
+        "description": "Next impact outside the window",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "ac681f3f5706465f802209319a8227b956efe717f8b6eacddce492d5d664570d"
+      }
+    ]
+  },
+  "overlapping_tasks": [
+    "phys-bounce-time-001"
+  ],
+  "criterion": "The count must include the first impact and match the exact total within the window."
+}

@@ -1,0 +1,137 @@
+{
+  "options": {
+    "A": "A city road alongside a lake",
+    "B": "An urban garden beside an ornamental fountain",
+    "C": "A settlement beside a stand of trees",
+    "D": "A drainage culvert beside a busy road",
+    "E": "A small marina by a motorboat launch",
+    "F": "A home in a city neighborhood",
+    "G": "A lakeside terrace at a busy cafe",
+    "H": "A coastal wetland channel alongside a bay trail"
+  },
+  "episodes": [
+    {
+      "clip": 1,
+      "label": "C",
+      "setting": "A settlement beside a stand of trees",
+      "site": "Tuntorp, Brastad, Sweden",
+      "source_id": "commons-105267911",
+      "source_description": "Lightning and start of raining over Tuntorp, Brastad, Lysekil Municipality, Sweden. Lightning at normal speed and slowed down to 0.04 times normal speed. Audio recorded at the same time.",
+      "coordinates_if_provided": [
+        {
+          "lat": 58.3841,
+          "lon": 11.473671,
+          "primary": true,
+          "globe": "earth"
+        }
+      ],
+      "location_evidence": "The creator confirms that the sound was recorded with the video. The selected interval shows the rain before a later slow-motion replay of the lightning.",
+      "source_interval_s": [
+        21,
+        29
+      ],
+      "input_interval_s": [
+        0,
+        8
+      ],
+      "crop_xywh": [
+        384,
+        0,
+        992,
+        558
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-1.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.7574389,
+        "gain_db": 12.030857
+      },
+      "archive_clip_id": "R06"
+    },
+    {
+      "clip": 2,
+      "label": "H",
+      "setting": "A coastal wetland channel alongside a bay trail",
+      "site": "Near the Padilla Bay Shore Trail, USA",
+      "source_id": "commons-75836042",
+      "source_description": "A flock of birds fly over a slough near the Padilla Bay Shore Trail in Washington state. Additional birds rest on a pier. Video taken in the mid-afternoon.",
+      "coordinates_if_provided": [
+        {
+          "lat": 48.4596,
+          "lon": -122.4735,
+          "primary": true,
+          "globe": "earth"
+        }
+      ],
+      "location_evidence": "The source description identifies a channel near the Padilla Bay Shore Trail. The source also includes coordinates and a panoramic view.",
+      "source_interval_s": [
+        12,
+        20
+      ],
+      "input_interval_s": [
+        8,
+        16
+      ],
+      "crop_xywh": [
+        220,
+        0,
+        448,
+        252
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-2.jpg",
+      "audio": {
+        "original_channels": 1,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 20.893248
+      },
+      "archive_clip_id": "R07"
+    },
+    {
+      "clip": 3,
+      "label": "F",
+      "setting": "A home in a city neighborhood",
+      "site": "A home in Ljubljana, Slovenia",
+      "source_id": "commons-121919960",
+      "source_description": "2022-06-03 LJUBLJANA Doma zanimivi oblaki",
+      "coordinates_if_provided": [],
+      "location_evidence": "The title includes \"Ljubljana\" and \"Doma\" (at home). The original framing is preserved throughout. The exact address is unknown.",
+      "source_interval_s": [
+        13,
+        21
+      ],
+      "input_interval_s": [
+        16,
+        24
+      ],
+      "crop_xywh": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-3.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.2766583,
+        "gain_db": 16.886829
+      },
+      "archive_clip_id": "02-1"
+    }
+  ],
+  "scope": "Source labels establish the actual settings. The cropped stimuli may not uniquely identify the location."
+}

@@ -1,0 +1,102 @@
+{
+  "task_id": "bio-food-prep-006",
+  "status": "pending_evaluation",
+  "review_id": "bio-food-prep-006",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Matching chopping sounds to ingredients",
+    "abilities": [
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "mnJewFAksAQ",
+    "url": "https://www.youtube.com/watch?v=mnJewFAksAQ",
+    "title": "Sharp Japanese Knife Cutting Vegetables: ASMR (No Talking)",
+    "uploader": "Ryan Dean Dexton",
+    "original_sha256": "1b8e30fef6c633819091e77ea4fb783c19786bb2a034193b0be11131d8ca1230"
+  },
+  "modality": "Audio with still images",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "8cf89282b387abfcd2ebf1d168557d617954545392f10c4b796e98a750a5cb5d",
+      "bytes": 2234924
+    },
+    {
+      "path": "environment/assets/image1.jpg",
+      "sha256": "f68bd942e0f7541130454f1513b3d48a46f70ddd466334b4a37816b933874762",
+      "bytes": 24844
+    },
+    {
+      "path": "environment/assets/image2.jpg",
+      "sha256": "3ef34c1fb87b455d2eec20d4e76a16e28f6341670ad5439a904dc8b20280ba93",
+      "bytes": 23141
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        101.12,
+        106.94
+      ],
+      [
+        186.93,
+        192.75
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [
+      181.5,
+      111.23
+    ],
+    "audio_duration_s": 11.64,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      5.82,
+      5.82
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "A covers 101.12–106.94 s and shows a green pepper under the knife. B covers 186.93–192.75 s and shows a carrot. The two stills come from different moments.",
+    "frames": [
+      {
+        "time_s": 103.06,
+        "description": "A, cutting a green pepper",
+        "source_id": "mnJewFAksAQ",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "6137bb9c4acf422937da6a4b658af89024b152a4395c281e512bf39f8d1b79f4"
+      },
+      {
+        "time_s": 189.38,
+        "description": "B, cutting a carrot",
+        "source_id": "mnJewFAksAQ",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "e71c5d7883c95d299f5fc1dc392fef3a950b25c5ca50055625eb3240d147c5ca"
+      }
+    ],
+    "checks": [
+      "A is image 2 or green pepper",
+      "B is image 1 or carrot"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both matches must be correct and in order. Use image labels or specific ingredient names."
+}

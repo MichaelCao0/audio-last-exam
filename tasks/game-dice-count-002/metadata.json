@@ -1,0 +1,67 @@
+{
+  "task_id": "game-dice-count-002",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-count-002",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Counting dice in a cup",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "R03",
+    "url": null,
+    "title": "Standard six-sided dice · Take 3",
+    "uploader": null,
+    "original_sha256": "fc1de347d98976b8502d720acfd6b98280ec378e6a86a48e8d31f1827f17d32a"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "b622f36a597fe84509c0b9262130248c1ffe9ed520811e0a9aca883e1e772e4e",
+      "bytes": 821804
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        3.0,
+        7.28
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.28,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The supplied footage shows ordinary six-sided dice. Count each die after the container is uncovered.",
+    "frames": [
+      {
+        "time_s": 10.99,
+        "description": "Count after uncovering",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "c72059efa12c56a0d05851721f246530db73000e9000f8ca90ab4f680483e106"
+      }
+    ]
+  },
+  "overlapping_tasks": [
+    "game-dice-face-014"
+  ],
+  "criterion": "The count must be exact."
+}

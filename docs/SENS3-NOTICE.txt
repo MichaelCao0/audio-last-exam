@@ -1,0 +1,7 @@
+Source: Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar (2024). SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations, dataset v1. 4TU.ResearchData.
+https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1
+CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+Changes: excerpts, high-pass filtering, gain adjustment, fades and anonymized filenames. Noncommercial use with attribution.
+Harbor adaptation: 48 kHz dual mono, excerpted reference frames, force traces and derived friction labels. See task metadata for source intervals and hashes.
+Tasks phys-friction-coefficient-011 and -012 also include a synchronized three-second overhead camera excerpt from each trial. The video was cropped in time and re-encoded as silent H.264. Audio is provided separately as a WAV file.
+Tasks phys-friction-coefficient-013 and -014 group the ten audio-only trials into two sets of five. Each 15-second file preserves the five processed three-second waveforms in order. The two sets share material 12 across participants and should stay in the same dataset split.

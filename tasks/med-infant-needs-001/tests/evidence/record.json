@@ -1,0 +1,109 @@
+{
+  "episodes": [
+    {
+      "id": "BAV018",
+      "episode": "N807",
+      "task": "med-infant-need-009",
+      "answer": "B",
+      "source": "https://www.youtube.com/watch?v=J_lRfoUQsew",
+      "interval": [
+        2.4,
+        5.6
+      ],
+      "evidence": [
+        5.9,
+        8.4
+      ],
+      "sha256": "90f8e74e3093fd54aa113921e5b8b975b15dba540cb59bb7aeb2e9c3c8d84c68",
+      "note": "约 6–8 秒，成人把这次哭声描述为 “tired cry”。发布者也说这是入睡前的哭闹。这段声音较轻，发布者提到有些像假哭，建议复听原片后再采用。",
+      "position": 1,
+      "playback_s": [
+        0,
+        3.2
+      ],
+      "source_id": "J_lRfoUQsew",
+      "crop": [
+        162,
+        79,
+        134,
+        "cw"
+      ]
+    },
+    {
+      "id": "BAV010",
+      "episode": "N322",
+      "task": "med-infant-need-001",
+      "answer": "B",
+      "source": "https://www.youtube.com/watch?v=9PUzzRWgCVQ",
+      "interval": [
+        1.24,
+        4.44
+      ],
+      "evidence": [
+        9,
+        27
+      ],
+      "sha256": "46a92c02af1c50ffb866b6ee26734678c85c8d2522c8bad9eb18d4a5780ae0fe",
+      "note": "拍摄者说明宝宝正在入睡。原片约 18–27 秒，宝宝闭上眼睛，面部放松，哭声明显减少。",
+      "position": 2,
+      "playback_s": [
+        3.68,
+        6.88
+      ],
+      "source_id": "9PUzzRWgCVQ",
+      "crop": [
+        364,
+        100,
+        528,
+        "ccw"
+      ]
+    },
+    {
+      "id": "BAV014",
+      "episode": "N542",
+      "task": "med-infant-need-005",
+      "answer": "A",
+      "source": "https://www.youtube.com/watch?v=KIdRgv475Pw",
+      "interval": [
+        0.04,
+        3.24
+      ],
+      "evidence": [
+        2.6,
+        13
+      ],
+      "sha256": "2833e96392ad4dcb45d24e13184a83d423c8955967059e751826ad6afe963218",
+      "note": "拍摄者在原片简介中说明宝宝饿了。约 3 秒时奶瓶从左侧靠近，随后宝宝开始吸吮，哭声减弱。",
+      "position": 3,
+      "playback_s": [
+        7.36,
+        10.56
+      ],
+      "source_id": "KIdRgv475Pw",
+      "crop": [
+        218,
+        96,
+        318,
+        "none"
+      ]
+    }
+  ],
+  "verification": [
+    {
+      "input": "BAV018",
+      "frame_hashes_sha256": "df2f90a4d75221c29c80475bb79231d56b9fdc99a1ab6ba68635414a928e2698",
+      "pcm_sha256": "4143ae5b2c4a51efc84a6e200fa322aebe0f7681a3343769a3104a9c5b7f7cd6"
+    },
+    {
+      "input": "BAV010",
+      "frame_hashes_sha256": "7317e78195fb0a12001a85278fb12523d94dcd8fe9f5898c2a074fae75d59584",
+      "pcm_sha256": "6e8001b28ad83903b32a56724470500399b429394855c5706d0965a16b6aed1a"
+    },
+    {
+      "input": "BAV014",
+      "frame_hashes_sha256": "ce24bc70660c0578e9facc8e8bd54fc0901efab27cf389889167ff4216b91b48",
+      "pcm_sha256": "96f4d4c4ae95dc2a8ef453445f4ab5f4681024024186d64c18cb30b9d578fa33"
+    }
+  ],
+  "limitations": "Caregiver descriptions and observed reactions are reference labels. They do not establish a unique cause. Speech references include automatic transcription."
+}

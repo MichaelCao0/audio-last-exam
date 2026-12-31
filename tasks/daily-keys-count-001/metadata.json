@@ -1,0 +1,90 @@
+{
+  "task_id": "daily-keys-count-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-keys-count-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting keys",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "CWoEZXGi1CE",
+    "url": "https://www.youtube.com/watch?v=CWoEZXGi1CE",
+    "title": "ASMR keys",
+    "uploader": "Something Bunting",
+    "original_sha256": "92e8638f51df059525089792ae746b72590311ef140200c9bd8dd0ab95de3f01"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4920124f8d1cf16f6cdece4b80c1214c2c0bb417663d93a9c007658b3cd865ca",
+      "bytes": 1795244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        14.2,
+        23.55
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 9.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      9.35
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The replacement clip shows a set of old keys that can be counted at the start. There are six shafts from left to right. Exclude the ring.",
+    "frames": [
+      {
+        "time_s": 0.36,
+        "description": "Keys spread out for counting",
+        "source_id": "CWoEZXGi1CE",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "13eec589f447124bb3dbad41395a1f5a6cf68fd9ee8bb7cf9548bbcf9bdae72e"
+      },
+      {
+        "time_s": 5.4,
+        "description": "Same ring lifted",
+        "source_id": "CWoEZXGi1CE",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "e376cde3c2f1e64a5f0289d1699f12bf575fdf6976951dea0083318c766e336f"
+      },
+      {
+        "time_s": 18.2,
+        "description": "Old keys shaken",
+        "source_id": "CWoEZXGi1CE",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "3ac0edc94dfa4c0b028d47b4fb012550de861bf2614543ae4acca13b4bb23d97"
+      }
+    ],
+    "checks": [
+      "6 keys"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The integer must be exact."
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "sport-basketball-route-001",
+  "status": "pending_evaluation",
+  "review_id": "sport-basketball-route-001",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Complex basketball trajectory",
+    "abilities": [
+      "2.1",
+      "3.1",
+      "3.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing actions",
+      "Reconstructing spaces"
+    ],
+    "skill": "Sequence reconstruction"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "dLexm3rgRxA",
+    "url": "https://www.youtube.com/watch?v=dLexm3rgRxA",
+    "title": "Teen Does Unintentional Basketball Trick Shot",
+    "uploader": "Caters Clips",
+    "original_sha256": "611eb63552d0a83e04f253a4a8d4c2377870c6ae78ad4cf670418509cdeff702"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "77591ecb2c3947b60b814dd8ee13e9e4f057e215fed9b40bd984c5dc8bb53f84",
+      "bytes": 1090604
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1.9,
+        7.58
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 5.68,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The ball reverses from descending to rising around 3.44 and 4.76 s. It is on top of the backboard from 5.28 to 6.56 s, goes through the net around 7 s and is caught. English exclamations are audible courtside.",
+    "frames": [
+      {
+        "time_s": 3.48,
+        "description": "First contact",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "1f402f3cf60f886d1d81f5e181f90e294db352a69ec85788d5d4061d9eb16e36"
+      },
+      {
+        "time_s": 4.04,
+        "description": "Above the backboard",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "0a98734f4ea59ac429d59a94562c483ea6300f163a5898780ed65ecba0abb853"
+      },
+      {
+        "time_s": 4.76,
+        "description": "Descending again",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "cbb6ff8a27eb541bc9ca60d6bf8304876b7cf44ce9e527c1208a00c6bb37ee27"
+      },
+      {
+        "time_s": 5.8,
+        "description": "Top edge of the backboard",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "511811eeeb189a525155d6997698d995f49fc329a1e8f05739887eac22ee1601"
+      },
+      {
+        "time_s": 6.96,
+        "description": "Through the net",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "1ab7a9cc1a9aa07c9ec3fe46ecc29eba8d81f03c25a3c992741d44b47436b78a"
+      },
+      {
+        "time_s": 7.32,
+        "description": "Caught by a player",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "8fa4af12aab7fe1dd09e42fae261183a145c274cbeacc42e619264d1ecb014fd"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give all five key events in chronological order, including the ending. Omissions or contradictions fail."
+}

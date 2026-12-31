@@ -1,0 +1,98 @@
+{
+  "task_id": "daily-loading-crew-004",
+  "status": "pending_evaluation",
+  "review_id": "daily-loading-crew-004",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Division of labor while loading",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "2.2",
+      "3.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions",
+      "Reconstructing spaces"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "78u5UzBQA4Q",
+    "url": "https://www.youtube.com/watch?v=78u5UzBQA4Q",
+    "title": "10,000 Hollow Bricks Loaded by 3 Workers | Rural Indonesia",
+    "uploader": "AZIZirvan",
+    "original_sha256": "9876304a89595dcb803f295c25966c36e3b983845c5afa12f7e0357b5bb993ec"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "0cb041736f638c54acff4f120e765794b6672f71b9b5c5436e28b1d547e279e5",
+      "bytes": 3456044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        795.0,
+        813.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 18.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      18.0
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "At one side of the truck's rear a worker passes bricks to the worker in the bed. A worker in gray on the other side loads independently. Verify the roles over two cycles.",
+    "frames": [
+      {
+        "time_s": 796.0,
+        "description": "Passing bricks on the left",
+        "source_id": "78u5UzBQA4Q",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "5c7386e47e551147051bfade9fa5dfb986c1dff95e0da8514517701d6b6d5366"
+      },
+      {
+        "time_s": 801.0,
+        "description": "Receiving in the truck bed",
+        "source_id": "78u5UzBQA4Q",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "a0bb01821aa49c19470ea0efdf42ad2c1226d97397b6e78329a56fe24e756208"
+      },
+      {
+        "time_s": 806.0,
+        "description": "Loading independently on the other side",
+        "source_id": "78u5UzBQA4Q",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "f3188b104935bcd195c63110888f6e39e72528083d71dafd79d023a4ee7f008e"
+      }
+    ],
+    "checks": [
+      "One worker outside passes bricks into the truck",
+      "Another receives and stacks them in the bed",
+      "The third loads bricks independently"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Describe both cooperating workers' positions and actions and how the other person loads. Treating the three as a single chain fails."
+}

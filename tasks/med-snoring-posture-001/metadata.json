@@ -1,0 +1,150 @@
+{
+  "task_id": "med-snoring-posture-001",
+  "status": "pending_evaluation",
+  "review_id": "med-snoring-posture-001",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Snoring and sleep posture",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "ZJ_tTtWRD34",
+    "url": "https://www.youtube.com/watch?v=ZJ_tTtWRD34",
+    "title": "Snoring in different positions | Anti-snoring pillow test | Side and back sleeping | ASMR",
+    "uploader": "打呼哥",
+    "original_sha256": "c8cafd153239eb27f8b0e851d46821f464131ed1ab0416da67dc7065a99c61c7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "c80bbe820344eba409c5047ce3e58f3eb4b76c8e5c4b890faafd69a6a202ff7d",
+      "bytes": 4675244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        79,
+        91
+      ],
+      [
+        30,
+        42
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 24.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      12.35,
+      12.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 1.3991505428248223,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "description": "Two 12 s clips from the first two posture segments in the same video. The RMS levels were matched and the clips separated by 0.35 s without mixing.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "ZJ_tTtWRD34",
+        "url": "https://www.youtube.com/watch?v=ZJ_tTtWRD34",
+        "title": "Snoring in different positions | Anti-snoring pillow test | Side and back sleeping | ASMR",
+        "uploader": "打呼哥",
+        "original_sha256": "c8cafd153239eb27f8b0e851d46821f464131ed1ab0416da67dc7065a99c61c7",
+        "source_interval_s": [
+          79,
+          91
+        ],
+        "gain_before_master": 1.0
+      },
+      {
+        "platform": "youtube",
+        "id": "ZJ_tTtWRD34",
+        "url": "https://www.youtube.com/watch?v=ZJ_tTtWRD34",
+        "title": "Snoring in different positions | Anti-snoring pillow test | Side and back sleeping | ASMR",
+        "uploader": "打呼哥",
+        "original_sha256": "c8cafd153239eb27f8b0e851d46821f464131ed1ab0416da67dc7065a99c61c7",
+        "source_interval_s": [
+          30,
+          42
+        ],
+        "gain_before_master": 0.8512725089656198
+      }
+    ],
+    "silence_after_s": [
+      0.35,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "ZJ_tTtWRD34",
+      "ZJ_tTtWRD34"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "A comes from 79–91 s, labeled as deeper sleep on the side. B comes from 30–42 s, labeled as sleeping on the back. Both exclude the anti-snoring pillow trial. These labels come from the same publisher. There is no synchronized position sensor or continuous body footage, and sleep depth may differ.",
+    "frames": [
+      {
+        "time_s": 79.2,
+        "description": "A, side sleeping label",
+        "source_id": "ZJ_tTtWRD34",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "2a003ee2a0ec38e2ec02eae4e04a2d78d9ff073eba9770eb6b6db3a63f381cdd"
+      },
+      {
+        "time_s": 90.7,
+        "description": "A, end of clip",
+        "source_id": "ZJ_tTtWRD34",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "9db0919353aa80579293780c0e17b727d0cbc529fccdc264412a4f8bb6516932"
+      },
+      {
+        "time_s": 30.2,
+        "description": "B, back sleeping label",
+        "source_id": "ZJ_tTtWRD34",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "99cd3c2dfdad88e9b661aa9efb0b83d1d63aa629205fc2a16dcf344ac887de9c"
+      },
+      {
+        "time_s": 41.7,
+        "description": "B, end of clip",
+        "source_id": "ZJ_tTtWRD34",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "8540cf37575caf4a7185f23380d1742ea769b2d7e52581579ab971d98d7be315"
+      },
+      {
+        "time_s": 152,
+        "description": "Excluded pillow trial",
+        "source_id": "ZJ_tTtWRD34",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "ba4f5ee844ca2e0304efc05dcb485a2a696a0d03dd974799e0af8fd1ad3e6e67"
+      }
+    ],
+    "checks": [
+      "Position in A",
+      "Position in B"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both positions must be correct and in order. Equivalent terms for side sleeping and supine sleeping are accepted."
+}

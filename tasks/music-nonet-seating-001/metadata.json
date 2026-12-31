@@ -1,0 +1,186 @@
+{
+  "task_id": "music-nonet-seating-001",
+  "review_id": "music-nonet-seating-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Locating players in a mixed nonet",
+    "abilities": [
+      "1.2.1",
+      "2.2",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "skill": "Spatial localization"
+  },
+  "source": {
+    "id": "6AhLXBTZ-8E",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6AhLXBTZ-8E&t=1820s",
+    "title": "Louise Farrenc | Nonet in E-flat major, Op. 38",
+    "performer": "Ensemble Desiderio",
+    "uploader": "Südtirol in concert",
+    "performance_date": "2025-11-07",
+    "venue": "Schloss Maretsch, Bozen",
+    "rights_note": "For local review. Confirm permission before redistribution.",
+    "provided_file_sha256": "8908fdf665c7dda7a8e481f50ab9b7cfbf09545de2b0976bf5a89dc7cee20d34",
+    "provided_file_origin_s": 0,
+    "selected_audio_stream": 0,
+    "codec": "aac",
+    "original_sha256": "8908fdf665c7dda7a8e481f50ab9b7cfbf09545de2b0976bf5a89dc7cee20d34",
+    "format": {
+      "width": 1280,
+      "height": 720,
+      "fps": 25,
+      "duration_s": 1875.661497
+    }
+  },
+  "modality": "Audio with still images",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "6721436e0cb80d8db5636f1621a6af805dc8c3b6a875b7148497573fac4f2022",
+      "bytes": 5760044
+    },
+    {
+      "path": "environment/assets/image1.jpg",
+      "bytes": 76491,
+      "sha256": "aac90d68455598004c781571adcbd507408d9ececa120ca0076e81714128121b"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1820,
+        1850
+      ]
+    ],
+    "interval_convention": "[start,end)",
+    "audio_duration_s": 30.0,
+    "video_duration_s": 0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      30.0
+    ],
+    "still_times_s": [],
+    "mono_mix": false,
+    "stereo_check": {
+      "frames_per_channel": 1440000,
+      "left_right_pearson": 0.4835921,
+      "side_to_mid_db": -4.569,
+      "left_minus_right_db_each_second": [
+        -1.922,
+        -1.19,
+        -0.734,
+        -0.441,
+        -0.881,
+        0.135,
+        0.668,
+        0.154,
+        -1.279,
+        -1.708,
+        0.78,
+        -1.195,
+        -2.879,
+        -1.931,
+        -1.979,
+        -2.035,
+        -0.935,
+        -0.45,
+        -2.672,
+        -0.924,
+        1.163,
+        1.077,
+        0.848,
+        1.418,
+        0.383,
+        0.472,
+        -0.164,
+        -0.024,
+        0.266,
+        -0.14
+      ],
+      "scope": "Channel diversity only. Does not verify stage orientation, source activity or recoverability."
+    },
+    "notes": "Local file, seek relative to its start, resample to 48 kHz PCM16 in the original channel order. No panning or normalization.",
+    "source_sample_rate_hz": 44100
+  },
+  "ground_truth_check": {
+    "method": "Trace the stage arc in high-angle views, then identify each instrument in the same performance using close-ups and the published personnel list. The seating diagram is schematic.",
+    "seat_map": {
+      "A": "violin",
+      "B": "viola",
+      "C": "cello",
+      "D": "double bass",
+      "E": "horn",
+      "F": "bassoon",
+      "G": "clarinet",
+      "H": "flute",
+      "I": "oboe"
+    },
+    "frames": [
+      {
+        "time_s": 1820.6,
+        "source_frame_0_based": 45515,
+        "path": "tests/evidence/frame-01.jpg",
+        "description": "Wide view of all nine positions. Trace the arc from the front-left violin to the front-right oboe. The central horn at E separates strings from woodwinds.",
+        "bytes": 208284,
+        "sha256": "cba0b3fb3a777c3a9d93ec1d9f9db0a2d1e1ab6d57e2d7ff24a18baa9a9ebcc8"
+      },
+      {
+        "time_s": 1827.2,
+        "source_frame_0_based": 45680,
+        "path": "tests/evidence/frame-02.jpg",
+        "description": "The flute at H is raised while the clarinet player in light blue at G is resting. The oboist at I holds a separate instrument.",
+        "bytes": 204898,
+        "sha256": "fbb65b8763e5e2c51d476b4dc9f88f22d0d9adeb25503468969451deeeac9165"
+      },
+      {
+        "time_s": 1829.4,
+        "source_frame_0_based": 45735,
+        "path": "tests/evidence/frame-03.jpg",
+        "description": "All four string players are bowing and several wind players have their instruments raised. Compare with the first wide view.",
+        "bytes": 212701,
+        "sha256": "e0964b1a9bffd225815f27e87e6dc370990bf2aeee9e96a81872533003de14a0"
+      },
+      {
+        "time_s": 1832.4,
+        "source_frame_0_based": 45810,
+        "path": "tests/evidence/frame-04.jpg",
+        "description": "Right pair H and I. The transverse flute is to the audience left of the oboe with an exposed reed.",
+        "bytes": 125834,
+        "sha256": "3a9c4b001acba7a4f9bdb6307b4cd786c121ffa9609cabe10f8ffe47a4e23006"
+      },
+      {
+        "time_s": 1838,
+        "source_frame_0_based": 45950,
+        "path": "tests/evidence/frame-05.jpg",
+        "description": "E, F, G from left to right. A horn and bassoon sit beside the clarinet player in a light blue shirt.",
+        "bytes": 171244,
+        "sha256": "bce8d6437ab534cd804911c5121939a9b9abedc31545817cae4925fc74932634"
+      },
+      {
+        "time_s": 1842.8,
+        "source_frame_0_based": 46070,
+        "path": "tests/evidence/frame-06.jpg",
+        "description": "Left pair A and B. The violinist is nearest the front at A. The violist in blue sits immediately behind at B.",
+        "bytes": 112619,
+        "sha256": "8d472c5b2a474172bb88b1a2b2b6cbbd4c85572addbefcc03df741e82e7900a3"
+      }
+    ],
+    "simultaneous_sources": "Views sampled every 0.4 s over 1820–1825.6 s show bow strokes overlapping with several winds in playing position. Some players rest later. These visual observations do not establish a continuous count of audible sources."
+  },
+  "overlapping_tasks": [],
+  "criterion": "Flute, viola, clarinet in that order. Exact three-position match. Letter case and surrounding whitespace are ignored."
+}

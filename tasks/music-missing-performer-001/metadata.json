@@ -1,0 +1,222 @@
+{
+  "task_id": "music-missing-performer-001",
+  "status": "pending_evaluation",
+  "review_id": "music-missing-performer-001",
+  "classification": {
+    "chapter": 8,
+    "domain": "music",
+    "l1": "Music and Acoustics",
+    "l2": "Ensemble performance",
+    "skill": "Matching playing gestures to individual parts in a mix",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ]
+  },
+  "source": {
+    "id": "urmp-12",
+    "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+    "title": "Spring (two violins and cello)",
+    "url": "https://doi.org/10.5061/dryad.ng3r749",
+    "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+    "original_file": "Vid_12_Spring_vn_vn_vc.mp4",
+    "original_sha256": "1dcf171778ce373da131e1aaf60d2e7a94d627d8e8b4dd38245c9b07b9d68cfc",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+  },
+  "sources": [
+    {
+      "id": "urmp-12",
+      "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+      "title": "Spring (two violins and cello)",
+      "url": "https://doi.org/10.5061/dryad.ng3r749",
+      "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+      "original_file": "Vid_12_Spring_vn_vn_vc.mp4",
+      "original_sha256": "1dcf171778ce373da131e1aaf60d2e7a94d627d8e8b4dd38245c9b07b9d68cfc",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+    },
+    {
+      "id": "urmp-08",
+      "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+      "title": "Spring (flute and violin)",
+      "url": "https://doi.org/10.5061/dryad.ng3r749",
+      "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+      "original_file": "Vid_08_Spring_fl_vn.mp4",
+      "original_sha256": "0be061eae3e63fbd68be76e99af34149d1d94f039a929135cbbeac5aba413b7d",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+    },
+    {
+      "id": "urmp-06",
+      "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+      "title": "The Entertainer",
+      "url": "https://doi.org/10.5061/dryad.ng3r749",
+      "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+      "original_file": "Vid_06_Entertainer_sax_sax.mp4",
+      "original_sha256": "e89e0d25abe338dc319735e1f1d4c6bd81634a29b352ca1a6ce413566b85a24c",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+    },
+    {
+      "id": "urmp-31",
+      "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+      "title": "Slavonic Dance",
+      "url": "https://doi.org/10.5061/dryad.ng3r749",
+      "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+      "original_file": "Vid_31_Slavonic_tpt_tpt_hn_tbn.mp4",
+      "original_sha256": "dd361e5140b4601cc68f764f03461c96780ea9e61e6483c6f389309b48ef19e1",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+    },
+    {
+      "id": "urmp-14",
+      "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+      "title": "Sleeping Beauty Waltz",
+      "url": "https://doi.org/10.5061/dryad.ng3r749",
+      "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+      "original_file": "Vid_14_Waltz_fl_fl_cl.mp4",
+      "original_sha256": "beb01360e8c6244ee4b4bd4d16e61bc51d64bb590ecce1679dd875391fea7f6d",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+    },
+    {
+      "id": "urmp-44",
+      "platform": "University of Rochester Multi-Modal Music Performance (URMP) dataset",
+      "title": "String Quintet in C major, K. 515",
+      "url": "https://doi.org/10.5061/dryad.ng3r749",
+      "uploader": "Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma",
+      "original_file": "Vid_44_K515_vn_vn_va_va_vc.mp4",
+      "original_sha256": "0a3ef819904bf94a0cab65324934d145824fe22eca153069e3ce168ab7cefee6",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpted, cropped and labeled. Audio remixed from isolated performance tracks. See tests/evidence/mix.json."
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "6c4cb22fe77e504a14288998929862257f0fdf894dae5171403b73c1904bb0f2",
+      "bytes": 9327798
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "3ace25eb84f93e566f18129ec5762a30977a4cf33bd0fe2488b75b8fb23cd221",
+      "bytes": 21488303
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        15.84917,
+        24.39103
+      ],
+      [
+        33.266566667,
+        43.276566667
+      ],
+      [
+        16.016,
+        25.025
+      ],
+      [
+        79.012266667,
+        88.021266667
+      ],
+      [
+        26.259566667,
+        36.269566667
+      ]
+    ],
+    "interval_convention": "Half-open seconds for the first labeled player of each segment. See the mix record for all players, including the second source in segment 1.",
+    "input_start_s": [
+      0.0,
+      9.042366667,
+      19.552866667,
+      29.062366667,
+      38.571866667
+    ],
+    "segment_lengths_s": [
+      8.541866667,
+      10.01,
+      9.009,
+      9.009,
+      10.01
+    ],
+    "gap_frames": 15,
+    "video_duration_s": 48.581867,
+    "video_fps": 29.97002997,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "audio_duration_s": 48.581875,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "identical_output_channels": true,
+    "description": "Five labeled excerpts separated by 15 silent frames. Exactly one candidate recording is omitted from each mix. The first segment combines pitch-adjusted parts from two performances. The remaining excerpts retain their original timing and pitch. The mono mix is duplicated into two identical PCM channels. Match movement to sound without relying on stereo position."
+  },
+  "ground_truth_check": {
+    "method": "Read the routing decisions for the isolated tracks and map the single excluded track to its on-screen label in each segment. The still frames document the labels and layout.",
+    "record": "tests/evidence/mix.json",
+    "record_sha256": "bb7ee11c43f80aeaefad0814098cb24c83aeab2a8e4d26e366297280cb620b30",
+    "frames": [
+      {
+        "path": "tests/evidence/segment-1.jpg",
+        "sha256": "8d62cab93df3f806ad8457b35c5a432531c7c4edeb71eed6c6074c25cc84b330",
+        "bytes": 62625,
+        "time_s": 1.5015,
+        "source_id": "urmp-12",
+        "description": "Segment 1, violin candidates in the labeled task video."
+      },
+      {
+        "path": "tests/evidence/segment-2.jpg",
+        "sha256": "12cb2cfa310b27e4f13613f860a903eff86e9ea0daa6951c06ed0ad7382b4803",
+        "bytes": 63495,
+        "time_s": 10.543866667,
+        "source_id": "urmp-06",
+        "description": "Segment 2, saxophone candidates in the labeled task video."
+      },
+      {
+        "path": "tests/evidence/segment-3.jpg",
+        "sha256": "4b3a9dd55cbd1bed3942e3eccabfa3f124e73fcd622d0a74b2c4f063822e115b",
+        "bytes": 64492,
+        "time_s": 21.054366667,
+        "source_id": "urmp-31",
+        "description": "Segment 3, trumpet candidates in the labeled task video."
+      },
+      {
+        "path": "tests/evidence/segment-4.jpg",
+        "sha256": "6211ec9ff1655fd203f0d055844139d563d9e389b5b5fdca2c4f5b3e459fac36",
+        "bytes": 54778,
+        "time_s": 30.563866667,
+        "source_id": "urmp-14",
+        "description": "Segment 4, flute candidates in the labeled task video."
+      },
+      {
+        "path": "tests/evidence/segment-5.jpg",
+        "sha256": "d3dbb2f959e472501f21d6a75cb575866f8be407078cfbb07b4c6a2b681da6e4",
+        "bytes": 49352,
+        "time_s": 40.073366667,
+        "source_id": "urmp-44",
+        "description": "Segment 5, viola candidates in the labeled task video."
+      }
+    ]
+  },
+  "overlapping_tasks": []
+}

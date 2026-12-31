@@ -1,0 +1,504 @@
+{
+  "legend": {
+    "A": "dog",
+    "B": "parrot imitating a dog"
+  },
+  "input_clips": [
+    {
+      "position": 1,
+      "source_id": "NGT2KFko9_U",
+      "subject": "金毛贵宾犬 Farfel",
+      "label": "A",
+      "basis": "Farfel 正对镜头，连叫三声时可见嘴和下颌开合。",
+      "source_interval_s": [
+        21.71,
+        23.96
+      ],
+      "input_interval_s": [
+        0,
+        3
+      ],
+      "input_audio_sample_frames": [
+        0,
+        144000
+      ],
+      "excerpt_in_input_s": [
+        0.375,
+        2.625
+      ],
+      "pcm_sha256": "b529512b1406f847d97f919ab4c63aceae39f9ebe9eed8bb6414e2628bbfecde",
+      "normalized_mono_wav_sha256": "e150109f2362c782c4e47597ff4fce59e44f3bbae437121347a333f89c7d4a15",
+      "mono_gain_db": -6.4897,
+      "evidence_frames": [
+        "tests/evidence/01-before.jpg",
+        "tests/evidence/01-peak.jpg",
+        "tests/evidence/01-after.jpg"
+      ]
+    },
+    {
+      "position": 2,
+      "source_id": "dtlAbiQik78",
+      "subject": "和尚鹦鹉 Jimmy",
+      "label": "B",
+      "basis": "发布者和片内文字指明是 Jimmy 模仿狗叫。左侧的绿灰色鹦鹉正对镜头，另一只鸟从旁边经过，无法排除微弱的伴声。",
+      "source_interval_s": [
+        34.69,
+        36.54
+      ],
+      "input_interval_s": [
+        3,
+        6
+      ],
+      "input_audio_sample_frames": [
+        144000,
+        288000
+      ],
+      "excerpt_in_input_s": [
+        3.575,
+        5.425
+      ],
+      "pcm_sha256": "89344cc59519da34c18226f22f95fd893b2af829608e88262e0225aec9db2414",
+      "normalized_mono_wav_sha256": "736c9c5432fe10aa643924a7a0dbfe43da6bd687b4290e2a17bc2f77692ba264",
+      "mono_gain_db": 1.6072,
+      "evidence_frames": [
+        "tests/evidence/02-before.jpg",
+        "tests/evidence/02-peak.jpg",
+        "tests/evidence/02-after.jpg"
+      ]
+    },
+    {
+      "position": 3,
+      "source_id": "5r8HR7BSWqE",
+      "subject": "非洲灰鹦鹉 Einstein",
+      "label": "B",
+      "basis": "Einstein Parrot 频道的另一条录像。灰鹦鹉站在洗手台上，三次发声时画面分别出现拟声字幕。",
+      "source_interval_s": [
+        1.7,
+        4.1
+      ],
+      "input_interval_s": [
+        6,
+        9
+      ],
+      "input_audio_sample_frames": [
+        288000,
+        432000
+      ],
+      "excerpt_in_input_s": [
+        6.3,
+        8.7
+      ],
+      "pcm_sha256": "20db44800495f13c270a397c4b17e9ab0601ace99a06378092c9c8d4b98ce919",
+      "normalized_mono_wav_sha256": "43441542a1b7b70d8e98b9f6ba1b40c46928774badb6d2edb16db2c42114c064",
+      "mono_gain_db": 1.0195,
+      "evidence_frames": [
+        "tests/evidence/03-before.jpg",
+        "tests/evidence/03-peak.jpg",
+        "tests/evidence/03-after.jpg"
+      ]
+    },
+    {
+      "position": 4,
+      "source_id": "NOJ98xF5oQs",
+      "subject": "柯基犬 Bobby",
+      "label": "A",
+      "basis": "原片说明 Bobby 在对相框叫。柯基背向镜头，四次发声时肩背有明显起伏。",
+      "source_interval_s": [
+        8.05,
+        10.45
+      ],
+      "input_interval_s": [
+        9,
+        12
+      ],
+      "input_audio_sample_frames": [
+        432000,
+        576000
+      ],
+      "excerpt_in_input_s": [
+        9.3,
+        11.7
+      ],
+      "pcm_sha256": "52c41c43af7a175bb79736dc77c32ccc9fa375b790fa24288bc6c3c6df384b03",
+      "normalized_mono_wav_sha256": "79acd9a202ff8d74fed5b8bb0bc726624d06a0181d5e60e9c90814bd7834489e",
+      "mono_gain_db": -10.6424,
+      "evidence_frames": [
+        "tests/evidence/04-before.jpg",
+        "tests/evidence/04-peak.jpg",
+        "tests/evidence/04-after.jpg"
+      ]
+    },
+    {
+      "position": 5,
+      "source_id": "OWBpccB5KhA",
+      "subject": "玄凤鹦鹉",
+      "label": "B",
+      "basis": "单只玄凤鹦鹉站在栖木上，三次点头和三个分开的短音对应。",
+      "source_interval_s": [
+        16.04,
+        17.64
+      ],
+      "input_interval_s": [
+        12,
+        15
+      ],
+      "input_audio_sample_frames": [
+        576000,
+        720000
+      ],
+      "excerpt_in_input_s": [
+        12.7,
+        14.3
+      ],
+      "pcm_sha256": "78760a002e755e43012d87a4d6aae3c33d4369784e51ae052fbd56f23de43281",
+      "normalized_mono_wav_sha256": "ca3f2dc65e773a2b0ab720ad53f7565cdbd9b5f82bbc9ee5ad1a5963b3606a82",
+      "mono_gain_db": -1.2003,
+      "evidence_frames": [
+        "tests/evidence/05-before.jpg",
+        "tests/evidence/05-peak.jpg",
+        "tests/evidence/05-after.jpg"
+      ]
+    },
+    {
+      "position": 6,
+      "source_id": "jrW_-blb3sw",
+      "subject": "德国牧羊犬 MannyMoo",
+      "label": "A",
+      "basis": "主人说明 MannyMoo 正朝路人叫。狗面向窗外，快速连吠时肩颈随之振动。",
+      "source_interval_s": [
+        3.64,
+        5.49
+      ],
+      "input_interval_s": [
+        15,
+        18
+      ],
+      "input_audio_sample_frames": [
+        720000,
+        864000
+      ],
+      "excerpt_in_input_s": [
+        15.575,
+        17.425
+      ],
+      "pcm_sha256": "518618c0e7a0b270e5adfc4535149d6095da5523e13e6fb9ea974c992c92b868",
+      "normalized_mono_wav_sha256": "6b728670b2d6a235c650b7553649d1d42519840ea49cb92925a7e2e6ef458594",
+      "mono_gain_db": -6.7167,
+      "evidence_frames": [
+        "tests/evidence/06-before.jpg",
+        "tests/evidence/06-peak.jpg",
+        "tests/evidence/06-after.jpg"
+      ]
+    },
+    {
+      "position": 7,
+      "source_id": "peIfrdYkPvw",
+      "subject": "西施犬 Chuckie",
+      "label": "A",
+      "basis": "发布者说明是 Chuckie 在叫。画面较暗，笼内小狗在四次发声时反复抬头。",
+      "source_interval_s": [
+        6.25,
+        7.8
+      ],
+      "input_interval_s": [
+        18,
+        21
+      ],
+      "input_audio_sample_frames": [
+        864000,
+        1008000
+      ],
+      "excerpt_in_input_s": [
+        18.725,
+        20.275
+      ],
+      "pcm_sha256": "c1146056fa575d3aef6a76ce4d49a64d6ee90f5abf64446900512e5456ed6ec8",
+      "normalized_mono_wav_sha256": "a04950fb874cbe468994fba29c4428b999c50c22b0597b01db0951fe570936a0",
+      "mono_gain_db": -11.4606,
+      "evidence_frames": [
+        "tests/evidence/07-before.jpg",
+        "tests/evidence/07-peak.jpg",
+        "tests/evidence/07-after.jpg"
+      ]
+    },
+    {
+      "position": 8,
+      "source_id": "HZq4i63kPzs",
+      "subject": "折衷鹦鹉 Kiwi",
+      "label": "B",
+      "basis": "原片标题指明 Kiwi 在模仿犬吠。绿色鹦鹉独自在窗边，两次发声伴随伸颈、转头。",
+      "source_interval_s": [
+        15.35,
+        17.45
+      ],
+      "input_interval_s": [
+        21,
+        24
+      ],
+      "input_audio_sample_frames": [
+        1008000,
+        1152000
+      ],
+      "excerpt_in_input_s": [
+        21.45,
+        23.55
+      ],
+      "pcm_sha256": "5eb71b3b053fca00589a9a057ff7d68b15a9f776a2573f6b4cc85f85df84007b",
+      "normalized_mono_wav_sha256": "a4f8b89da72589adb4116a69aa4dc3a3ab16e9f4ece5d57da7cd73ba4f2aaa64",
+      "mono_gain_db": 12.8319,
+      "evidence_frames": [
+        "tests/evidence/08-before.jpg",
+        "tests/evidence/08-peak.jpg",
+        "tests/evidence/08-after.jpg"
+      ]
+    },
+    {
+      "position": 9,
+      "source_id": "CX7V6V2EQLM",
+      "subject": "蓝黄金刚鹦鹉 Mikey",
+      "label": "B",
+      "basis": "主人说明 Mikey 在浴室里模仿犬吠。画面里只有金刚鹦鹉，三次发声配有 WOOF 字幕。",
+      "source_interval_s": [
+        1.38,
+        3.63
+      ],
+      "input_interval_s": [
+        24,
+        27
+      ],
+      "input_audio_sample_frames": [
+        1152000,
+        1296000
+      ],
+      "excerpt_in_input_s": [
+        24.375,
+        26.625
+      ],
+      "pcm_sha256": "435724fbd4f11b55ef05d0ef35e23c8a9af068abedf9025f314d186a4608a7b1",
+      "normalized_mono_wav_sha256": "6e1253ab54d340f8fea0c581ff101b27e1326ba387b4ab188861cf2e391b2e7b",
+      "mono_gain_db": -2.5293,
+      "evidence_frames": [
+        "tests/evidence/09-before.jpg",
+        "tests/evidence/09-peak.jpg",
+        "tests/evidence/09-after.jpg"
+      ]
+    },
+    {
+      "position": 10,
+      "source_id": "56shT3uQlrM",
+      "subject": "小狗 Riley",
+      "label": "A",
+      "basis": "主人在说明中指认 Riley。小狗正对镜头，三声短吠时身体向前弹动。",
+      "source_interval_s": [
+        15.13,
+        17.53
+      ],
+      "input_interval_s": [
+        27,
+        30
+      ],
+      "input_audio_sample_frames": [
+        1296000,
+        1440000
+      ],
+      "excerpt_in_input_s": [
+        27.3,
+        29.7
+      ],
+      "pcm_sha256": "0a4519ee96149fdfe9237c3c1449315b1f5c46f1a6017125d07dc0cf479a5d0e",
+      "normalized_mono_wav_sha256": "4b2fcfa4ed9e0dbfdab8e54cca987b2d92b0f4c1e5475c120a76deee0d37f1c8",
+      "mono_gain_db": -2.4408,
+      "evidence_frames": [
+        "tests/evidence/10-before.jpg",
+        "tests/evidence/10-peak.jpg",
+        "tests/evidence/10-after.jpg"
+      ]
+    },
+    {
+      "position": 11,
+      "source_id": "VTMw1EjDjdc",
+      "subject": "凤头鹦鹉 Cookie",
+      "label": "B",
+      "basis": "发布者说明 Cookie 看到了身穿万圣节服装的女孩。鸟在室内高处，随四声叫声抬头。",
+      "source_interval_s": [
+        22.63,
+        25.03
+      ],
+      "input_interval_s": [
+        30,
+        33
+      ],
+      "input_audio_sample_frames": [
+        1440000,
+        1584000
+      ],
+      "excerpt_in_input_s": [
+        30.3,
+        32.7
+      ],
+      "pcm_sha256": "346ea34eae339f6f550db5300d603e465765898361a7c29f53f39a6a8242b56b",
+      "normalized_mono_wav_sha256": "d3a3a2ea21f76f8b206a06e9a23bd649bac545515b34d5ea842fcaa294d346fa",
+      "mono_gain_db": 0.5048,
+      "evidence_frames": [
+        "tests/evidence/11-before.jpg",
+        "tests/evidence/11-peak.jpg",
+        "tests/evidence/11-after.jpg"
+      ]
+    },
+    {
+      "position": 12,
+      "source_id": "NIgVfFu9PqU",
+      "subject": "黑白小狗",
+      "label": "A",
+      "basis": "发布者说明自家的狗不喜欢相机。镜头正对小狗，两次短吠都可见头部快速上抬。",
+      "source_interval_s": [
+        5.13,
+        7.23
+      ],
+      "input_interval_s": [
+        33,
+        36
+      ],
+      "input_audio_sample_frames": [
+        1584000,
+        1728000
+      ],
+      "excerpt_in_input_s": [
+        33.45,
+        35.55
+      ],
+      "pcm_sha256": "9f0f55a10824b8add6a32e37adea0fb047893e38c55b18926dc2816405943585",
+      "normalized_mono_wav_sha256": "86aca33546595d964e184a560450f0e5b91c58874d4700692db176134f369174",
+      "mono_gain_db": -11.1437,
+      "evidence_frames": [
+        "tests/evidence/12-before.jpg",
+        "tests/evidence/12-peak.jpg",
+        "tests/evidence/12-after.jpg"
+      ]
+    },
+    {
+      "position": 13,
+      "source_id": "QucEKY4Ypso",
+      "subject": "吉娃娃幼犬",
+      "label": "A",
+      "basis": "主人记录幼犬对着梳子叫。小狗每次出声都抬头，四次叫声分成两组。",
+      "source_interval_s": [
+        4.73,
+        6.58
+      ],
+      "input_interval_s": [
+        36,
+        39
+      ],
+      "input_audio_sample_frames": [
+        1728000,
+        1872000
+      ],
+      "excerpt_in_input_s": [
+        36.575,
+        38.425
+      ],
+      "pcm_sha256": "5010fdd8e46ad1d8568d9cf0216b780cd819763f23c87cb3f88fe9d5af6fa5cd",
+      "normalized_mono_wav_sha256": "ec2c2a902fd3baa379c07fa963e493a316df9a3cde17b80e01bf22a5666d281d",
+      "mono_gain_db": -3.6926,
+      "evidence_frames": [
+        "tests/evidence/13-before.jpg",
+        "tests/evidence/13-peak.jpg",
+        "tests/evidence/13-after.jpg"
+      ]
+    },
+    {
+      "position": 14,
+      "source_id": "ILdrO82aQRM",
+      "subject": "凤头鹦鹉 Mrs Puff",
+      "label": "B",
+      "basis": "主人说明这只鸟会两种犬吠。此处白色鹦鹉连续点头，四次动作与短促声峰相应。",
+      "source_interval_s": [
+        18.01,
+        19.56
+      ],
+      "input_interval_s": [
+        39,
+        42
+      ],
+      "input_audio_sample_frames": [
+        1872000,
+        2016000
+      ],
+      "excerpt_in_input_s": [
+        39.725,
+        41.275
+      ],
+      "pcm_sha256": "9e3c31ea2f3583496530f2f5427b74c96fbeb99136fa2515bee1a3d8556c7572",
+      "normalized_mono_wav_sha256": "177f745d43a12145511ddd3c137449f055f7389507c67489a953ed39363539ec",
+      "mono_gain_db": 4.9457,
+      "evidence_frames": [
+        "tests/evidence/14-before.jpg",
+        "tests/evidence/14-peak.jpg",
+        "tests/evidence/14-after.jpg"
+      ]
+    },
+    {
+      "position": 15,
+      "source_id": "cfFxRp-jJFA",
+      "subject": "凤头鹦鹉 Chicken",
+      "label": "B",
+      "basis": "拍摄者说明 Chicken 与狗一起长大。白色鹦鹉沿地毯边向门口跑动，连续发出六声短吠。",
+      "source_interval_s": [
+        8.08,
+        9.93
+      ],
+      "input_interval_s": [
+        42,
+        45
+      ],
+      "input_audio_sample_frames": [
+        2016000,
+        2160000
+      ],
+      "excerpt_in_input_s": [
+        42.575,
+        44.425
+      ],
+      "pcm_sha256": "5fed4dbfb3cc7fcad2e13e9207077c2a86a74f006e3f2fd1ea22febba0347d85",
+      "normalized_mono_wav_sha256": "646c330ff70c483c9fe3327c788ab8309852a44ce510479ccd9195484abfba88",
+      "mono_gain_db": -4.8941,
+      "evidence_frames": [
+        "tests/evidence/15-before.jpg",
+        "tests/evidence/15-peak.jpg",
+        "tests/evidence/15-after.jpg"
+      ]
+    },
+    {
+      "position": 16,
+      "source_id": "ab1se0dkeCU",
+      "subject": "博美幼犬",
+      "label": "A",
+      "basis": "发布者标明为博美犬。幼犬贴着地毯，先单叫，隔了一会儿再连叫两声。",
+      "source_interval_s": [
+        12.43,
+        14.03
+      ],
+      "input_interval_s": [
+        45,
+        48
+      ],
+      "input_audio_sample_frames": [
+        2160000,
+        2304000
+      ],
+      "excerpt_in_input_s": [
+        45.7,
+        47.3
+      ],
+      "pcm_sha256": "d9b08b04763e5f6478ca960928405467dcf06a6b94dc5be4e0003e44ea4bfaba",
+      "normalized_mono_wav_sha256": "5dc391be1cad49e1aa5821a22590e865ef6e4b67a61beb8accc7e2022a4587cf",
+      "mono_gain_db": -2.5214,
+      "evidence_frames": [
+        "tests/evidence/16-before.jpg",
+        "tests/evidence/16-peak.jpg",
+        "tests/evidence/16-after.jpg"
+      ]
+    }
+  ]
+}

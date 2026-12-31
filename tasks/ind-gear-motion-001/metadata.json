@@ -1,0 +1,294 @@
+{
+  "task_id": "ind-gear-motion-001",
+  "review_id": "ind-gear-motion-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Gear motion and mechanical sound",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Cross-modal timing and mechanical inference"
+  },
+  "modality": "Audio with full video",
+  "exploratory": false,
+  "source": {
+    "platform": "YouTube",
+    "id": "youtube-lathe-gear-motion-001",
+    "items": [
+      {
+        "id": "O4DdWpJ3NMk",
+        "url": "https://www.youtube.com/watch?v=O4DdWpJ3NMk",
+        "title": "GearBox",
+        "uploader": "Rafael Reina",
+        "original_sha256": "d7c42e387d13b28d9ca956db1530201fe9d690aa8924ddb034c8abe6a0abee4a",
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "id": "cVvaIR7Ygn0",
+        "url": "https://www.youtube.com/watch?v=cVvaIR7Ygn0",
+        "title": "Gear Train Noise",
+        "uploader": "rickbruner1",
+        "original_sha256": "9e13ea06f8e496a3ec5e798eb4caaea0fdf996d52467d3f054d694e2db3f4850",
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "id": "YV4GVmT4S94",
+        "url": "https://www.youtube.com/watch?v=YV4GVmT4S94",
+        "title": "Myford Super7 Lathe Backgear Problem?",
+        "uploader": "Lee Seacombe",
+        "original_sha256": "55ec76402b7fe124a8a3458d0cdb224ca9237f2dd13299a95420545843ae6f07",
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "id": "_U_I8pO6gNQ",
+        "url": "https://www.youtube.com/watch?v=_U_I8pO6gNQ",
+        "title": "Atlas Craftsman 10\" Lathe Quiet Geartrain Example / Secrets",
+        "uploader": "Crafted",
+        "original_sha256": "2dbb7ed7d5ee6ad7f2b4613132e045af5c7f8ee2e4c7ef0fe85f83346938f13b",
+        "license": "Redistribution permission not verified"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 12864044,
+      "sha256": "6cb4ca57510228fa0316768f9c9e77755378aef1d671acafe8d74867278bac68"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 10706079,
+      "sha256": "14d9b2ef530e7b43e7fdcb40d723645b4cb413797197ca93acddc35a60eae387"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        250,
+        260
+      ],
+      [
+        270,
+        278
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        41,
+        47
+      ],
+      [
+        86,
+        100
+      ],
+      [
+        104,
+        119
+      ]
+    ],
+    "video_source_intervals_s": [
+      [
+        250,
+        260
+      ],
+      [
+        270,
+        278
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        41,
+        47
+      ],
+      [
+        86,
+        100
+      ],
+      [
+        104,
+        119
+      ]
+    ],
+    "source_ids_by_clip": [
+      "O4DdWpJ3NMk",
+      "O4DdWpJ3NMk",
+      "cVvaIR7Ygn0",
+      "YV4GVmT4S94",
+      "YV4GVmT4S94",
+      "_U_I8pO6gNQ"
+    ],
+    "input_intervals_s": [
+      [
+        0,
+        10
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        18,
+        32
+      ],
+      [
+        32,
+        38
+      ],
+      [
+        38,
+        52
+      ],
+      [
+        52,
+        67
+      ]
+    ],
+    "interval_convention": "Half-open intervals in seconds, in playback order. Times in each source are local to that video.",
+    "video_duration_s": 67,
+    "audio_duration_s": 67,
+    "video_audio_streams": 1,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "segment_lengths_s": [
+      10,
+      8,
+      14,
+      6,
+      14,
+      15
+    ],
+    "frame_rate": 30,
+    "description": "Six real clips in original speed with hard cuts. Video is padded to 640 by 480 at 30 fps by frame duplication or selection without interpolation. Audio is decoded to 16-bit stereo PCM, with the single mono recording duplicated to both channels. The MP4 includes a synchronized 48 kHz stereo AAC track encoded from input.wav. Both tracks start at zero and cover all six clips. No synthetic sound, gain changes, fades or overlays.",
+    "native_sync": true
+  },
+  "ground_truth_check": {
+    "method": "Cross-check the audio envelope against wheel texture, compare drive states and inspect the mesh and relative timing of speech and machinery.",
+    "frames": [
+      {
+        "time_s": 250.34,
+        "input_time_s": 0.34,
+        "description": "The protruding black shaft end is above the large stained white gear.",
+        "source_id": "O4DdWpJ3NMk",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "cb850532def909129f6fd978eb8dbe83e7b209470bcf1b15d28ea3ee88f9df68"
+      },
+      {
+        "time_s": 251.51,
+        "input_time_s": 1.51,
+        "description": "The colored stain returns near its earlier position.",
+        "source_id": "O4DdWpJ3NMk",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "58420729acd9436f1334fad0df23fcb1ecad4afe7887b028f5f2c1daab477b7a"
+      },
+      {
+        "time_s": 271.57,
+        "input_time_s": 11.57,
+        "description": "Second speed, start of a marked-wheel comparison.",
+        "source_id": "O4DdWpJ3NMk",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "9720146c12d8fb5295d2b3f3111cdbc9e13cecca4bb48b669e7dcb4fb7a0c0f5"
+      },
+      {
+        "time_s": 272.88,
+        "input_time_s": 12.88,
+        "description": "The stain comes back after roughly four sound groups.",
+        "source_id": "O4DdWpJ3NMk",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "ebc38e12689f67118c2b6761f2dcf9db13b014038031ae608121d11240b32985"
+      },
+      {
+        "time_s": 7,
+        "input_time_s": 24,
+        "description": "The small silver wheel below the two upper discs and the lower-left silver wheel are distinct.",
+        "source_id": "cVvaIR7Ygn0",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "cf5f75f7de15f3ff3805b7cb337adf323836a4d1c4d8d2b31106c444df1caa12"
+      },
+      {
+        "time_s": 12,
+        "input_time_s": 29,
+        "description": "Both wheel faces can be tracked during operation.",
+        "source_id": "cVvaIR7Ygn0",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "cb440cee5c218400c35f17a0480b4bd0570d4b942126eefacb6949513fcd9a00"
+      },
+      {
+        "time_s": 43.28,
+        "input_time_s": 34.28,
+        "description": "The central teeth remain sharp before engagement.",
+        "source_id": "YV4GVmT4S94",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "bf9b50892fa6b9289b3090d51a3759606daa1fc37a9845ee8fc44d66c007b809"
+      },
+      {
+        "time_s": 44.5,
+        "input_time_s": 35.5,
+        "description": "The central wheels turn while the row of teeth in shadow is still sharp.",
+        "source_id": "YV4GVmT4S94",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "737876cb812dcdaf9d839136672a7957e19f2c71c2a12cd7f24968b3f8a73620"
+      },
+      {
+        "time_s": 87.5,
+        "input_time_s": 39.5,
+        "description": "Motion also blurs the lower row of teeth.",
+        "source_id": "YV4GVmT4S94",
+        "path": "tests/evidence/frame-09.jpg",
+        "sha256": "bd6b6f4177ead651d94f3539a9e94a10007151f8485b8902f0beda86077c11ff"
+      },
+      {
+        "time_s": 104.1,
+        "input_time_s": 52.1,
+        "description": "Visible mesh between the projecting small gear and the large pale wheel.",
+        "source_id": "_U_I8pO6gNQ",
+        "path": "tests/evidence/frame-10.jpg",
+        "sha256": "4d38185488a5cb373649172adca1ec219dc0116cc4d1cb4593c777ea5c63d7cb"
+      },
+      {
+        "time_s": 110.36667,
+        "input_time_s": 58.36667,
+        "description": "The pale wheel and the darker perforated wheel during steady operation.",
+        "source_id": "_U_I8pO6gNQ",
+        "path": "tests/evidence/frame-11.jpg",
+        "sha256": "dccc05a3bedcf0ac4f9c8b562e10a0cb7eb1bc1df2c2b6d398675ab1e358a422"
+      },
+      {
+        "time_s": 110.8,
+        "input_time_s": 58.8,
+        "description": "The perforated wheel pattern recurs after 13 frames.",
+        "source_id": "_U_I8pO6gNQ",
+        "path": "tests/evidence/frame-12.jpg",
+        "sha256": "334b58796a07e5e21f701dca49ff37cb7287ed182afa825063e013cbb1204b11"
+      }
+    ],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "9bc345adbdf35679046f13c1d4cbab145a4b610abdec4682f52b6664420181ba",
+    "checks": [
+      "G001: one group per turn of the shaft, about four per large-wheel turn, two prominent rises per A1 group.",
+      "S001: distinguish brightness modulation from a complete rotation.",
+      "S002: compare only running intervals and limit attribution to what the clips support.",
+      "S003: use a returning pattern, not adjacent holes or stationary fasteners."
+    ]
+  },
+  "overlapping_tasks": [],
+  "limitations": "The task does not diagnose a defective gear. The S001 mono source has no directional channel evidence. Repeated features and motion blur limit whole-turn estimates.",
+  "criterion": "One JSON submission. All 16 items across the four parts must pass. The two G001 periods allow inclusive absolute error of 0.020 s and must be strictly increasing. All counts, part labels and choice codes are exact. No partial credit."
+}

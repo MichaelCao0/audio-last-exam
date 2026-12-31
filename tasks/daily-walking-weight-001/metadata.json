@@ -1,0 +1,142 @@
+{
+  "task_id": "daily-walking-weight-001",
+  "review_id": "daily-walking-weight-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Body weight estimation from gait and footsteps",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Estimating two body weights from footfalls and visible movement"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "source": {
+    "platform": "author-recording",
+    "id": "local-walking-pair-001",
+    "items": [
+      {
+        "id": "local-walk-p1-t2",
+        "platform": "author-recording",
+        "title": "Participant 1, take 2",
+        "url": null,
+        "original_sha256": "977b2b1829fb4e4fe68b5cab09fdf4b1c66602c2b1d031c813d6d8b01d392a87"
+      },
+      {
+        "id": "local-walk-p2-t2",
+        "platform": "author-recording",
+        "title": "Participant 2, take 2",
+        "url": null,
+        "original_sha256": "3b288737368f5a27bb577496189eed4ff5d6214c813bb807a60b1374a995db18"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 2860844,
+      "sha256": "867dfcddcdaa96271ad41015f5d93899f640efbb59d754893abb2a02f6383975"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 31391676,
+      "sha256": "417e50ee28f8714587f3574d12af3e9a576794b85251ce2089ff5997c558311f"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.1,
+        8.2
+      ],
+      [
+        0.1,
+        6.9
+      ]
+    ],
+    "video_source_intervals_s": [
+      [
+        0.1,
+        8.2
+      ],
+      [
+        0.1,
+        6.9
+      ]
+    ],
+    "source_ids_in_playback_order": [
+      "local-walk-p1-t2",
+      "local-walk-p2-t2"
+    ],
+    "input_intervals_s": [
+      [
+        0.0,
+        8.1
+      ],
+      [
+        8.1,
+        14.9
+      ]
+    ],
+    "interval_convention": "Half-open intervals in seconds. Each source has its own time origin.",
+    "video_duration_s": 14.9,
+    "audio_duration_s": 14.9,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "segment_lengths_s": [
+      8.1,
+      6.8
+    ],
+    "frame_rate": 30,
+    "native_sync": true,
+    "description": "Two original-speed excerpts joined with a hard cut at 8.1 s. The silent video uses the full 1920 × 1080 frame at 30 fps. Both streams were trimmed on the source timeline. All six recordings received the same 1 dB attenuation before 16-bit PCM conversion to avoid clipping. Relative levels and channel order are preserved."
+  },
+  "ground_truth_check": {
+    "method": "Match the two source recordings to the task author’s participant labels in playback order. The frames identify the walking excerpts. The reference weights come from the author’s record and cannot be independently read from the footage.",
+    "record": "tests/evidence/record.json",
+    "record_sha256": "0fe63c456609380b293279447bc52ebb56a757c97ff721ef50663920107ea3f2",
+    "frames": [
+      {
+        "source_id": "local-walk-p1-t2",
+        "time_s": 4.133333,
+        "input_time_s": 4.033333,
+        "description": "Clip A. Participant 1 walking up the stairs.",
+        "path": "tests/evidence/clip-a.jpg",
+        "sha256": "67263c9a6f57ad28ad15a393dd45c9f5913f30a23ffe1dd890d7a42a5d553a22"
+      },
+      {
+        "source_id": "local-walk-p2-t2",
+        "time_s": 3.5,
+        "input_time_s": 11.5,
+        "description": "Clip B. Participant 2 walking up the stairs.",
+        "path": "tests/evidence/clip-b.jpg",
+        "sha256": "e93371b288864922ccea49fc4bf835bb2a5cc789d18e84ac025cccd575beb225"
+      }
+    ],
+    "checks": [
+      "Both weights must be within 2.5 kg of the respective references in playback order, including the endpoints. No partial credit."
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "local-walking-weight-pair",
+  "related_tasks": [
+    "daily-walking-weight-002",
+    "daily-walking-weight-003"
+  ],
+  "criterion": "Both weights must be within 2.5 kg of the respective references in playback order, including the endpoints. No partial credit."
+}

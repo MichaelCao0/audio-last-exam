@@ -1,0 +1,141 @@
+{
+  "task_id": "phys-ramp-speed-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-ramp-speed-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Comparing speeds over equal intervals",
+    "abilities": [
+      "1.2.2",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "6zHCRpwdmd4",
+    "url": "https://www.youtube.com/watch?v=6zHCRpwdmd4",
+    "title": "Rolling Can #1 - AP Physics 1",
+    "uploader": "rachelpazcki",
+    "original_sha256": "ee9b9d663f46bb89330f504a6b23305fa1df1f98b9709c967dabf2ee37715e38"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "bd5454310db71d907003c391ded0ee204d8f5ae0a2d55129d109dca369595213",
+      "bytes": 643244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.84,
+        2.34
+      ],
+      [
+        1.4,
+        2.9
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 3.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      1.85,
+      1.5
+    ],
+    "additional_tracks": [],
+    "master_gain": 12.93741307729791,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "6zHCRpwdmd4",
+        "url": "https://www.youtube.com/watch?v=6zHCRpwdmd4",
+        "title": "Rolling Can #1 - AP Physics 1",
+        "uploader": "rachelpazcki",
+        "original_sha256": "ee9b9d663f46bb89330f504a6b23305fa1df1f98b9709c967dabf2ee37715e38",
+        "source_interval_s": [
+          0.84,
+          2.34
+        ],
+        "gain_before_master": 0.9300910279174143
+      },
+      {
+        "platform": "youtube",
+        "id": "e66GCwZ0-Zc",
+        "url": "https://www.youtube.com/watch?v=e66GCwZ0-Zc",
+        "title": "Rolling Can #2 - AP Physics 1",
+        "uploader": "rachelpazcki",
+        "original_sha256": "e8ad681d08e06f83606d8daa042239b64c8e3323e80c607dd9b70e713b2c1572",
+        "source_interval_s": [
+          1.4,
+          2.9
+        ],
+        "gain_before_master": 1.0
+      }
+    ],
+    "silence_after_s": [
+      0.35,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "6zHCRpwdmd4",
+      "e66GCwZ0-Zc"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Both trials use the same setup. Compare the starting point on the left with the white support under the ramp. At 1.50 s, can A is near the right edge of the support and can B is well past it. Only one can rolls per trial. Background voices are retained.",
+    "frames": [
+      {
+        "time_s": 0.84,
+        "description": "A at release",
+        "source_id": "6zHCRpwdmd4",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "c10bf5b8ad593cc0738e9ee0c709350808e8bd0046e170b03cef5ad5d9b1783d"
+      },
+      {
+        "time_s": 2.34,
+        "description": "A at 1.50 s",
+        "source_id": "6zHCRpwdmd4",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "bc460a25708aedee613d80d51524e2d17607bfc74862d9a689ab1bcde4335c3c"
+      },
+      {
+        "time_s": 1.4,
+        "description": "B at release",
+        "source_id": "e66GCwZ0-Zc",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "305242fc89b0b3891f58e6a084db85d605e03d1650dd63dbc9e20925a3b171d1"
+      },
+      {
+        "time_s": 2.9,
+        "description": "B at 1.50 s",
+        "source_id": "e66GCwZ0-Zc",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "6c4ed101790ec26aaf642a766094349f39f9017dbc52e214a3331da18f84a483"
+      }
+    ],
+    "checks": [
+      "The faster clip"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Compare distances along the ramp over equal intervals after release. Select only the faster trial."
+}

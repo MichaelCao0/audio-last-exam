@@ -1,0 +1,524 @@
+{
+  "parent_task": "ind-tap-map-001",
+  "parent_slots": [
+    1,
+    2,
+    46
+  ],
+  "seed": 20261229,
+  "events": [
+    {
+      "slot": 1,
+      "role": "inside reference",
+      "source_onset_s": 311.827,
+      "source_interval_s": [
+        311.811,
+        311.923
+      ],
+      "input_onset_s": 0.4,
+      "input_interval_s": [
+        0.384,
+        0.496
+      ],
+      "gain": 4.567262621762695,
+      "spectral_centroid_hz": 793,
+      "position": null,
+      "camera_onset_s": 311.827,
+      "camera_frame": 9355,
+      "parent_slot": 1
+    },
+    {
+      "slot": 2,
+      "role": "outside reference",
+      "source_onset_s": 349.884,
+      "source_interval_s": [
+        349.868,
+        349.98
+      ],
+      "input_onset_s": 1.4,
+      "input_interval_s": [
+        1.384,
+        1.496
+      ],
+      "gain": 0.8244551073598664,
+      "spectral_centroid_hz": 2391,
+      "position": null,
+      "camera_onset_s": 349.884,
+      "camera_frame": 10497,
+      "parent_slot": 2
+    },
+    {
+      "slot": 3,
+      "role": "probe",
+      "source_onset_s": 332.867,
+      "source_interval_s": [
+        332.851,
+        332.963
+      ],
+      "input_onset_s": 2.4,
+      "input_interval_s": [
+        2.384,
+        2.496
+      ],
+      "gain": 0.9464390425445646,
+      "spectral_centroid_hz": 2496,
+      "position": [
+        5,
+        1
+      ],
+      "camera_onset_s": 332.867,
+      "camera_frame": 9986,
+      "inside": false,
+      "parent_slot": 46
+    }
+  ],
+  "construction_mask": [
+    "0001000",
+    "0011100",
+    "1111111",
+    "0111110",
+    "0011100",
+    "0110110",
+    "0100010"
+  ],
+  "position_convention": "One-based [row, column] in the full 7 by 7 grid.",
+  "camera_matches_audio": true,
+  "withheld": [
+    {
+      "parent_slot": 3,
+      "position": [
+        6,
+        6
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1054
+    },
+    {
+      "parent_slot": 4,
+      "position": [
+        4,
+        2
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 843
+    },
+    {
+      "parent_slot": 5,
+      "position": [
+        5,
+        5
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 801
+    },
+    {
+      "parent_slot": 6,
+      "position": [
+        4,
+        4
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 940
+    },
+    {
+      "parent_slot": 7,
+      "position": [
+        2,
+        2
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2220
+    },
+    {
+      "parent_slot": 8,
+      "position": [
+        3,
+        6
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 713
+    },
+    {
+      "parent_slot": 9,
+      "position": [
+        1,
+        4
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1060
+    },
+    {
+      "parent_slot": 10,
+      "position": [
+        7,
+        3
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2356
+    },
+    {
+      "parent_slot": 11,
+      "position": [
+        7,
+        6
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1094
+    },
+    {
+      "parent_slot": 12,
+      "position": [
+        5,
+        4
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1011
+    },
+    {
+      "parent_slot": 13,
+      "position": [
+        6,
+        4
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2257
+    },
+    {
+      "parent_slot": 14,
+      "position": [
+        6,
+        3
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 718
+    },
+    {
+      "parent_slot": 15,
+      "position": [
+        2,
+        7
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2476
+    },
+    {
+      "parent_slot": 16,
+      "position": [
+        2,
+        5
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 793
+    },
+    {
+      "parent_slot": 17,
+      "position": [
+        3,
+        3
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 961
+    },
+    {
+      "parent_slot": 18,
+      "position": [
+        4,
+        3
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 638
+    },
+    {
+      "parent_slot": 19,
+      "position": [
+        1,
+        2
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2529
+    },
+    {
+      "parent_slot": 20,
+      "position": [
+        5,
+        6
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2524
+    },
+    {
+      "parent_slot": 21,
+      "position": [
+        5,
+        7
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2312
+    },
+    {
+      "parent_slot": 22,
+      "position": [
+        7,
+        5
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2620
+    },
+    {
+      "parent_slot": 23,
+      "position": [
+        7,
+        7
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2666
+    },
+    {
+      "parent_slot": 24,
+      "position": [
+        7,
+        2
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 905
+    },
+    {
+      "parent_slot": 25,
+      "position": [
+        5,
+        3
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 706
+    },
+    {
+      "parent_slot": 26,
+      "position": [
+        2,
+        1
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2255
+    },
+    {
+      "parent_slot": 27,
+      "position": [
+        6,
+        7
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2390
+    },
+    {
+      "parent_slot": 28,
+      "position": [
+        1,
+        7
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2396
+    },
+    {
+      "parent_slot": 29,
+      "position": [
+        1,
+        6
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2251
+    },
+    {
+      "parent_slot": 30,
+      "position": [
+        4,
+        6
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 883
+    },
+    {
+      "parent_slot": 31,
+      "position": [
+        7,
+        1
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2281
+    },
+    {
+      "parent_slot": 32,
+      "position": [
+        3,
+        4
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 946
+    },
+    {
+      "parent_slot": 33,
+      "position": [
+        6,
+        1
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2369
+    },
+    {
+      "parent_slot": 34,
+      "position": [
+        3,
+        7
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 662
+    },
+    {
+      "parent_slot": 35,
+      "position": [
+        4,
+        1
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2455
+    },
+    {
+      "parent_slot": 36,
+      "position": [
+        1,
+        1
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2405
+    },
+    {
+      "parent_slot": 37,
+      "position": [
+        5,
+        2
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2581
+    },
+    {
+      "parent_slot": 38,
+      "position": [
+        4,
+        5
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 951
+    },
+    {
+      "parent_slot": 39,
+      "position": [
+        2,
+        4
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 893
+    },
+    {
+      "parent_slot": 40,
+      "position": [
+        6,
+        5
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 919
+    },
+    {
+      "parent_slot": 41,
+      "position": [
+        4,
+        7
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2479
+    },
+    {
+      "parent_slot": 42,
+      "position": [
+        1,
+        5
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2373
+    },
+    {
+      "parent_slot": 43,
+      "position": [
+        3,
+        1
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1109
+    },
+    {
+      "parent_slot": 44,
+      "position": [
+        1,
+        3
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2231
+    },
+    {
+      "parent_slot": 45,
+      "position": [
+        3,
+        2
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 812
+    },
+    {
+      "parent_slot": 47,
+      "position": [
+        2,
+        3
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1081
+    },
+    {
+      "parent_slot": 48,
+      "position": [
+        6,
+        2
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 1037
+    },
+    {
+      "parent_slot": 49,
+      "position": [
+        2,
+        6
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2470
+    },
+    {
+      "parent_slot": 50,
+      "position": [
+        7,
+        4
+      ],
+      "inside": false,
+      "spectral_centroid_hz": 2300
+    },
+    {
+      "parent_slot": 51,
+      "position": [
+        3,
+        5
+      ],
+      "inside": true,
+      "spectral_centroid_hz": 966
+    }
+  ],
+  "target_source": {
+    "task": "ind-tap-map-001",
+    "full_gt_sha256": "12cc2ebb06ed608fa24f11b617b85d5241d8679da2e3a67f5e723b3e5b4321d8"
+  }
+}

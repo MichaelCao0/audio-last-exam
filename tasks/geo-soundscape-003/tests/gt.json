@@ -1,0 +1,24 @@
+{
+  "answer": [
+    "Tampere",
+    "snow-covered road",
+    "morning"
+  ],
+  "labels": {
+    "0": [
+      "Tampere, Finland",
+      "Tampere Finland"
+    ],
+    "1": [
+      "snow",
+      "snowy road",
+      "snowy surface",
+      "snow-covered surface",
+      "snow covered road",
+      "snowy ground"
+    ],
+    "2": [
+      "early morning"
+    ]
+  }
+}

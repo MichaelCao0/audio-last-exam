@@ -1,0 +1,93 @@
+{
+  "task_id": "bio-chopper-ingredient-001",
+  "status": "pending_evaluation",
+  "review_id": "bio-chopper-ingredient-001",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Food processing sounds",
+    "abilities": [
+      "1.2.3",
+      "1.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Sound classification"
+  },
+  "source": {
+    "platform": "contributor",
+    "id": "local-R4N070",
+    "title": "Food chopper trial N070",
+    "original_sha256": "a3e66130773c24c32b0bdd74773a65ef77ec64bc7d96a5b52a79f87ec5b35ded",
+    "source_interval_s": [
+      7.8,
+      23.8
+    ],
+    "permission": "Contributor reported permission for this material."
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "d6e20bba0a879b3e78f8e41a345bbd034c2ae404504b49a168454565923a15bf",
+      "bytes": 3072044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        7.8,
+        23.8
+      ]
+    ],
+    "interval_convention": "[start,end)",
+    "source_ids_in_playback_order": [
+      "local-R4N070"
+    ],
+    "audio_duration_s": 16.0,
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "description": "Extract 16 s of continuous audio after loading, from fitting the lid through spin-down. Duplicate the 48 kHz mono track to both PCM channels. No video, gain adjustment or time scaling."
+  },
+  "ground_truth_check": {
+    "method": "Before the lid is fitted, the original continuous footage shows chopped Chinese cabbage leaves and pale ribs in the bowl and then inside the chopper. The model receives only the post-loading audio. The ingredient label is visible in the verification footage, but the motor sound may mask the distinguishing cues.",
+    "frames": [
+      {
+        "time_s": 1.4,
+        "path": "tests/evidence/frame-01.jpg",
+        "source_id": "local-R4N070",
+        "sha256": "9c116bfb5e8c89d644e6756c70d89d2e98997e6f5895c0e6b63235357f821898",
+        "description": "Ingredient before loading."
+      },
+      {
+        "time_s": 7.86,
+        "path": "tests/evidence/frame-02.jpg",
+        "source_id": "local-R4N070",
+        "sha256": "447bb959bfb969e47c032cb79df94fbee6f2db2fdbf0cba54fd65637ff255d7c",
+        "description": "Ingredient in the chopper after loading."
+      },
+      {
+        "time_s": 16,
+        "path": "tests/evidence/frame-03.jpg",
+        "source_id": "local-R4N070",
+        "sha256": "297c5404fc4346a5138e2062a53cbd1b0795302c649930422427312d7acab7d1",
+        "description": "Chopper running with the lid fitted."
+      }
+    ],
+    "checks": [
+      "Accept the correct single letter or the corresponding ingredient name. Reject multiple choices and other ingredients."
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Accept the correct single letter or the corresponding ingredient name. Reject multiple choices and other ingredients."
+}

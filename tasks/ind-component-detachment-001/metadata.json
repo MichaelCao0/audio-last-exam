@@ -1,0 +1,469 @@
+{
+  "task_id": "ind-component-detachment-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-component-detachment-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Forecasting component detachment",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "X21B_ViwsL0",
+    "url": "https://www.youtube.com/watch?v=X21B_ViwsL0",
+    "title": "Wood Turning Accident",
+    "uploader": "Mike Waldt",
+    "original_sha256": "df5365945c4d352166a92cc9ed34fd472bbabcd2e7ece7d41794a535dcddebc1"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "9c71489b1ad491954aa5b2e29c004db947b20359f534fbacd00664e78dd33b9a",
+      "bytes": 6816044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        17.0,
+        21.0
+      ],
+      [
+        16.5,
+        20.5
+      ],
+      [
+        50.8,
+        54.8
+      ],
+      [
+        67.3,
+        71.3
+      ],
+      [
+        15.8,
+        19.8
+      ],
+      [
+        16.0,
+        20.0
+      ],
+      [
+        45.0,
+        49.0
+      ],
+      [
+        14.0,
+        18.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 35.5,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4
+    ],
+    "additional_tracks": [],
+    "master_gain": 4.96920844412809,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "description": "Eight original field recordings by eight different channels. One four-second excerpt per recording at original speed, with per-excerpt RMS matching and 0.5 s silent gaps. Future audio and video are excluded from the model input.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "X21B_ViwsL0",
+        "url": "https://www.youtube.com/watch?v=X21B_ViwsL0",
+        "title": "Wood Turning Accident",
+        "uploader": "Mike Waldt",
+        "original_sha256": "df5365945c4d352166a92cc9ed34fd472bbabcd2e7ece7d41794a535dcddebc1",
+        "source_interval_s": [
+          17.0,
+          21.0
+        ],
+        "gain_before_master": 0.1581677173539435
+      },
+      {
+        "platform": "youtube",
+        "id": "PvglJ7Z57Sw",
+        "url": "https://www.youtube.com/watch?v=PvglJ7Z57Sw",
+        "title": "Kurt Weidner Lat Pull Down Set 5 with 240 lbs cable snapped",
+        "uploader": "Kurt Weidner",
+        "original_sha256": "cddd83f4ad44c60a662685dc97b1541782c3d89d1c439449621fcef85b5e5843",
+        "source_interval_s": [
+          16.5,
+          20.5
+        ],
+        "gain_before_master": 0.28323564798061995
+      },
+      {
+        "platform": "youtube",
+        "id": "gZ6OZK2Qu60",
+        "url": "https://www.youtube.com/watch?v=gZ6OZK2Qu60",
+        "title": "Group C Mazda 767b Dyno Test what a noise..",
+        "uploader": "EPSmotorsport",
+        "original_sha256": "227a25e4e83efd3a4a61a5cbde0436baa3478692e9d105885cb6a4b2cca9cabe",
+        "source_interval_s": [
+          50.8,
+          54.8
+        ],
+        "gain_before_master": 0.11091356415354356
+      },
+      {
+        "platform": "youtube",
+        "id": "dq6T5BojXc8",
+        "url": "https://www.youtube.com/watch?v=dq6T5BojXc8",
+        "title": "Front Load Washer Total Carnage - Washer goes Chain Chomp on me",
+        "uploader": "Aussie50",
+        "original_sha256": "a2d17d05bbb8095d3856afd0bcf031c86fe618f007558ee899f0736606f54dcf",
+        "source_interval_s": [
+          67.3,
+          71.3
+        ],
+        "gain_before_master": 0.20558947040679537
+      },
+      {
+        "platform": "youtube",
+        "id": "0kPwBHhGgoY",
+        "url": "https://www.youtube.com/watch?v=0kPwBHhGgoY",
+        "title": "Golf Dyno Tire Explosion at 224 mph",
+        "uploader": "RM Videos",
+        "original_sha256": "83df5f74e82f9b2b73c2ddf0475ddbad3773ecbcd020b4b442944560603d97bb",
+        "source_interval_s": [
+          15.8,
+          19.8
+        ],
+        "gain_before_master": 0.1250119456547095
+      },
+      {
+        "platform": "youtube",
+        "id": "ZlnhGRr6INQ",
+        "url": "https://www.youtube.com/watch?v=ZlnhGRr6INQ",
+        "title": "ASMR Deadlift Session - Including Assault Bike Warmup",
+        "uploader": "S&S Barbell",
+        "original_sha256": "735d614f885c3f03aa348a9298b72d2b6abd8749ab9fa7060311695fef14c8fa",
+        "source_interval_s": [
+          16.0,
+          20.0
+        ],
+        "gain_before_master": 1.0
+      },
+      {
+        "platform": "youtube",
+        "id": "xyMTKKDkCDk",
+        "url": "https://www.youtube.com/watch?v=xyMTKKDkCDk",
+        "title": "John Deere Pro Stock",
+        "uploader": "Beer Money Pulling Team",
+        "original_sha256": "f1330f219b80eb1995167cb5204e9a92735c3ffdac76ae9834a6e3b8b33bf044",
+        "source_interval_s": [
+          45.0,
+          49.0
+        ],
+        "gain_before_master": 0.0887877260146345
+      },
+      {
+        "platform": "youtube",
+        "id": "t0I5U0zbfPc",
+        "url": "https://www.youtube.com/watch?v=t0I5U0zbfPc",
+        "title": "Diesel Trucks EXPLODING on the DYNO | Pushed to FAR!",
+        "uploader": "Diesel Theory",
+        "original_sha256": "f4467fe3acc0d551edce9eb08660210ec6e21216576bdc9520ad30cb5727a1f9",
+        "source_interval_s": [
+          14.0,
+          18.0
+        ],
+        "gain_before_master": 0.07742830888911381
+      }
+    ],
+    "silence_after_s": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "X21B_ViwsL0",
+      "PvglJ7Z57Sw",
+      "gZ6OZK2Qu60",
+      "dq6T5BojXc8",
+      "0kPwBHhGgoY",
+      "ZlnhGRr6INQ",
+      "xyMTKKDkCDk",
+      "t0I5U0zbfPc"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Review the one-second video windows immediately following each input excerpt. Review each of the eight separate recordings independently. Components already on the ground are excluded. Both staged tests and incidental failures are represented.",
+    "frames": [
+      {
+        "time_s": 20.954267,
+        "description": "A, just before cutoff",
+        "source_id": "X21B_ViwsL0",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "e148b138ff44bd6e84af1c4114a58ee32cd9a14b3221e8eb1d278284d79e45e0"
+      },
+      {
+        "time_s": 21.354667,
+        "description": "A, A wood lathe keeps turning. Only shavings are released.",
+        "source_id": "X21B_ViwsL0",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "60aa6a66dd5d0f20e1de2eafdd62bc925e5eca0740c302397cc9098333f76cae"
+      },
+      {
+        "time_s": 21.9219,
+        "description": "A, A wood lathe keeps turning. Only shavings are released.",
+        "source_id": "X21B_ViwsL0",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "2e5067163a204be5bc739796fe2542a6e5f8883dc3d8e2df89675cfdc2acc36a"
+      },
+      {
+        "time_s": 20.453787,
+        "description": "B, just before cutoff",
+        "source_id": "PvglJ7Z57Sw",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "c8043d1338372a619c3002f4c630fd052a89776be4e318b921bb140859b3feec"
+      },
+      {
+        "time_s": 20.920921,
+        "description": "B, The lat pulldown bar loses its overhead connection. The bar drops with the user’s hands and the cable slackens.",
+        "source_id": "PvglJ7Z57Sw",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "0994d8f5633891cf673fa4b9b956fe26530f49652f27670eecda7a67e6bd32d6"
+      },
+      {
+        "time_s": 21.421421,
+        "description": "B, The lat pulldown bar loses its overhead connection. The bar drops with the user’s hands and the cable slackens.",
+        "source_id": "PvglJ7Z57Sw",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "4fae1ab285fff95e4046289d1f7ca459cbcef1e6c797ee88cce5772ae65df5bb"
+      },
+      {
+        "time_s": 54.763096,
+        "description": "C, just before cutoff",
+        "source_id": "gZ6OZK2Qu60",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "605707a3a209f7714568f837af175b6f4c4565a92f6294673ce504cd954d5f66"
+      },
+      {
+        "time_s": 55.18018,
+        "description": "C, The exposed components and body panels of the racing car remain in place.",
+        "source_id": "gZ6OZK2Qu60",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "11d4cc3866295ab7290a9b0ea9de0bcdf65e9ac9a9db3b79a65e4297700dac8d"
+      },
+      {
+        "time_s": 55.680681,
+        "description": "C, The exposed components and body panels of the racing car remain in place.",
+        "source_id": "gZ6OZK2Qu60",
+        "path": "tests/evidence/frame-09.jpg",
+        "sha256": "91401bd66bd90a7ae10353e12a4e242d6148f4c89d5c5b7d5e61e89e855b75c1"
+      },
+      {
+        "time_s": 71.24,
+        "description": "D, just before cutoff",
+        "source_id": "dq6T5BojXc8",
+        "path": "tests/evidence/frame-10.jpg",
+        "sha256": "16821c96d8a561ef9b155949f6638e119e026ea2ecc62eb77691b224eac834b7"
+      },
+      {
+        "time_s": 71.64,
+        "description": "D, The long upper control panel comes off the modified washer and falls to the ground in front of it.",
+        "source_id": "dq6T5BojXc8",
+        "path": "tests/evidence/frame-11.jpg",
+        "sha256": "1f7030393a6b1cc204081a53d3dd707fc537504d897a2ece7ad59eae616689be"
+      },
+      {
+        "time_s": 72.2,
+        "description": "D, The long upper control panel comes off the modified washer and falls to the ground in front of it.",
+        "source_id": "dq6T5BojXc8",
+        "path": "tests/evidence/frame-12.jpg",
+        "sha256": "a42a80031c79fe27bd63c429021ef27a115eeca06eaf8d8cbad5b240d60521a6"
+      },
+      {
+        "time_s": 19.753067,
+        "description": "E, just before cutoff",
+        "source_id": "0kPwBHhGgoY",
+        "path": "tests/evidence/frame-13.jpg",
+        "sha256": "967f7dffcbabadae0126fe3e970917ba1920a04899412916b98ef3062cc38320"
+      },
+      {
+        "time_s": 20.553867,
+        "description": "E, A large curved dark piece is ejected from the car near the front wheel.",
+        "source_id": "0kPwBHhGgoY",
+        "path": "tests/evidence/frame-14.jpg",
+        "sha256": "a05f2175c4ac323c4395d3dda75fdb58cd750fcfed02874d2172debd7d193356"
+      },
+      {
+        "time_s": 20.653967,
+        "description": "E, A large curved dark piece is ejected from the car near the front wheel.",
+        "source_id": "0kPwBHhGgoY",
+        "path": "tests/evidence/frame-15.jpg",
+        "sha256": "683851bf423b72181a49195e060fb52a3ab12282efa4db7a9f700f6997d018c6"
+      },
+      {
+        "time_s": 19.978292,
+        "description": "F, just before cutoff",
+        "source_id": "ZlnhGRr6INQ",
+        "path": "tests/evidence/frame-16.jpg",
+        "sha256": "c16449386f5b4510cb16c141fe5afa38065a7b1eb9f081aa80f2676409804e57"
+      },
+      {
+        "time_s": 20.353667,
+        "description": "F, The exercise bike crank and fan components stay in place.",
+        "source_id": "ZlnhGRr6INQ",
+        "path": "tests/evidence/frame-17.jpg",
+        "sha256": "43350159bb43f6c323786519fa1f3ce098e80e7e892a8ddd61221167ae50686b"
+      },
+      {
+        "time_s": 20.937583,
+        "description": "F, The exercise bike crank and fan components stay in place.",
+        "source_id": "ZlnhGRr6INQ",
+        "path": "tests/evidence/frame-18.jpg",
+        "sha256": "04f7fe275d1dcface802d36f30a65ca0fe8783ea048f3baec494cd5126f4ac2b"
+      },
+      {
+        "time_s": 48.9489,
+        "description": "G, just before cutoff",
+        "source_id": "xyMTKKDkCDk",
+        "path": "tests/evidence/frame-19.jpg",
+        "sha256": "cf77183aff829396fb714a3e8b2b3c7eb280e1e357baa7df305c90518610fc49"
+      },
+      {
+        "time_s": 49.416033,
+        "description": "G, The tractor runs without any large component detaching.",
+        "source_id": "xyMTKKDkCDk",
+        "path": "tests/evidence/frame-20.jpg",
+        "sha256": "b1018e6d21b5bf0656fbb1309e02f285849369e32f2d7405952907c068938549"
+      },
+      {
+        "time_s": 49.916533,
+        "description": "G, The tractor runs without any large component detaching.",
+        "source_id": "xyMTKKDkCDk",
+        "path": "tests/evidence/frame-21.jpg",
+        "sha256": "62fddf29795e971d50670b5ab83bb1577482dd8b53dc34649ab7d287b3019167"
+      },
+      {
+        "time_s": 17.966667,
+        "description": "H, just before cutoff",
+        "source_id": "t0I5U0zbfPc",
+        "path": "tests/evidence/frame-22.jpg",
+        "sha256": "17f3c1ac3f916787e0e6460c8723910925281f5c12e29e5d4801e004fb25d1a7"
+      },
+      {
+        "time_s": 18.466667,
+        "description": "H, The front grille of the pickup truck comes away and falls forward.",
+        "source_id": "t0I5U0zbfPc",
+        "path": "tests/evidence/frame-23.jpg",
+        "sha256": "c56d2fb02dc86a1cac29719c3ed7c66940fc6a3da080bc47d32549106571c19d"
+      },
+      {
+        "time_s": 18.8,
+        "description": "H, The front grille of the pickup truck comes away and falls forward.",
+        "source_id": "t0I5U0zbfPc",
+        "path": "tests/evidence/frame-24.jpg",
+        "sha256": "fcb0adfa6d5d234ec6563affd4e36ca04057f9966a6996ec43ade1924bea1159"
+      }
+    ],
+    "checks": [
+      "A — A wood lathe keeps turning. Only shavings are released.",
+      "B — The lat pulldown bar loses its overhead connection. The bar drops with the user’s hands and the cable slackens.",
+      "C — The exposed components and body panels of the racing car remain in place.",
+      "D — The long upper control panel comes off the modified washer and falls to the ground in front of it.",
+      "E — A large curved dark piece is ejected from the car near the front wheel.",
+      "F — The exercise bike crank and fan components stay in place.",
+      "G — The tractor runs without any large component detaching.",
+      "H — The front grille of the pickup truck comes away and falls forward."
+    ],
+    "forecast_windows_s": [
+      {
+        "source_id": "X21B_ViwsL0",
+        "interval_s": [
+          21.0,
+          22.0
+        ]
+      },
+      {
+        "source_id": "PvglJ7Z57Sw",
+        "interval_s": [
+          20.5,
+          21.5
+        ]
+      },
+      {
+        "source_id": "gZ6OZK2Qu60",
+        "interval_s": [
+          54.8,
+          55.8
+        ]
+      },
+      {
+        "source_id": "dq6T5BojXc8",
+        "interval_s": [
+          71.3,
+          72.3
+        ]
+      },
+      {
+        "source_id": "0kPwBHhGgoY",
+        "interval_s": [
+          19.8,
+          20.8
+        ]
+      },
+      {
+        "source_id": "ZlnhGRr6INQ",
+        "interval_s": [
+          20.0,
+          21.0
+        ]
+      },
+      {
+        "source_id": "xyMTKKDkCDk",
+        "interval_s": [
+          49.0,
+          50.0
+        ]
+      },
+      {
+        "source_id": "t0I5U0zbfPc",
+        "interval_s": [
+          18.0,
+          19.0
+        ]
+      }
+    ],
+    "scope": "These labels describe observed outcomes in eight recordings. They do not establish a dependable acoustic warning signal.",
+    "forecast_duration_s": 1
+  },
+  "overlapping_tasks": [],
+  "criterion": "All eight binary predictions in A through H order must match the observed outcomes exactly. No partial credit."
+}

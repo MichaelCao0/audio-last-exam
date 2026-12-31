@@ -1,0 +1,26 @@
+{
+  "answer": [
+    "side",
+    "back"
+  ],
+  "labels": {
+    "0": [
+      "on the side",
+      "on their side",
+      "side sleeping",
+      "lying on the side",
+      "lying on their side",
+      "side-lying",
+      "lateral"
+    ],
+    "1": [
+      "on the back",
+      "on their back",
+      "back sleeping",
+      "lying on the back",
+      "lying on their back",
+      "supine",
+      "lying flat"
+    ]
+  }
+}

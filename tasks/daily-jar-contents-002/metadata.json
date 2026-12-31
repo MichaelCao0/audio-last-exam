@@ -1,0 +1,218 @@
+{
+  "task_id": "daily-jar-contents-002",
+  "status": "pending_evaluation",
+  "review_id": "daily-jar-contents-002",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying hidden objects from overlapping shaking sounds",
+    "abilities": [
+      "1.2.3",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ],
+    "skill": "Identifying the contents of a mixture of five jars"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "pawjhX6sLSU",
+    "url": "https://www.youtube.com/watch?v=pawjhX6sLSU",
+    "title": "ASMR Shakerbox with Letitia Lickkit | Dial Baby Food Container Set",
+    "uploader": "Letitia Lickkit ASMR",
+    "original_sha256": "c2e90d500e69213bcd3ae6da5cc7eb7f292cd74acf71405095584dc67e6c1657"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "747723de0fc2652c9687fe2999eba0886a40c5954754fa256cf321323eb240f4",
+      "bytes": 1705004
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "d4867f653f181b4052938411effea4f7f77cef770779a83b536059fca8bde0a1",
+      "bytes": 1462042
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        594.72,
+        596.16
+      ],
+      [
+        507.32,
+        508.76
+      ],
+      [
+        610.08,
+        611.52
+      ],
+      [
+        300.32,
+        301.76
+      ],
+      [
+        246.0,
+        247.44
+      ],
+      [
+        102.0,
+        103.44
+      ],
+      [
+        429.24,
+        430.68
+      ],
+      [
+        300.32,
+        301.76
+      ],
+      [
+        594.72,
+        596.16
+      ],
+      [
+        507.32,
+        508.76
+      ],
+      [
+        246.0,
+        247.44
+      ],
+      [
+        610.08,
+        611.52
+      ],
+      [
+        429.24,
+        430.68
+      ],
+      [
+        102.0,
+        103.44
+      ],
+      [
+        300.32,
+        301.76
+      ]
+    ],
+    "interval_convention": "[start,end) in order of onset. Clips overlap in the assembled input.",
+    "input_start_s": [
+      0.52,
+      0.64,
+      0.76,
+      0.88,
+      1.0,
+      3.48,
+      3.6,
+      3.72,
+      3.84,
+      3.96,
+      6.44,
+      6.56,
+      6.68,
+      6.8,
+      6.92
+    ],
+    "segment_lengths_s": [
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.44
+    ],
+    "audio_duration_s": 8.88,
+    "video_duration_s": 8.88,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "video_fps": 25,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "description": "Five independently filmed shakes are composited in each round. The jar and neighboring contents are masked. Each panel retains its original motion and sound, with still frames outside the active interval. Normalize each mono clip with 10 ms fades, stagger starts by 0.12 s and sum the signals with a common gain. The WAV duplicates the decoded mono mix of the reviewed AAC input on both channels. There are no directional cues from stereo. Recordings may recur across rounds. The gold frame is a visual cue only."
+  },
+  "ground_truth_check": {
+    "method": "Match each source interval to the recorded item reveal and use the mix log to identify the set of five items in the gold-bordered second round. The labels are verifiable, but the overlapping sounds may be ambiguous. These are edited mixtures of individual recordings.",
+    "record": "tests/evidence/mix.json",
+    "record_sha256": "b0fd5fb9a0826ee2079a12015897cfd7e02501c64108321433f4e7eec932f3f2",
+    "frames": [
+      {
+        "path": "tests/evidence/item-1.jpg",
+        "sha256": "7ac79c0d336fd4027e10d1816807d42f402b1d340d3c0ef4bec6998e4c9c2ae0",
+        "bytes": 95038,
+        "time_s": 187,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: dried corn kernels."
+      },
+      {
+        "path": "tests/evidence/item-2.jpg",
+        "sha256": "43c4bab8745e393ccd673738f85a57436d0a93ad5518ebf66c9dd85ea46e3dcd",
+        "bytes": 102401,
+        "time_s": 276,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: gold sequins."
+      },
+      {
+        "path": "tests/evidence/item-3.jpg",
+        "sha256": "b39d1f13ae06c06f614231d6d1ccfdebe4b0d635aa1fdd526b2677db9f580792",
+        "bytes": 97174,
+        "time_s": 328,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: plastic coins."
+      },
+      {
+        "path": "tests/evidence/item-4.jpg",
+        "sha256": "24072b68a7dcfe888afd0654d214a79d7b6c0ddb84c5d3aa125e9986c30106c7",
+        "bytes": 99914,
+        "time_s": 584,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: walnut."
+      },
+      {
+        "path": "tests/evidence/item-5.jpg",
+        "sha256": "2828f12b1d5bcc59657b65f77aba00077b59af1e459ed8350c5d23f92b971b1d",
+        "bytes": 100436,
+        "time_s": 458.5,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: buttons."
+      },
+      {
+        "path": "tests/evidence/item-6.jpg",
+        "sha256": "2abc8b3582f0e9aa5f7d9fb357c7d6fca747fe73dec216acd19241586708e1dc",
+        "bytes": 94446,
+        "time_s": 527.5,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: round beads."
+      },
+      {
+        "path": "tests/evidence/item-7.jpg",
+        "sha256": "7560005e63510377073880c9511fa9e8d4ef892d9033a7275f50811d31f1d12c",
+        "bytes": 89023,
+        "time_s": 625.5,
+        "source_id": "pawjhX6sLSU",
+        "description": "Original item reveal: tubular crimp beads."
+      }
+    ]
+  },
+  "overlapping_tasks": [
+    "daily-jar-contents-001"
+  ]
+}

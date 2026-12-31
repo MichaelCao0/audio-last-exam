@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/ind-vehicle-gear-001"
+version = "ale-20261229.2"
+description = "Identify the gear in each of 12 audiovisual clips in order."
+keywords = ["ale", "audio-reasoning", "ind"]
+
+[metadata]
+review_id = "ind-vehicle-gear-001"
+domain = "ind"
+abilities = ["1.2.3", "2.1", "3.1", "3.2"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Industrial Manufacturing"
+taxonomy_l2 = "Vehicle gear selection"
+ability = "Cause and state"
+modality = "Audio with full video"
+exploratory = true
+audio_duration_sec = 24
+video_duration_sec = 24
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

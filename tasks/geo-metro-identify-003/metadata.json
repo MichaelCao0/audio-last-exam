@@ -1,0 +1,91 @@
+{
+  "task_id": "geo-metro-identify-003",
+  "status": "pending_evaluation",
+  "review_id": "geo-metro-identify-003",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Train model and station",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "IK0QUyyn3So",
+    "url": "https://www.youtube.com/watch?v=IK0QUyyn3So",
+    "title": "Track Joint Sound -- SMRT KHI C151 027/028 arriving Outram Park",
+    "uploader": "Singapore Trains Memories Shorts",
+    "original_sha256": "39780e09715e92f9a564f8614675492af0ff24b7d8c36701077caaa60855a76b"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4dac80a71dbafdad5afae85745e0c7c21227ddbc46c19fce4084d40f14ba93fa",
+      "bytes": 1728044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        27.0,
+        36.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 9.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      9.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The creator identifies C151 units 027 and 028 at Outram Park. The platform footage provides a cross-check.",
+    "frames": [
+      {
+        "time_s": 27.1,
+        "description": "Platform surroundings",
+        "source_id": "IK0QUyyn3So",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "b5627d88ae0a68d0245e52f323089baf02c70636c608c46955276647f4cad1b3"
+      },
+      {
+        "time_s": 33.4,
+        "description": "Track joint sound",
+        "source_id": "IK0QUyyn3So",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "f02c780e1430ee43c4fb73997686aaa05a417f1e8437e724935a6dc4b5d85b94"
+      },
+      {
+        "time_s": 42.1,
+        "description": "Train body",
+        "source_id": "IK0QUyyn3So",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "a8c300df4b6b2b789dcdd723030b6bb3ec0f17c744b55422847399fdab9161df"
+      }
+    ],
+    "checks": [
+      "C151 or KHI C151",
+      "Outram Park or Outram Park Station"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both the model and the station must match."
+}

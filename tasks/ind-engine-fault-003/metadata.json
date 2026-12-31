@@ -1,0 +1,94 @@
+{
+  "task_id": "ind-engine-fault-003",
+  "status": "pending_evaluation",
+  "review_id": "ind-engine-fault-003",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine diagnostics",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "pQyeTUqgSaY",
+    "url": "https://www.youtube.com/watch?v=pQyeTUqgSaY",
+    "title": "Range Rover 5.0 Timing Chain Noise Before and After Tensioner Replacement",
+    "uploader": "Ross Norwood",
+    "original_sha256": "61d6f8b44e5618ff9295c85925c05c12349d72e95b7fd9d94d8008c99c0c1c5e"
+  },
+  "modality": "Audio with still images",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "5148ddd5405fb1b04f263839f2d9c455aae6d1362be6ccb717dd978fb7a8c40f",
+      "bytes": 1728044
+    },
+    {
+      "path": "environment/assets/image1.jpg",
+      "sha256": "b32aaecbb41db300a54a15bd5e98bab5c0a58ac3b58ce19ead7b8e2673c2a64f",
+      "bytes": 126130
+    },
+    {
+      "path": "environment/assets/image2.jpg",
+      "sha256": "cfae6f486e0b1610568ea1b5610cdeeef32ff25325177a8bc2870ec19f65f574",
+      "bytes": 54724
+    },
+    {
+      "path": "environment/assets/image3.jpg",
+      "sha256": "3cefc36be6bdb9b1b1310f6bb71e1ab033c4fc2ead602eb28b0940fb6c4801a7",
+      "bytes": 63715
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        9.0,
+        18.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [
+      10.0,
+      13.0,
+      16.0
+    ],
+    "audio_duration_s": 9.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The creator states that only the tensioner was replaced. Compare the noise with the sound after the repair, starting around 00:48.",
+    "frames": [
+      {
+        "time_s": 13.0,
+        "description": "Before repair",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "cfae6f486e0b1610568ea1b5610cdeeef32ff25325177a8bc2870ec19f65f574"
+      },
+      {
+        "time_s": 52.0,
+        "description": "After repair for comparison",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "adbe0e978ee42d904b6124fc48833078216b36591d6b3756a08c29414c298fb4"
+      }
+    ]
+  },
+  "overlapping_tasks": [
+    "ind-engine-fault-005"
+  ],
+  "criterion": "Identify both the mechanism and the part. General engine noise or failure of the entire assembly is insufficient."
+}

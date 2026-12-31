@@ -1,0 +1,76 @@
+{
+  "task_id": "daily-loading-crew-005",
+  "status": "pending_evaluation",
+  "review_id": "daily-loading-crew-005",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying cargo loaded onto a pickup",
+    "abilities": [
+      "2.1",
+      "2.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "i45KC8Ac79Y",
+    "url": "https://www.youtube.com/watch?v=i45KC8Ac79Y",
+    "title": "Loading a Pickup Truck Full of Timber by Hand",
+    "uploader": "Woodline Craft",
+    "original_sha256": "5b0d8e510815f1fda8eeb9d51742c285adcf17c1faa7c16046f0b9d95bb18e59"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "5be011ad0223fdaaa467b8381fac689a092aeaca8956df6614f559a342bc884b",
+      "bytes": 2150444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        127.5,
+        138.7
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 11.2,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      11.2
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The workers place logs in the truck bed. Several heavy impacts are interspersed with rolling and scraping. Animal sounds come from the surroundings. The material remains ambiguous from sound alone.",
+    "frames": [
+      {
+        "time_s": 132.0,
+        "description": "Logs loaded onto truck",
+        "source_id": "i45KC8Ac79Y",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "e464477aeda8dac33473577df3b28c7016e6815dfc0cc3db0977a2c2e1bae32c"
+      }
+    ],
+    "checks": [
+      "Logs, round logs, log sections or tree trunks. Planks, strips or wood alone are insufficient"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Identify the material and its physical form. Species, length and quantity are unnecessary."
+}

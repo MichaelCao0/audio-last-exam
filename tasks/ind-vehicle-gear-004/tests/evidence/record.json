@@ -1,0 +1,150 @@
+{
+  "frame_rate": 25,
+  "zero_based": true,
+  "clips": [
+    {
+      "slot": 1,
+      "center_s": 1,
+      "kmh": 148,
+      "audio_hz": 417,
+      "hz_per_kmh": 2.8176,
+      "reference_hud_frame": 6832,
+      "video_frame": 6832,
+      "audio_frame": 6832,
+      "native_sync": true,
+      "answer": 3
+    },
+    {
+      "slot": 2,
+      "center_s": 3,
+      "kmh": 228,
+      "audio_hz": 416,
+      "hz_per_kmh": 1.8246,
+      "reference_hud_frame": 10455,
+      "video_frame": 10455,
+      "audio_frame": 10455,
+      "native_sync": true,
+      "answer": 5
+    },
+    {
+      "slot": 3,
+      "center_s": 5,
+      "kmh": 155,
+      "audio_hz": 345,
+      "hz_per_kmh": 2.2258,
+      "reference_hud_frame": 3772,
+      "video_frame": 3772,
+      "audio_frame": 3772,
+      "native_sync": true,
+      "answer": 4
+    },
+    {
+      "slot": 4,
+      "center_s": 7,
+      "kmh": 143,
+      "audio_hz": 413,
+      "hz_per_kmh": 2.8881,
+      "reference_hud_frame": 4954,
+      "video_frame": 4954,
+      "audio_frame": 4954,
+      "native_sync": true,
+      "answer": 3
+    },
+    {
+      "slot": 5,
+      "center_s": 9,
+      "kmh": 151,
+      "audio_hz": 352,
+      "hz_per_kmh": 2.3311,
+      "reference_hud_frame": 7227,
+      "video_frame": 7227,
+      "audio_frame": 7227,
+      "native_sync": true,
+      "answer": 4
+    },
+    {
+      "slot": 6,
+      "center_s": 11,
+      "kmh": 228,
+      "audio_hz": 372,
+      "hz_per_kmh": 1.6316,
+      "reference_hud_frame": 2321,
+      "video_frame": 2321,
+      "audio_frame": 2321,
+      "native_sync": true,
+      "answer": 6
+    },
+    {
+      "slot": 7,
+      "center_s": 13,
+      "kmh": 148,
+      "audio_hz": 328,
+      "hz_per_kmh": 2.2162,
+      "reference_hud_frame": 8341,
+      "video_frame": 8341,
+      "audio_frame": 8341,
+      "native_sync": true,
+      "answer": 4
+    },
+    {
+      "slot": 8,
+      "center_s": 15,
+      "kmh": 196,
+      "audio_hz": 366,
+      "hz_per_kmh": 1.8673,
+      "reference_hud_frame": 8520,
+      "video_frame": 8520,
+      "audio_frame": 8520,
+      "native_sync": true,
+      "answer": 5
+    },
+    {
+      "slot": 9,
+      "center_s": 17,
+      "kmh": 151,
+      "audio_hz": 427,
+      "hz_per_kmh": 2.8278,
+      "reference_hud_frame": 6898,
+      "video_frame": 6898,
+      "audio_frame": 6898,
+      "native_sync": true,
+      "answer": 3
+    },
+    {
+      "slot": 10,
+      "center_s": 19,
+      "kmh": 196,
+      "audio_hz": 423,
+      "hz_per_kmh": 2.1582,
+      "reference_hud_frame": 3875,
+      "video_frame": 3875,
+      "audio_frame": 3875,
+      "native_sync": true,
+      "answer": 4
+    },
+    {
+      "slot": 11,
+      "center_s": 21,
+      "kmh": 155,
+      "audio_hz": 444,
+      "hz_per_kmh": 2.8645,
+      "reference_hud_frame": 143,
+      "video_frame": 143,
+      "audio_frame": 143,
+      "native_sync": true,
+      "answer": 3
+    },
+    {
+      "slot": 12,
+      "center_s": 23,
+      "kmh": 143,
+      "audio_hz": 330,
+      "hz_per_kmh": 2.3077,
+      "reference_hud_frame": 9363,
+      "video_frame": 9363,
+      "audio_frame": 9363,
+      "native_sync": true,
+      "answer": 4
+    }
+  ]
+}

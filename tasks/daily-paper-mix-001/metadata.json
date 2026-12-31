@@ -1,0 +1,142 @@
+{
+  "task_id": "daily-paper-mix-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-paper-mix-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Detecting mixed paper stock",
+    "abilities": [
+      "1.2.3",
+      "1.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LP01",
+    "url": null,
+    "title": "Video 1 · LP01",
+    "uploader": null,
+    "original_sha256": "a5c114c07c52968b7cf979c64420ded78ca5b7b09af00896e1280b93c5c878c7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "0f73a8830ce285057cb80b1ae8423262e70973eecc71df043c011825fc67b891",
+      "bytes": 466604
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        12.68,
+        13.72
+      ],
+      [
+        18.86,
+        19.9
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 2.43,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      1.39,
+      1.04
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.6239920595268382,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "silence_after_s": [
+      0.35,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "local-LP01",
+      "local-LP02"
+    ],
+    "sequential_sources": [
+      {
+        "id": "local-LP01",
+        "title": "Video 1 · LP01",
+        "original_sha256": "a5c114c07c52968b7cf979c64420ded78ca5b7b09af00896e1280b93c5c878c7",
+        "platform": "author-recording",
+        "source_interval_s": [
+          12.68,
+          13.72
+        ]
+      },
+      {
+        "id": "local-LP02",
+        "title": "Video 2 · LP02",
+        "original_sha256": "97142296628c31c68b7384d7634030b1ac92228d279e49d3697a3d5d54010102",
+        "platform": "author-recording",
+        "source_interval_s": [
+          18.86,
+          19.9
+        ]
+      }
+    ]
+  },
+  "ground_truth_check": {
+    "method": "A comes from the first stack in video 1, with uniform stock. B comes from video 2 and includes one sheet of different material. Both clips retain just the cut, with matched RMS levels and a 0.35 s gap.",
+    "frames": [
+      {
+        "time_s": 2.2,
+        "description": "A, uniform paper",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "3fdb4fe0694fcbae4554d0f2caa9adda2fb441682a01fdad7ac30f3ab8929422"
+      },
+      {
+        "time_s": 13.04,
+        "description": "A, cutting",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "66e06fb9dfd4b22a2594de4317b85c031aeeddc7d2e077020263c1f24fda5e38"
+      },
+      {
+        "time_s": 3.4,
+        "description": "B, comparing paper types",
+        "source_id": "local-LP02",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "c638edb802554e61ad6cbfae8fbbe3bb1ec0623757761a339c2b3d980c49e363"
+      },
+      {
+        "time_s": 12.2,
+        "description": "B, side of stack",
+        "source_id": "local-LP02",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "2ac184bbd515111ea9fad17397f7b9b94034f6749a24c767d5748919cb22c56a"
+      },
+      {
+        "time_s": 19.22,
+        "description": "B, cutting",
+        "source_id": "local-LP02",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "e8bc27d379f366db02a1e38e19593da94ab84d16f136ce3a909d452e83d32b72"
+      }
+    ],
+    "checks": [
+      "A or B"
+    ]
+  },
+  "overlapping_tasks": [
+    "daily-paper-layers-001"
+  ],
+  "criterion": "Select only the clip containing different stock. Selecting both, neither or the wrong clip fails."
+}

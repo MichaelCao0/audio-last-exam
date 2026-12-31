@@ -1,0 +1,70 @@
+{
+  "answer": [
+    "pass bricks from outside the truck",
+    "receive and stack bricks in the truck bed",
+    "load bricks independently"
+  ],
+  "normalization": "phrase",
+  "unordered": true,
+  "labels": {
+    "0": [
+      "pass bricks outside the truck",
+      "pass bricks from the ground",
+      "passes bricks from outside the truck",
+      "outside the truck passing bricks",
+      "outside the truck passes bricks",
+      "outside passing bricks",
+      "outside the truck, passing bricks",
+      "outside the truck, passes bricks",
+      "outside the truck, handing up bricks",
+      "hand bricks up from outside the truck",
+      "pass bricks up from outside the truck",
+      "outside the truck handing up bricks",
+      "pass bricks up from the ground",
+      "pass bricks from outside",
+      "passing bricks from outside the truck",
+      "passing bricks up from the ground",
+      "pass bricks into the truck from outside",
+      "outside the truck handing bricks to the worker inside",
+      "passes bricks up from the ground"
+    ],
+    "1": [
+      "receive and stack bricks inside the truck",
+      "receive and stack bricks in the truck",
+      "receives and stacks bricks in the truck bed",
+      "receives and stacks bricks inside the truck",
+      "inside the truck receiving and stacking bricks",
+      "in the truck bed receiving and stacking bricks",
+      "inside receiving and stacking bricks",
+      "inside the truck, receiving and stacking bricks",
+      "inside the truck, receives and stacks bricks",
+      "inside the truck receives and stacks bricks",
+      "in the truck bed, receiving and stacking bricks",
+      "receiving and stacking bricks in the truck bed",
+      "receiving and stacking bricks inside the truck",
+      "receive and stack bricks on the truck",
+      "receive and stack bricks in the bed",
+      "receives and stacks bricks in the truck"
+    ],
+    "2": [
+      "loads bricks independently",
+      "loading bricks independently",
+      "load bricks alone",
+      "loads bricks alone",
+      "load bricks solo",
+      "load bricks on their own",
+      "loading bricks alone",
+      "independently loading bricks",
+      "independently loads bricks",
+      "independently load bricks",
+      "load bricks independently on the other side",
+      "loads bricks independently on the other side",
+      "load bricks on the other side independently",
+      "load bricks independently from the other side",
+      "load independently",
+      "load bricks by themselves",
+      "load bricks independently outside the truck",
+      "loads bricks independently from the other side"
+    ]
+  }
+}

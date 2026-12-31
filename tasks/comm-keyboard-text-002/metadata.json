@@ -1,0 +1,114 @@
+{
+  "task_id": "comm-keyboard-text-002",
+  "status": "pending_evaluation",
+  "review_id": "comm-keyboard-text-002",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Keystroke transcription",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "XBh-qFWqsiU",
+    "url": "https://www.youtube.com/watch?v=XBh-qFWqsiU",
+    "title": "93 WPM Typing Speed Test 🔥 | Mechanical Keyboard Typing | Monkeytype",
+    "uploader": "Typing With Aarya",
+    "original_sha256": "fc70ecd911e27e588465b67c7cb9032bec696fee17d7c75e8548389927256864"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "739b0a232a8cab0c69815ddcece698e4e29f1d80922e4daef9c65656fb3dbdff",
+      "bytes": 53804
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1.015,
+        1.085
+      ],
+      [
+        1.165,
+        1.235
+      ],
+      [
+        1.295,
+        1.365
+      ],
+      [
+        1.525,
+        1.595
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.28,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 1,
+    "additional_tracks": [],
+    "segment_lengths_s": [
+      0.07,
+      0.07,
+      0.07,
+      0.07
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Use the four keystrokes for the second word in a public typing test. Check the highlighted letters and cursor advance. The screen and audio may be slightly offset.",
+    "frames": [
+      {
+        "time_s": 0.91,
+        "description": "First word hold complete",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0cb337592931cda19bb68f4ebd5a109792172c0712d6fa4756eed84e3beee7e9",
+        "source_id": "XBh-qFWqsiU"
+      },
+      {
+        "time_s": 1.27,
+        "description": "Two letters typed",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "5f71191c44c2e3e61dd19b973aac06a72c2bff393c2add1a166fbdc85c0e5515",
+        "source_id": "XBh-qFWqsiU"
+      },
+      {
+        "time_s": 1.4,
+        "description": "Third letter entered",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "07999b4b251042d86c7507be173e72a8677bbd6442dd3ba273235aa373e93d21",
+        "source_id": "XBh-qFWqsiU"
+      },
+      {
+        "time_s": 1.58,
+        "description": "Word this complete",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "263dcd55e15bd83f60d016ebbe91ef752486e72d9e680463143e018fa8953a9e",
+        "source_id": "XBh-qFWqsiU"
+      }
+    ],
+    "checks": [
+      "The full word this, ignoring case"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Require the four English letters in order, ignoring case only. Reject punctuation and whitespace."
+}

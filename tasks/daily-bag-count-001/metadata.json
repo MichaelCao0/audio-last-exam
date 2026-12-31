@@ -1,0 +1,85 @@
+{
+  "task_id": "daily-bag-count-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-bag-count-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting bells in a bag",
+    "abilities": [
+      "1.2.3",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "S01",
+    "url": "",
+    "title": "Counting objects in a bag / Video 1.mp4",
+    "uploader": "Contributor-supplied footage",
+    "original_sha256": "2c82e7fff264291cebaa6a2bad7c211ba72fdca174ab95ec1b95a393c2ccdd30"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4f89e806cde8488bc0e085cac13fef8c735eb52dd4aa658fa126f06b4ac0fc56",
+      "bytes": 2265644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.2,
+        12.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 11.8,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      11.8
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Count the bells spread out after the bag is emptied.",
+    "frames": [
+      {
+        "time_s": 4.0,
+        "description": "Bag shaken",
+        "source_id": "S01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "dc38c715f80625c9f1beebf6608bdd271f8784d4059f7c781f3f621dd59a602a"
+      },
+      {
+        "time_s": 22.2,
+        "description": "Count after emptying",
+        "source_id": "S01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "1f53a068e4fa38c45712e5ea578bb2769d00c636151c5c4163f82a7cfe0b02f8"
+      }
+    ],
+    "checks": [
+      "Total bell count"
+    ],
+    "record_sha256": "3a4b8c800c89c7e9565d8bd0812fc25159c37646859f0827ad92edcee9b7cbe3",
+    "label_basis": "Use the supplied original footage to count the items after the bag is opened."
+  },
+  "overlapping_tasks": [],
+  "criterion": "The exact number of bells is required. Count each bell once even when it rings repeatedly."
+}

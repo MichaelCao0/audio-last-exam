@@ -1,0 +1,569 @@
+{
+  "task_id": "ind-tap-map-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-tap-map-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Mapping a hidden pattern by tapping",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Reconstructing spaces"
+    ],
+    "skill": "Combine a shuffled sequence of probe positions with recorded tap sounds to reconstruct a hidden grid pattern."
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "VgrMJK9DZLY",
+    "url": "https://www.youtube.com/watch?v=VgrMJK9DZLY",
+    "title": "P2 T3 Composite Tap Test",
+    "uploader": "M Level 3 Structures",
+    "upload_date": "20220527",
+    "original_sha256": "dcc3575ed1a1fa5d317769e8aa4dd32445297a2ca60e1baedde5f52654b08795"
+  },
+  "sources": [
+    {
+      "platform": "youtube",
+      "id": "VgrMJK9DZLY",
+      "url": "https://www.youtube.com/watch?v=VgrMJK9DZLY",
+      "title": "P2 T3 Composite Tap Test",
+      "uploader": "M Level 3 Structures",
+      "upload_date": "20220527",
+      "original_sha256": "dcc3575ed1a1fa5d317769e8aa4dd32445297a2ca60e1baedde5f52654b08795"
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 9792044,
+      "sha256": "9bcb2f05e4e71048049f393ca68f25c54a53db57f20cc5ec39d37287f7407145"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 7182607,
+      "sha256": "c909ad8b9f677bb133783a9ebea19fdb99ba25e775d7dfc9a261730e6769f61d"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        311.811,
+        311.923
+      ],
+      [
+        349.868,
+        349.98
+      ],
+      [
+        297.083,
+        297.195
+      ],
+      [
+        311.958,
+        312.07
+      ],
+      [
+        338.017,
+        338.129
+      ],
+      [
+        340.547,
+        340.659
+      ],
+      [
+        316.001,
+        316.113
+      ],
+      [
+        340.403,
+        340.515
+      ],
+      [
+        294.331,
+        294.443
+      ],
+      [
+        315.807,
+        315.919
+      ],
+      [
+        259.917,
+        260.029
+      ],
+      [
+        349.214,
+        349.326
+      ],
+      [
+        318.567,
+        318.679
+      ],
+      [
+        312.114,
+        312.226
+      ],
+      [
+        261.19,
+        261.302
+      ],
+      [
+        349.577,
+        349.689
+      ],
+      [
+        262.178,
+        262.29
+      ],
+      [
+        295.984,
+        296.096
+      ],
+      [
+        332.686,
+        332.798
+      ],
+      [
+        258.794,
+        258.906
+      ],
+      [
+        319.619,
+        319.731
+      ],
+      [
+        249.512,
+        249.624
+      ],
+      [
+        249.837,
+        249.949
+      ],
+      [
+        292.97,
+        293.082
+      ],
+      [
+        294.996,
+        295.108
+      ],
+      [
+        311.294,
+        311.406
+      ],
+      [
+        312.777,
+        312.889
+      ],
+      [
+        316.921,
+        317.033
+      ],
+      [
+        347.187,
+        347.299
+      ],
+      [
+        334.086,
+        334.198
+      ],
+      [
+        311.464,
+        311.576
+      ],
+      [
+        297.628,
+        297.74
+      ],
+      [
+        343.27,
+        343.382
+      ],
+      [
+        350.513,
+        350.625
+      ],
+      [
+        338.466,
+        338.578
+      ],
+      [
+        260.828,
+        260.94
+      ],
+      [
+        249.668,
+        249.78
+      ],
+      [
+        349.075,
+        349.187
+      ],
+      [
+        260.083,
+        260.195
+      ],
+      [
+        261.735,
+        261.847
+      ],
+      [
+        316.394,
+        316.506
+      ],
+      [
+        290.302,
+        290.414
+      ],
+      [
+        260.254,
+        260.366
+      ],
+      [
+        260.447,
+        260.559
+      ],
+      [
+        333.926,
+        334.038
+      ],
+      [
+        332.851,
+        332.963
+      ],
+      [
+        290.946,
+        291.058
+      ],
+      [
+        261.557,
+        261.669
+      ],
+      [
+        348.632,
+        348.744
+      ],
+      [
+        309.799,
+        309.911
+      ],
+      [
+        294.828,
+        294.94
+      ]
+    ],
+    "interval_convention": "[start,end) on the source clock in playback order",
+    "video_duration_s": 51,
+    "still_times_s": [],
+    "audio_duration_s": 51,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112,
+      0.112
+    ],
+    "input_start_s": [
+      0.384,
+      1.384,
+      2.384,
+      3.384,
+      4.384,
+      5.384,
+      6.384,
+      7.384,
+      8.384,
+      9.384,
+      10.384,
+      11.384,
+      12.384,
+      13.384,
+      14.384,
+      15.384,
+      16.384,
+      17.384,
+      18.384,
+      19.384,
+      20.384,
+      21.384,
+      22.384,
+      23.384,
+      24.384,
+      25.384,
+      26.384,
+      27.384,
+      28.384,
+      29.384,
+      30.384,
+      31.384,
+      32.384,
+      33.384,
+      34.384,
+      35.384,
+      36.384,
+      37.384,
+      38.384,
+      39.384,
+      40.384,
+      41.384,
+      42.384,
+      43.384,
+      44.384,
+      45.384,
+      46.384,
+      47.384,
+      48.384,
+      49.384,
+      50.384
+    ],
+    "segment_gains": [
+      4.567262621762695,
+      0.8244551073598664,
+      2.0619487006514388,
+      3.568030943662065,
+      2.8225230205138634,
+      1.8500793615664692,
+      0.8778171038797618,
+      1.7264834884481095,
+      2.515240414437214,
+      1.0652595175482689,
+      3.8430590756497147,
+      1.8105920212122153,
+      0.7432865849077374,
+      3.2159791380328224,
+      1.0185739571430776,
+      1.9951852190144215,
+      1.4346444165819567,
+      2.607106008954673,
+      0.8901586657784433,
+      1.2627312788592888,
+      0.7068489945614106,
+      1.2898907005270042,
+      1.1880327967041608,
+      1.3410552637626518,
+      2.1996928193649374,
+      0.7394952812438188,
+      0.7111166034803494,
+      1.7757608640365512,
+      0.8807226483808523,
+      3.4044598564667736,
+      1.1708554926932002,
+      2.3123658132066542,
+      1.0499451211466897,
+      3.8094536176002016,
+      1.8111773204218655,
+      1.1534461857799958,
+      1.7496930359161145,
+      2.5400140294214126,
+      2.336118691180489,
+      1.6536512137049564,
+      0.7610920448789675,
+      1.3423092737452516,
+      1.981381853444677,
+      0.7648607362309693,
+      3.249175966724419,
+      0.9464390425445646,
+      2.5194225240161354,
+      1.7892565205068178,
+      0.9999463189650805,
+      0.7405895093699971,
+      2.3770505246412754
+    ],
+    "mono_mix": false,
+    "channel_note": "Both source channels retained with a common gain. The original is nearly mono. All spatial labels come from the displayed coordinates, never from interchannel differences.",
+    "details": "Decode to 48 kHz stereo PCM. Take 16 ms before each onset and 96 ms after. Apply 5 ms linear fade in, 15 ms fade out and a shared peak target of 0.72 per event. Pad to one second per tap with onset at 400 ms. The left 1280 by 720 pixels show five original frames per impact, centered at 400 ms and held to fill the one-second slot. The right 720 by 720 pixels show calibration and a simulated 7 by 7 scan. Only the highlighted grid gives the assigned coordinates. The camera and audio use the same source strikes.",
+    "camera_onsets_s": [
+      311.827,
+      349.884,
+      297.099,
+      311.974,
+      338.033,
+      340.563,
+      316.017,
+      340.419,
+      294.347,
+      315.823,
+      259.933,
+      349.23,
+      318.583,
+      312.13,
+      261.206,
+      349.593,
+      262.194,
+      296.0,
+      332.702,
+      258.81,
+      319.635,
+      249.528,
+      249.853,
+      292.986,
+      295.012,
+      311.31,
+      312.793,
+      316.937,
+      347.203,
+      334.102,
+      311.48,
+      297.644,
+      343.286,
+      350.529,
+      338.482,
+      260.844,
+      249.684,
+      349.091,
+      260.099,
+      261.751,
+      316.41,
+      290.318,
+      260.27,
+      260.463,
+      333.942,
+      332.867,
+      290.962,
+      261.573,
+      348.648,
+      309.815,
+      294.844
+    ],
+    "camera_matches_audio": true
+  },
+  "ground_truth_check": {
+    "method": "The construction record assigns inside and outside tap samples to cells in the hidden mask. Recover the grid from the displayed coordinates and the two reference tones. The mask is a simulation, not a measured defect in the source panel. Run python tests/evidence/audit.py from the task directory with NumPy, FFmpeg and ffprobe to recompute the response from the released inputs. The review MP4 has a compressed mono preview track. Use the separate PCM recording for measurement.",
+    "frames": [
+      {
+        "path": "tests/evidence/frame-01.jpg",
+        "bytes": 67745,
+        "sha256": "49f5d1438ae94aae73493d896104fa3b7afa5112b659b36826c46a9f674f4152",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 311.8333333,
+        "description": "Source of recorded tap 1. The displayed grid coordinate is simulated and is independent of this camera view."
+      },
+      {
+        "path": "tests/evidence/frame-02.jpg",
+        "bytes": 62773,
+        "sha256": "8dbedf7c263e40567de69c3739508c59254587085f8fc313e2106fa35d54e4cc",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 349.9,
+        "description": "Source of recorded tap 2. The displayed grid coordinate is simulated and is independent of this camera view."
+      },
+      {
+        "path": "tests/evidence/frame-03.jpg",
+        "bytes": 68887,
+        "sha256": "751bb5f941707349d12a4c08a72c312086e577af4cd24d12ded8ac034a831fc7",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 297.1,
+        "description": "Source of recorded tap 3. The displayed grid coordinate is simulated and is independent of this camera view."
+      },
+      {
+        "path": "tests/evidence/frame-04.jpg",
+        "bytes": 67401,
+        "sha256": "9788790e56aa82bb6864c1c55ea363ceab68279f853604fe880b4becd0266685",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 311.9666667,
+        "description": "Source of recorded tap 4. The displayed grid coordinate is simulated and is independent of this camera view."
+      }
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/observations.json",
+        "bytes": 23761,
+        "sha256": "1cc51951acc3901d9d28b475cf94272f4dc14b86038e5b883e859be3450029d2"
+      },
+      {
+        "path": "tests/evidence/audit.py",
+        "bytes": 3744,
+        "sha256": "dc5fdef17eebccc3f47e669386cf1c746f76a582b16daf3cb445e1a35423b523"
+      },
+      {
+        "path": "tests/evidence/reference.mp4",
+        "bytes": 7398376,
+        "sha256": "d40a79bd02568b03646d1d05516bc86979b82a3f6baca203d9dd6f20392d0410"
+      }
+    ],
+    "record": "tests/evidence/observations.json",
+    "record_sha256": "1cc51951acc3901d9d28b475cf94272f4dc14b86038e5b883e859be3450029d2",
+    "checks": [
+      "Original video digest",
+      "Source times and gains",
+      "Contact location or simulated scan coordinates",
+      "Acoustic class replay",
+      "Exact response shape"
+    ]
+  },
+  "overlapping_tasks": [
+    "ind-tap-map-002",
+    "ind-tap-map-003",
+    "ind-tap-map-004"
+  ],
+  "criterion": "Exact 7 by 7 mask as seven ordered strings of seven binary digits. All cells must match.",
+  "primary_dimension": "Decoding",
+  "visual_provenance": {
+    "source_id": "VgrMJK9DZLY",
+    "silent": true,
+    "full_duration": true,
+    "details": "The left 1280 by 720 pixels show five original frames per impact, centered at 400 ms and held to fill the one-second slot. The right 720 by 720 pixels show calibration and a simulated 7 by 7 scan. Only the highlighted grid gives the assigned coordinates. The camera and audio use the same source strikes."
+  },
+  "rights": {
+    "author": "M Level 3 Structures",
+    "source_url": "https://www.youtube.com/watch?v=VgrMJK9DZLY",
+    "license": "Redistribution permission not verified.",
+    "changes": "Decode to 48 kHz stereo PCM. Take 16 ms before each onset and 96 ms after. Apply 5 ms linear fade in, 15 ms fade out and a shared peak target of 0.72 per event. Pad to one second per tap with onset at 400 ms. The left 1280 by 720 pixels show five original frames per impact, centered at 400 ms and held to fill the one-second slot. The right 720 by 720 pixels show calibration and a simulated 7 by 7 scan. Only the highlighted grid gives the assigned coordinates. The camera and audio use the same source strikes."
+  }
+}

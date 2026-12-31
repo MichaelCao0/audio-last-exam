@@ -1,0 +1,154 @@
+{
+  "task_id": "bio-bird-mixture-003",
+  "status": "pending_evaluation",
+  "review_id": "bio-bird-mixture-003",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Identifying multiple bird species",
+    "abilities": [
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "LUMI4yO8g88",
+    "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+    "title": "25 Pacific Northwest Bird Sounds",
+    "uploader": "Navarre's Wild Shots",
+    "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "3f2222db508a311fdac9e0d703f36113e74b785bcbb77a747caf89b999d2af59",
+      "bytes": 998444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 5.2,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      5.2
+    ],
+    "additional_tracks": [
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          0.63,
+          4.97
+        ],
+        "offset_s": 0,
+        "gain_before_master": 2.430814119258484,
+        "label": "Steller’s Jay"
+      },
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          6.63,
+          10.97
+        ],
+        "offset_s": 0.39,
+        "gain_before_master": 1.7082771882510641,
+        "label": "White-crowned Sparrow"
+      },
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          18.63,
+          22.97
+        ],
+        "offset_s": 0.86,
+        "gain_before_master": 2.9297846618435837,
+        "label": "Pacific Wren"
+      }
+    ],
+    "master_gain": 1.2067936500584537,
+    "equalize_segments_rms": false,
+    "mono_mix": true,
+    "silent_base_s": 5.2,
+    "mix": "All audible material comes from additional_tracks. Interval endpoints are exclusive.",
+    "active_intervals_s": [
+      [
+        0,
+        4.34
+      ],
+      [
+        0.39,
+        4.73
+      ],
+      [
+        0.86,
+        5.2
+      ]
+    ]
+  },
+  "ground_truth_check": {
+    "method": "The mix combines three clips, each with a single main species identified by the creator. Use the original labels.",
+    "frames": [
+      {
+        "time_s": 1.23,
+        "description": "Steller’s Jay",
+        "source_id": "LUMI4yO8g88",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "a42b3ee44e8611f2dff1001d2559ad0e00a72a7729fab7d3cade6ba86b0bcbad"
+      },
+      {
+        "time_s": 7.2299999999999995,
+        "description": "White-crowned Sparrow",
+        "source_id": "LUMI4yO8g88",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "24cfbab463fbc31e9bfa7851d906e1083f93e15818e647d0dc660fe41023c2f0"
+      },
+      {
+        "time_s": 19.23,
+        "description": "Pacific Wren",
+        "source_id": "LUMI4yO8g88",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "67be16394c34d6d076bd8c453affb8705b88ac40a92918b9cf161c07b17c5d81"
+      }
+    ],
+    "checks": [
+      "Steller’s Jay",
+      "White-crowned Sparrow",
+      "Pacific Wren"
+    ],
+    "name_references": [
+      "https://www.allaboutbirds.org/guide/Stellers_Jay/overview",
+      "https://www.allaboutbirds.org/guide/White-crowned_Sparrow/overview",
+      "https://www.allaboutbirds.org/guide/Pacific_Wren/overview"
+    ]
+  },
+  "overlapping_tasks": [
+    "bio-bird-mixture-001",
+    "bio-bird-mixture-002"
+  ],
+  "criterion": "Name all species with no extras, in any order. English, Chinese and scientific names are accepted."
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "geo-soundscape-002",
+  "status": "pending_evaluation",
+  "review_id": "geo-soundscape-002",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Setting and time of day",
+    "abilities": [
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "61HtaXtdImU",
+    "url": "https://www.youtube.com/watch?v=61HtaXtdImU",
+    "title": "Birdsong, the garden, springtime, London",
+    "uploader": "Maggie Jones",
+    "original_sha256": "5a13632a64c5fcd35a54d1115e037ead911b57cb106612a9968aea79cbacf04c"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "11e4cb7fece6b886c8167e5f41fa76c0e571955b5486002abefd89c444c3a303",
+      "bytes": 1536044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        16.0,
+        24.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 1,
+    "additional_tracks": [],
+    "segment_lengths_s": [
+      8.0
+    ]
+  },
+  "ground_truth_check": {
+    "method": "The title identifies spring birdsong in a London garden. The creator gives the recording time as 5 pm on March 27, 2008. Birdsong and road traffic are both audible.",
+    "frames": [
+      {
+        "time_s": 16.1,
+        "description": "Treetops in the garden",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "8836bfaf775fb961e83540ff441ca7b831db0ef64bca70f9db4bbdd1554695bb",
+        "source_id": "61HtaXtdImU"
+      },
+      {
+        "time_s": 21.5,
+        "description": "Birdsong and traffic noise",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "5069e6bdc5f545a523f57f59284e5d434ffb0151aaa99022880a671db135f02f",
+        "source_id": "61HtaXtdImU"
+      },
+      {
+        "time_s": 39.4,
+        "description": "Another view of the same garden",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "da03d3cb8d30c8873752b08802fb9dbc925c2423c31d9685c646190986e664a6",
+        "source_id": "61HtaXtdImU"
+      }
+    ],
+    "checks": [
+      "Garden in London, UK",
+      "Spring",
+      "Afternoon, also accepting evening or 17:00"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The location, season and time of day must all match."
+}

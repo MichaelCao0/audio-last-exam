@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/geo-wind-direction-001"
+version = "ale-20261229.1"
+description = "Estimate the wind origin reported for a run and the heading along a pier."
+keywords = ["ale", "audio-reasoning", "geo"]
+
+[metadata]
+review_id = "geo-wind-direction-001"
+domain = "geo"
+abilities = ["1.2.3", "3.1", "3.2", "3.4"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Architecture and Earth Science"
+taxonomy_l2 = "Wind and running direction"
+ability = "Estimating reported wind origin and running heading"
+modality = "Audio with full video"
+exploratory = true
+audio_duration_sec = 6
+video_duration_sec = 6
+sample_rate = 48000
+reward_rule = "1 for a valid submission matching all scored entries, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

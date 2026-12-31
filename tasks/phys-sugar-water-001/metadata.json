@@ -1,0 +1,71 @@
+{
+  "task_id": "phys-sugar-water-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-sugar-water-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Identifying sugar water from a tapped glass",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-SW01",
+    "url": null,
+    "title": "Tapping a glass of liquid 1",
+    "uploader": null,
+    "original_sha256": "25d55cb305e88b57024cfec2e1f8cec1322e34f8ebb000a0f81bfce579c17c9d"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "750844d2f083c0c57bb6654606051b79539a77b8b6738689f45c484df20132c5",
+      "bytes": 1310764
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "5c70915cf60dae66faac35c232d2818159565b6dda304cd85acf24814d554060",
+      "bytes": 11452087
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        6.826667
+      ]
+    ],
+    "interval_convention": "[start,end) on the source audio timeline",
+    "audio_duration_s": 6.826667,
+    "video_duration_s": 6.833333,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "video_fps": 30,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "segment_lengths_s": [
+      6.826667
+    ],
+    "description": "Decode the complete stereo soundtrack to PCM without gain changes. Apply the original display rotation and encode silent H.264 video at 30 fps from time zero. Hold the final frame to the nearest frame boundary of the audio. Strip source metadata."
+  },
+  "ground_truth_check": {
+    "method": "Match the source hash to the liquid label supplied by the task author. The recording does not show preparation of the liquid.",
+    "record": "tests/evidence/label.json",
+    "record_sha256": "b57fb0f8073cc2a4b355a7cf7ffba6af7221008a4be75563ca9ebb70477ca843",
+    "frames": []
+  },
+  "overlapping_tasks": [],
+  "limitations": "The label comes from the task author. The appearance and tapping sounds alone may not uniquely identify dissolved sugar."
+}

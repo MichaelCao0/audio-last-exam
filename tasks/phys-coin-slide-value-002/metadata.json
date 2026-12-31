@@ -1,0 +1,100 @@
+{
+  "task_id": "phys-coin-slide-value-002",
+  "status": "pending_evaluation",
+  "review_id": "phys-coin-slide-value-002",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Coin denomination from sliding friction",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LT03",
+    "url": null,
+    "title": "Two coins on a tabletop",
+    "uploader": null,
+    "original_sha256": "e91c72a1b294e2bfcda732894a80e2663023a951928706d4ba6b33e35b6e3f6f"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "9345edc83ac1a73672dd53f6c01259960e3b90645ee655187a2cbcf2b656d7ee",
+      "bytes": 84524
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        4.42,
+        4.86
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.44,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.44
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The recording log identifies the second coin as 5 jiao. The interval starts after contact with the table and ends before the hand moves away. No landing sound is included.",
+    "frames": [
+      {
+        "time_s": 4.04,
+        "description": "Before the slide",
+        "source_id": "local-LT03",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "ba34a6958f710fa1590483794ff50aeb90cb2778861a42fd6bc93ec0a313951f"
+      },
+      {
+        "time_s": 4.55,
+        "description": "During the slide",
+        "source_id": "local-LT03",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "4842b9538c212a4bbcb39fbcb37d8c51473d56fc5c524d3248635393f3b79459"
+      },
+      {
+        "time_s": 4.8,
+        "description": "End of the slide",
+        "source_id": "local-LT03",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "6cbc2a48264a1bc4dc96ac319895459fabc5a2265bbb98363121c9e25e4b5df5"
+      },
+      {
+        "time_s": 5.32,
+        "description": "After the slide",
+        "source_id": "local-LT03",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "013077dc32c04ab41722c4ebbc4784ce9bde2876b45307d3b485c28c16b25ea2"
+      }
+    ],
+    "checks": [
+      "Return the value as an integer in jiao (10 jiao = 1 yuan). Omit the unit."
+    ],
+    "record_sha256": "97619c14de7991a440aeeaba70e42492422b19b985f4782f33075f3d9f15542e"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return the value as an integer in jiao (10 jiao = 1 yuan). Omit the unit."
+}

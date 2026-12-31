@@ -1,0 +1,90 @@
+{
+  "task_id": "ind-sewing-layers-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-sewing-layers-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Fabric layers being sewn",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "fhiW0a94DvM",
+    "url": "https://www.youtube.com/watch?v=fhiW0a94DvM",
+    "title": "Singer Heavy Dutry 4432 Sewing Real 3 oz Leather",
+    "uploader": "Kevin Sews",
+    "original_sha256": "9682ed90f112830c307959554d8dcbe247af0df025af1ca7418eb7a6de8b02b6"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ea7209f9d5fc987deb70e3bc46b41d377c1ba179c17ff9fe6de11b0d1f8d9688",
+      "bytes": 940844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        106.35,
+        111.25
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.9,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      4.9
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Around 77 s the creator specifies four layers, displays the stack and feeds it under the presser foot. Only the sewing is audible in the clip.",
+    "frames": [
+      {
+        "time_s": 77.0,
+        "description": "Layer count explained",
+        "source_id": "fhiW0a94DvM",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "824ffae1bae289d5a144924530e9b10e95e3f648cfe58945097c12c979e031ac"
+      },
+      {
+        "time_s": 95.5,
+        "description": "Fabric fed under the presser foot",
+        "source_id": "fhiW0a94DvM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "73a06dbe7841e8a2e026c5e4702af21706046491740e1ddb18c34bf43f614584"
+      },
+      {
+        "time_s": 108.0,
+        "description": "Sewing",
+        "source_id": "fhiW0a94DvM",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "9c7910f75ba056bf984ba85800acc13dcdaf9bae8a1aa83c3bf1413b7284db0f"
+      }
+    ],
+    "checks": [
+      "Multiple layers sewn together"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The layer category must be correct. Any exact count supplied must also be correct."
+}

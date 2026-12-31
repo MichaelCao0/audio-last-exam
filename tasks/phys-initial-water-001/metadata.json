@@ -1,0 +1,75 @@
+{
+  "task_id": "phys-initial-water-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-initial-water-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Initial contents of a glass",
+    "abilities": [
+      "3.1"
+    ],
+    "ability_names": [
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "RQ194ARuq6E",
+    "url": "https://www.youtube.com/watch?v=RQ194ARuq6E",
+    "title": "Pouring Water Into Glass Sound",
+    "uploader": "Free To Use — royalty free sound effects",
+    "original_sha256": "e336bf92eb4e46c5c2666a6e440061034f6413df88fffac552c9a7ea52db0444"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "8e96ba674c6b14cc0f4ad1d468b5e9a3ab9b136c553c8ff89d74646568ea9f2e",
+      "bytes": 785324
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1.14,
+        5.23
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.09,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Inspect the bottom of the glass at the start, then the foam that appears after pouring. Foam does not count as ice.",
+    "frames": [
+      {
+        "time_s": 0.85,
+        "description": "Empty glass",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "c3521eaaa9140ac47ba00d724e8c92ed7444479bb1c6a22620e22289a1d79a66"
+      },
+      {
+        "time_s": 1.6,
+        "description": "Pouring begins",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "a5166b1081a9cc1e4a8b92838b43029953bf215c635653b1a5396cd4845d2c1a"
+      },
+      {
+        "time_s": 4.85,
+        "description": "After pouring",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "b1fb27fdadd00f79ce48cb64702713bd4c16f815d2cf9201ea5b8a56b2f26b45"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give a single decision about the presence of ice before pouring."
+}

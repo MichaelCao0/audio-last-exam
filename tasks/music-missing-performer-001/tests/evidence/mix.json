@@ -1,0 +1,345 @@
+{
+  "dataset": "https://doi.org/10.5061/dryad.ng3r749",
+  "mirror": "https://huggingface.co/datasets/Eredis02/URMP",
+  "revision": "58177a0f0f816e621b3d5d304c5fd1a03c035a86",
+  "frame_rate": "30000/1001",
+  "frame_index_origin": 0,
+  "source_track_index_origin": 1,
+  "description": "Candidate labels follow the screen from left to right. Each included flag records whether the isolated recording was routed to the mix. The accompaniment tracks use the time interval of their segment. The first segment uses two source performances and individual crop rectangles in source track order. All other crop rectangles apply before any reordering of the players.",
+  "segments": [
+    {
+      "segment": 1,
+      "instrument": "Violin",
+      "first_frame": 0,
+      "frame_count": 256,
+      "playback_interval_s": [
+        0.0,
+        8.541866667
+      ],
+      "candidates": [
+        {
+          "label": "A",
+          "source_id": "urmp-12",
+          "track": 2,
+          "file": "12_Spring_vn_vn_vc/AuSep_2_vn_12_Spring.wav",
+          "sha256": "8d8afaeb63745217b2f338e46b0ef0a64575ae904b7648f3896376253a6e5b83",
+          "interval_s": [
+            15.84917,
+            24.39103
+          ],
+          "playback_rate": 1.0,
+          "pitch_shift_semitones": -2,
+          "latency_trim_ms": 4,
+          "label_center_x_px": 320,
+          "included": true
+        },
+        {
+          "label": "B",
+          "source_id": "urmp-08",
+          "track": 2,
+          "file": "08_Spring_fl_vn/AuSep_2_vn_08_Spring.wav",
+          "sha256": "14c8d6dd567c46530e08fb6ad6407a6b55c270740b2ab5f3ea918ec997fddc47",
+          "interval_s": [
+            15.645,
+            23.81102
+          ],
+          "playback_rate": 0.956,
+          "pitch_shift_semitones": 2,
+          "latency_trim_ms": -6,
+          "label_center_x_px": 960,
+          "included": true
+        },
+        {
+          "label": "C",
+          "source_id": "urmp-12",
+          "track": 1,
+          "file": "12_Spring_vn_vn_vc/AuSep_1_vn_12_Spring.wav",
+          "sha256": "1e5a34a0fe2a5f146edce73505b2812b420493042b0cf110893e473e4f8bc37e",
+          "interval_s": [
+            15.84917,
+            24.39103
+          ],
+          "playback_rate": 1.0,
+          "pitch_shift_semitones": -2,
+          "latency_trim_ms": 4,
+          "label_center_x_px": 1600,
+          "included": false
+        }
+      ],
+      "accompaniment": [],
+      "source_crop_xywh": [
+        [
+          136,
+          368,
+          520,
+          512
+        ],
+        [
+          706,
+          368,
+          520,
+          512
+        ],
+        [
+          1062,
+          368,
+          520,
+          512
+        ]
+      ],
+      "omitted_label": "C",
+      "mixed_clip_sha256": "35b3d924f1360566cb4e86c3d4ea5953666078e08a4b7f5fde5a3d88eb491dc1"
+    },
+    {
+      "segment": 2,
+      "instrument": "Saxophone",
+      "first_frame": 271,
+      "frame_count": 300,
+      "playback_interval_s": [
+        9.042366667,
+        19.052366667
+      ],
+      "candidates": [
+        {
+          "label": "A",
+          "source_id": "urmp-06",
+          "track": 2,
+          "file": "06_Entertainer_sax_sax/AuSep_2_sax_06_Entertainer.wav",
+          "sha256": "1c71802b7b67ceb16b1d611f101a838da43d899bf28e0b9a1eedbdc3e0657bac",
+          "interval_s": [
+            33.266566667,
+            43.276566667
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 480,
+          "included": false
+        },
+        {
+          "label": "B",
+          "source_id": "urmp-06",
+          "track": 1,
+          "file": "06_Entertainer_sax_sax/AuSep_1_sax_06_Entertainer.wav",
+          "sha256": "0739c332b20f94db04a9cae701aed75926a8b35791f7669f7071cc95292d21dd",
+          "interval_s": [
+            33.266566667,
+            43.276566667
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 1440,
+          "included": true
+        }
+      ],
+      "accompaniment": [],
+      "source_crop_xywh": [
+        348,
+        536,
+        1088,
+        350
+      ],
+      "omitted_label": "A",
+      "mixed_clip_sha256": "51804785b41a9563ec482e391b4a290771e7361019e387d1582390a114adaa5c"
+    },
+    {
+      "segment": 3,
+      "instrument": "Trumpet",
+      "first_frame": 586,
+      "frame_count": 270,
+      "playback_interval_s": [
+        19.552866667,
+        28.561866667
+      ],
+      "candidates": [
+        {
+          "label": "A",
+          "source_id": "urmp-31",
+          "track": 1,
+          "file": "31_Slavonic_tpt_tpt_hn_tbn/AuSep_1_tpt_31_Slavonic.wav",
+          "sha256": "be83846d09a4c6a4a20b7a39338f78f17f88c91b914a3f0758245fa8e405af41",
+          "interval_s": [
+            16.016,
+            25.025
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 240,
+          "included": true
+        },
+        {
+          "label": "B",
+          "source_id": "urmp-31",
+          "track": 2,
+          "file": "31_Slavonic_tpt_tpt_hn_tbn/AuSep_2_tpt_31_Slavonic.wav",
+          "sha256": "12bf1595593a337b50b758185ae7f505892f998c33962d864805b8930859789b",
+          "interval_s": [
+            16.016,
+            25.025
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 720,
+          "included": false
+        }
+      ],
+      "accompaniment": [
+        {
+          "source_id": "urmp-31",
+          "track": 3,
+          "file": "31_Slavonic_tpt_tpt_hn_tbn/AuSep_3_hn_31_Slavonic.wav",
+          "sha256": "00d75315c04454263de067c561b855f5882f38cef5accb98cd60b1266fe7915f"
+        },
+        {
+          "source_id": "urmp-31",
+          "track": 4,
+          "file": "31_Slavonic_tpt_tpt_hn_tbn/AuSep_4_tbn_31_Slavonic.wav",
+          "sha256": "4e798b4997ebd4362abfeb9bbc0aaf90de28bc4d9931612ba128a89b8a66cd33"
+        }
+      ],
+      "source_crop_xywh": [
+        0,
+        300,
+        1920,
+        588
+      ],
+      "omitted_label": "B",
+      "mixed_clip_sha256": "be6f4548dc964cefd254a5b6d3618900458111ba8d2e8ef0ae91f89724613f71"
+    },
+    {
+      "segment": 4,
+      "instrument": "Flute",
+      "first_frame": 871,
+      "frame_count": 270,
+      "playback_interval_s": [
+        29.062366667,
+        38.071366667
+      ],
+      "candidates": [
+        {
+          "label": "A",
+          "source_id": "urmp-14",
+          "track": 2,
+          "file": "14_Waltz_fl_fl_cl/AuSep_2_fl_14_Waltz.wav",
+          "sha256": "3cebb5befe4217aca42b3bc00f47925aed8aad607b04ae0329e26f746af8a525",
+          "interval_s": [
+            79.012266667,
+            88.021266667
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 480,
+          "included": true
+        },
+        {
+          "label": "B",
+          "source_id": "urmp-14",
+          "track": 1,
+          "file": "14_Waltz_fl_fl_cl/AuSep_1_fl_14_Waltz.wav",
+          "sha256": "83b1a65ff89a4a3a355a509553164c4ea7dabcbd317ebe6ff8d2a7a1154ccbdc",
+          "interval_s": [
+            79.012266667,
+            88.021266667
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 1440,
+          "included": false
+        }
+      ],
+      "accompaniment": [
+        {
+          "source_id": "urmp-14",
+          "track": 3,
+          "file": "14_Waltz_fl_fl_cl/AuSep_3_cl_14_Waltz.wav",
+          "sha256": "a637052d9d1acc7b16b835656afd07463b8f4bcd095179776eca5e448f4edd45"
+        }
+      ],
+      "source_crop_xywh": [
+        0,
+        474,
+        1280,
+        404
+      ],
+      "omitted_label": "B",
+      "mixed_clip_sha256": "8199ff76b7c630feb85b7113149c675d0de9afe85ee89ebb40870dd7f0a856fc"
+    },
+    {
+      "segment": 5,
+      "instrument": "Viola",
+      "first_frame": 1156,
+      "frame_count": 300,
+      "playback_interval_s": [
+        38.571866667,
+        48.581866667
+      ],
+      "candidates": [
+        {
+          "label": "A",
+          "source_id": "urmp-44",
+          "track": 3,
+          "file": "44_K515_vn_vn_va_va_vc/AuSep_3_va_44_K515.wav",
+          "sha256": "4d66b848a79f1760a116e439f46c2facb17fc0caecdcf8fb61b757cf0b1a5af0",
+          "interval_s": [
+            26.259566667,
+            36.269566667
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 591,
+          "included": false
+        },
+        {
+          "label": "B",
+          "source_id": "urmp-44",
+          "track": 4,
+          "file": "44_K515_vn_vn_va_va_vc/AuSep_4_va_44_K515.wav",
+          "sha256": "1d4fe778f36a5433cfff906ae1a955e4e63a6d1997844ed1bcb6fbaad16b7f3c",
+          "interval_s": [
+            26.259566667,
+            36.269566667
+          ],
+          "playback_rate": 1,
+          "pitch_shift_semitones": 0,
+          "latency_trim_ms": 0,
+          "label_center_x_px": 1254,
+          "included": true
+        }
+      ],
+      "accompaniment": [
+        {
+          "source_id": "urmp-44",
+          "track": 5,
+          "file": "44_K515_vn_vn_va_va_vc/AuSep_5_vc_44_K515.wav",
+          "sha256": "5a5802ea2187078ae3744942640de1ddaec4c9cbd728755377f42296b47845ed"
+        },
+        {
+          "source_id": "urmp-44",
+          "track": 1,
+          "file": "44_K515_vn_vn_va_va_vc/AuSep_1_vn_44_K515.wav",
+          "sha256": "f318878bb1cab8cf12800c5a7363ee6feecbea21eae73799d16e5f9bcda00898"
+        },
+        {
+          "source_id": "urmp-44",
+          "track": 2,
+          "file": "44_K515_vn_vn_va_va_vc/AuSep_2_vn_44_K515.wav",
+          "sha256": "06daa5fde094e1bd105e353bb906dc66dbbe18f1cba6f76f643d2dad1878f918"
+        }
+      ],
+      "source_crop_xywh": [
+        706,
+        498,
+        744,
+        386
+      ],
+      "omitted_label": "A",
+      "mixed_clip_sha256": "a7f678b6382f70ef0a2da2433e2cee58893e91254f32843fafc676495c8e3bda"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/ind-ignition-time-001"
+version = "ale-20261222.0"
+description = "Infer a physical event or property from the supplied recording."
+keywords = ["ale", "audio-reasoning", "ind"]
+
+[metadata]
+review_id = "ind-ignition-time-001"
+domain = "ind"
+abilities = ["1.1", "2.1", "3.1", "3.3"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Industrial Manufacturing"
+taxonomy_l2 = "Engine starting state"
+ability = "Quantitative estimation"
+modality = "Audio with opening video"
+exploratory = false
+audio_duration_sec = 9.7
+video_duration_sec = 2.8
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

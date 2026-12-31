@@ -1,0 +1,504 @@
+{
+  "task_id": "bio-watermelon-ripeness-001",
+  "review_id": "bio-watermelon-ripeness-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Watermelon ripeness from synchronized knocks",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Predicting the demonstrated ripeness of the melon whose taps match the sound"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "source": {
+    "id": "watermelon-knocks-4pairs-20261229",
+    "platform": "Bilibili",
+    "items": [
+      {
+        "id": "BV1Kbugz2ER4",
+        "platform": "Bilibili",
+        "title": "挑西瓜教程",
+        "uploader": "农民入门指南_Official",
+        "url": "https://www.bilibili.com/video/BV1Kbugz2ER4/",
+        "original_sha256": "445e17ebbbb7737a627d7063b759ed37414c294336096a546b71754d8cdb1bf6",
+        "license": "Redistribution permission not verified. Check with the rights holder before external release.",
+        "source_intervals_s": [
+          [
+            14.768,
+            15.368
+          ],
+          [
+            5.148,
+            5.748
+          ]
+        ],
+        "bilibili_no_reprint": 1
+      },
+      {
+        "id": "BV1c5VR6bERe",
+        "platform": "Bilibili",
+        "title": "大哥有点水平，西瓜仅凭声音，连里面的西瓜籽是白是黑都猜准了",
+        "uploader": "泉源郭富城",
+        "url": "https://www.bilibili.com/video/BV1c5VR6bERe/",
+        "original_sha256": "33634cdf04e47856492d8a13482047746eb40db668d127fe69b23ea6975fcd1a",
+        "license": "Redistribution permission not verified. Check with the rights holder before external release.",
+        "source_intervals_s": [
+          [
+            95.41,
+            96.01
+          ],
+          [
+            48.056,
+            48.656
+          ]
+        ],
+        "bilibili_no_reprint": 1
+      },
+      {
+        "id": "BV1HwgD6gEy6",
+        "platform": "Bilibili",
+        "title": "老师傅教挑西瓜教程",
+        "uploader": "绿叶水果采购日记",
+        "url": "https://www.bilibili.com/video/BV1HwgD6gEy6/",
+        "original_sha256": "5bdedc3c70bdcf9c89ffacad6e25b3143d6669931df1209299e3c8bbe3cfcaa9",
+        "license": "Redistribution permission not verified. Check with the rights holder before external release.",
+        "source_intervals_s": [
+          [
+            12.422,
+            13.022
+          ],
+          [
+            32.504,
+            33.104
+          ]
+        ],
+        "bilibili_no_reprint": 1
+      },
+      {
+        "id": "BV1egLw6MEmq",
+        "platform": "Bilibili",
+        "title": "博主教你如何通过听声音挑西瓜，网友完全听不出来的怎么办",
+        "uploader": "河南都市频道",
+        "url": "https://www.bilibili.com/video/BV1egLw6MEmq/",
+        "original_sha256": "af35cccc3b0613233aa5806117380671bb9ae9da771abe673f83f9ab709dc363",
+        "license": "Redistribution permission not verified. Check with the rights holder before external release.",
+        "source_intervals_s": [
+          [
+            32.868,
+            33.468
+          ],
+          [
+            30.382,
+            30.982
+          ]
+        ],
+        "bilibili_no_reprint": 0
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 9669470,
+      "sha256": "b953a7bdf24fe33f0eb31ff2772b8080489613123770c761049f014be2030b07"
+    },
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 7603244,
+      "sha256": "a610d6f835b483a5eee7828d7cea69e8d62c76d099c53e5fa02e7c0d0d8f96fc"
+    }
+  ],
+  "processing": {
+    "source_ids_in_playback_order": [
+      "BV1Kbugz2ER4",
+      "BV1Kbugz2ER4",
+      "BV1c5VR6bERe",
+      "BV1c5VR6bERe",
+      "BV1HwgD6gEy6",
+      "BV1HwgD6gEy6",
+      "BV1egLw6MEmq",
+      "BV1egLw6MEmq"
+    ],
+    "video_source_ids_in_playback_order": [
+      "BV1Kbugz2ER4",
+      "BV1Kbugz2ER4",
+      "BV1c5VR6bERe",
+      "BV1c5VR6bERe",
+      "BV1HwgD6gEy6",
+      "BV1HwgD6gEy6",
+      "BV1egLw6MEmq",
+      "BV1egLw6MEmq"
+    ],
+    "source_intervals_s": [
+      [
+        14.768,
+        15.368
+      ],
+      [
+        5.148,
+        5.748
+      ],
+      [
+        95.41,
+        96.01
+      ],
+      [
+        48.056,
+        48.656
+      ],
+      [
+        12.422,
+        13.022
+      ],
+      [
+        32.504,
+        33.104
+      ],
+      [
+        32.868,
+        33.468
+      ],
+      [
+        30.382,
+        30.982
+      ]
+    ],
+    "video_source_intervals_s": [
+      [
+        14.768,
+        15.368
+      ],
+      [
+        5.148,
+        5.748
+      ],
+      [
+        95.41,
+        96.01
+      ],
+      [
+        48.056,
+        48.656
+      ],
+      [
+        12.422,
+        13.022
+      ],
+      [
+        32.504,
+        33.104
+      ],
+      [
+        32.868,
+        33.468
+      ],
+      [
+        30.382,
+        30.982
+      ]
+    ],
+    "input_intervals_s": [
+      [
+        0,
+        9.6
+      ],
+      [
+        10,
+        19.6
+      ],
+      [
+        20,
+        29.6
+      ],
+      [
+        30,
+        39.6
+      ]
+    ],
+    "segment_lengths_s": [
+      9.6,
+      9.6,
+      9.6,
+      9.6
+    ],
+    "gap_s": 0.4,
+    "audio_duration_s": 39.6,
+    "video_duration_s": 39.6,
+    "video_audio_streams": 0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "frame_rate": 25,
+    "native_sync": false,
+    "still_times_s": [],
+    "color_condition": "color",
+    "steps": "Source windows in each pair are listed left then right. Take 15 cropped frames per fruit at 25 fps, scale to 320 square, hold endpoints and place in a 648 x 320 split screen. Keep one pair of taps in sync and shift the other pair by 1.12 s. Repeat once. Use a 10-frame black and silent gap. Keep -14 to +100 ms of each tap, bandpass 105 to 6400 Hz, locally attenuate steady noise, taper and level-match. Duplicate mono into stereo. No spatial claim. Encode the color video as lossless H.264 with no audio stream."
+  },
+  "ground_truth_check": {
+    "method": "Presenter assessment and withheld cut fruit. Caution for inferred and disputed classifications in the evidence record.",
+    "record": "tests/evidence/record.json",
+    "record_sha256": "d33acd3546f97ea0f06f954d19600108f6cd524f1add9b294bdd0e2cad767cf6",
+    "frames": [
+      {
+        "source_id": "BV1Kbugz2ER4",
+        "clip": 1,
+        "side": "left",
+        "time_s": 14.98,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-1-left-1.jpg",
+        "bytes": 58616,
+        "sha256": "3aa918978a270415febb87af3b63bdf72b8ea4920a757190fe17b6a33ec6928b"
+      },
+      {
+        "source_id": "BV1Kbugz2ER4",
+        "clip": 1,
+        "side": "left",
+        "time_s": 19.5,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-1-left-2.jpg",
+        "bytes": 46144,
+        "sha256": "e5df7bd74118eaf1ffb4c9c79a2307ee36e6aafe7d29b6c21a36d70fcb0eb500"
+      },
+      {
+        "source_id": "BV1Kbugz2ER4",
+        "clip": 1,
+        "side": "left",
+        "time_s": 20.4,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-1-left-3.jpg",
+        "bytes": 46589,
+        "sha256": "f76bcc0919cf84b02310a37f4a6001ec5a8c4bcf00818b5025745c3842730804"
+      },
+      {
+        "source_id": "BV1Kbugz2ER4",
+        "clip": 1,
+        "side": "right",
+        "time_s": 5.35,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-1-right-1.jpg",
+        "bytes": 56865,
+        "sha256": "f644a2e11c33915b314e08e5f0b15b48bc022c5f1a3f8829678437c25dd4319b"
+      },
+      {
+        "source_id": "BV1Kbugz2ER4",
+        "clip": 1,
+        "side": "right",
+        "time_s": 10.35,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-1-right-2.jpg",
+        "bytes": 48599,
+        "sha256": "13c108ec84bd78680630183bd62af1c5f73fb4cd1f58bfd4739483dbf33f195c"
+      },
+      {
+        "source_id": "BV1Kbugz2ER4",
+        "clip": 1,
+        "side": "right",
+        "time_s": 11.45,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-1-right-3.jpg",
+        "bytes": 47640,
+        "sha256": "43e70629b601f55cc97d4874de8647994c37820135632f4025fcfc12df1acfd3"
+      },
+      {
+        "source_id": "BV1c5VR6bERe",
+        "clip": 2,
+        "side": "left",
+        "time_s": 95.57,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-2-left-1.jpg",
+        "bytes": 53040,
+        "sha256": "6726a0861e2a4607c026fc4e66f52db5f3f0d39b792419cc28b0c12a9bf99cc1"
+      },
+      {
+        "source_id": "BV1c5VR6bERe",
+        "clip": 2,
+        "side": "left",
+        "time_s": 102.0,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-2-left-2.jpg",
+        "bytes": 56518,
+        "sha256": "877682a80c1e7208d41af5ae4955f9811ed7a25683a8a564b14e4867cc16ba91"
+      },
+      {
+        "source_id": "BV1c5VR6bERe",
+        "clip": 2,
+        "side": "left",
+        "time_s": 116.4,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-2-left-3.jpg",
+        "bytes": 52513,
+        "sha256": "3636470f3cf4f964c5fa66556e9ec0cd434977393ae1f3c87f8792ac9a8af8da"
+      },
+      {
+        "source_id": "BV1c5VR6bERe",
+        "clip": 2,
+        "side": "right",
+        "time_s": 48.22,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-2-right-1.jpg",
+        "bytes": 56978,
+        "sha256": "2a26c84b8cf2e9c82ba24af515ef8b0c8fd4decb0b45da05bc35252e095de466"
+      },
+      {
+        "source_id": "BV1c5VR6bERe",
+        "clip": 2,
+        "side": "right",
+        "time_s": 60.75,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-2-right-2.jpg",
+        "bytes": 52690,
+        "sha256": "924ca8accbf71864fa49416846269568d79bc2697b0b62b1dbe05831b1f92cd0"
+      },
+      {
+        "source_id": "BV1c5VR6bERe",
+        "clip": 2,
+        "side": "right",
+        "time_s": 62.0,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-2-right-3.jpg",
+        "bytes": 55683,
+        "sha256": "1f0bf0b730e993a67032c1501dda4632af2f8270dd1f63c10b9b38154c93e4ca"
+      },
+      {
+        "source_id": "BV1HwgD6gEy6",
+        "clip": 3,
+        "side": "left",
+        "time_s": 12.62,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-3-left-1.jpg",
+        "bytes": 94670,
+        "sha256": "432eb6d20e8be6e02cd99dbc9567ed68020124086adee2fc8522d5828d627861"
+      },
+      {
+        "source_id": "BV1HwgD6gEy6",
+        "clip": 3,
+        "side": "left",
+        "time_s": 21.12,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-3-left-2.jpg",
+        "bytes": 90507,
+        "sha256": "b1657e61ada7b4d4797180d6d51f9da3bdbddb06a4ebb3d869b23ad4af15d529"
+      },
+      {
+        "source_id": "BV1HwgD6gEy6",
+        "clip": 3,
+        "side": "left",
+        "time_s": 24.22,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-3-left-3.jpg",
+        "bytes": 111240,
+        "sha256": "47bafd7f9cb3c015bf5c0488479f2ee4700d216aaf8c4e49a74c8c806f41ccaa"
+      },
+      {
+        "source_id": "BV1HwgD6gEy6",
+        "clip": 3,
+        "side": "right",
+        "time_s": 26.8,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-3-right-1.jpg",
+        "bytes": 92471,
+        "sha256": "51bc790216d6030ea59e4cb6a5de2a9cb4b4b25091cd0422d8c874c3690466d0"
+      },
+      {
+        "source_id": "BV1HwgD6gEy6",
+        "clip": 3,
+        "side": "right",
+        "time_s": 32.7,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-3-right-2.jpg",
+        "bytes": 89151,
+        "sha256": "13e0767ff862c7bcb939cfe70e95b9762d76d288102b3f9e1ea512957e83fa60"
+      },
+      {
+        "source_id": "BV1HwgD6gEy6",
+        "clip": 3,
+        "side": "right",
+        "time_s": 48.6,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-3-right-3.jpg",
+        "bytes": 85026,
+        "sha256": "0b6941696fd3d278b4b94de9ab1413d76ec373c3f9457e5a81e4dfea6f7b1a7a"
+      },
+      {
+        "source_id": "BV1egLw6MEmq",
+        "clip": 4,
+        "side": "left",
+        "time_s": 12.35,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-4-left-1.jpg",
+        "bytes": 119520,
+        "sha256": "eaa5b21a1bf44b3831bccbc795db8635510e519ed02e54e9e4ef1541c53b273e"
+      },
+      {
+        "source_id": "BV1egLw6MEmq",
+        "clip": 4,
+        "side": "left",
+        "time_s": 18.3,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-4-left-2.jpg",
+        "bytes": 96011,
+        "sha256": "97649f2223e29f854026cce34a56ea0706aca965def911693d8cf13507702be7"
+      },
+      {
+        "source_id": "BV1egLw6MEmq",
+        "clip": 4,
+        "side": "left",
+        "time_s": 20.2,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-4-left-3.jpg",
+        "bytes": 89800,
+        "sha256": "84d4a79d64ee8ad614ac23049bfed576caa8374c507fb90ba73c9596e73a44f3"
+      },
+      {
+        "source_id": "BV1egLw6MEmq",
+        "clip": 4,
+        "side": "right",
+        "time_s": 3.5,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-4-right-1.jpg",
+        "bytes": 89978,
+        "sha256": "457618ad2449eda130f5810db1ad528b6e2294252c622350c1c2bfd965d75e7d"
+      },
+      {
+        "source_id": "BV1egLw6MEmq",
+        "clip": 4,
+        "side": "right",
+        "time_s": 8.15,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-4-right-2.jpg",
+        "bytes": 97958,
+        "sha256": "637b49090e3ad3363c9d96a67f45ec3aa4230f49cc1759bfd47f771e38dec0af"
+      },
+      {
+        "source_id": "BV1egLw6MEmq",
+        "clip": 4,
+        "side": "right",
+        "time_s": 10.58,
+        "description": "Source context for the recorded assessment. See record.json.",
+        "path": "tests/evidence/clip-4-right-3.jpg",
+        "bytes": 86030,
+        "sha256": "0a610f40983767a3deafe4f803440fc949f48966baadaea22bcc16c949c6dc10"
+      }
+    ],
+    "checks": [
+      "One ordered array of four lowercase ripe/unripe labels. Exactly four correct earns 1. No partial credit."
+    ]
+  },
+  "overlapping_tasks": [],
+  "same_source_tasks": [],
+  "split_group": "watermelon-knocks-4pairs-20261229",
+  "criterion": "One ordered array of four lowercase ripe/unripe labels. Exactly four correct earns 1. No partial credit."
+}

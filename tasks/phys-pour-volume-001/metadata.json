@@ -1,0 +1,87 @@
+{
+  "task_id": "phys-pour-volume-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-pour-volume-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Pour volume estimation",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-T01",
+    "url": null,
+    "title": "Measured water pour · T01",
+    "uploader": null,
+    "original_sha256": "c2a8ebb1b011db8a4be962052b3729c1f5f20b9ca6879276c1f073624c2f3175"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "88323dc450e18533f1782d0922872efc0606707bd1d3a74f5124fe225b12becc",
+      "bytes": 2380844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        8.0,
+        20.4
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 12.4,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      12.4
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Check the volume recorded by the camera operator and use the footage to verify the pour.",
+    "frames": [
+      {
+        "time_s": 8.0,
+        "description": "Start",
+        "source_id": "local-T01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "b6018c4adf5b9fc8a9e3d3c6ce8726202f7cee16e494586077607536ee6eef53"
+      },
+      {
+        "time_s": 20.4,
+        "description": "Pour complete",
+        "source_id": "local-T01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "7e3f3530a3605cb37f1e2fce04573d09a7a097b21e91858a8df8079020ad79c6"
+      }
+    ],
+    "checks": [
+      "500 mL"
+    ],
+    "measured_volume_ml": 500,
+    "tolerance_ml": 10,
+    "record_sha256": "479cff6bd6d656bb5d080102b809f1009a044295b875f1dc9b39f3fb334f84fb",
+    "label_basis": "The camera operator recorded the measured volume. The footage confirms the pouring action and the operator supplies the nominal volume."
+  },
+  "overlapping_tasks": [],
+  "criterion": "The absolute error must be at most 10 mL, inclusive."
+}

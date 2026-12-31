@@ -1,0 +1,113 @@
+{
+  "task_id": "daily-paper-layers-002",
+  "status": "pending_evaluation",
+  "review_id": "daily-paper-layers-002",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Sheets cut together",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LP01",
+    "url": null,
+    "title": "Video 1 · LP01",
+    "uploader": null,
+    "original_sha256": "a5c114c07c52968b7cf979c64420ded78ca5b7b09af00896e1280b93c5c878c7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "baa45123b8f98d3df464155d6479afa5449b532b2b07f1a2cf9544a1edad264a",
+      "bytes": 1240364
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        35.92,
+        42.38
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.46,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.46
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Video 1 initially shows five sheets. One is separated around 26 s. Check the repeated cuts after the remaining four sheets are restacked. The input contains only cutting sounds after removal.",
+    "frames": [
+      {
+        "time_s": 5.7,
+        "description": "Initial stack",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "c8a772686659d7df243a0ff38596eb8fa733c2f04599847cee0ec3c18fe4af57"
+      },
+      {
+        "time_s": 26.6,
+        "description": "One sheet separated",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "46326030eeda74e41f876a96909b36f9023633672cd9cb2f01308ea2562beb37"
+      },
+      {
+        "time_s": 28.2,
+        "description": "One sheet removed",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "d9cf8f29e12e270cbb64e46e46a86a5829ea447498fb93450a8ee512f87d0258"
+      },
+      {
+        "time_s": 32.2,
+        "description": "Remaining sheets restacked",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "87ac69caabfa62b738565e58751403c6503a99cf0e2cde55e4c7d8fbfc3f6c71"
+      },
+      {
+        "time_s": 36.18,
+        "description": "Cutting resumes",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "9683ca782f51af7096f59ba4b6c9baa3116df9c0365f6ad7aa8c1bcfc92d59d8"
+      },
+      {
+        "time_s": 42.04,
+        "description": "Another cut",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "f72fc96f204d21a746ccda5f6202e740cffc187a3f9e11d49fdc8f96e64c5a19"
+      }
+    ],
+    "checks": [
+      "4 sheets"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the exact sheet count. Ignore the number of scissor movements and pieces cut off."
+}

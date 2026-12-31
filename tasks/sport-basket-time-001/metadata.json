@@ -1,0 +1,84 @@
+{
+  "task_id": "sport-basket-time-001",
+  "status": "pending_evaluation",
+  "review_id": "sport-basket-time-001",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Basketball shot outcome",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Physical reasoning"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "N7RNoleA7Sk",
+    "url": "https://www.youtube.com/watch?v=N7RNoleA7Sk",
+    "title": "POV Basketball ASMR",
+    "uploader": "TK",
+    "original_sha256": "a49db86630d374fccecf334f9768c2955b257e9922de4826d331f6090cacf8e8"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4893192012e8bee76cb0e619854cc60a3743d78eefb23a2cdb34293876445c31",
+      "bytes": 883244
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "b144a6ee06ae505306bfc66f5fde254547679297594dd9a02a73ecbe7f74826c",
+      "bytes": 1354594
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        178.95,
+        183.55
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 1.6,
+    "still_times_s": [],
+    "audio_duration_s": 4.6,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Use the first frame in which the ball visibly enters the netting. Subtract the clip start of 178.95 s from 181.70 s to obtain 2.75 s. Ignore the subsequent bounce on the ground.",
+    "frames": [
+      {
+        "time_s": 181.63,
+        "description": "Ball at the rim",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "3eb3e448694cc4c40c0ea1cf4d105a5bc2fa4156d846f492930d86689eb7664e"
+      },
+      {
+        "time_s": 181.7,
+        "description": "Net contact reference frame",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "55f331619a35b5a6ff7a3d316305e94659a64c7190d4c9dd9d7f0e476f9049ae"
+      },
+      {
+        "time_s": 181.77,
+        "description": "Net falls with the ball",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "b7858ef3fe0b7d1681030e4d829cb1b467993bc1270483f1a53e7b744652ba28"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The outcome must be correct. For a made shot, the first net contact time must be within 0.10 s, inclusive."
+}

@@ -1,0 +1,181 @@
+{
+  "task_id": "med-beat-tracking-001",
+  "status": "pending_evaluation",
+  "review_id": "med-beat-tracking-001",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Tracking heart rhythm events",
+    "abilities": [
+      "2.1",
+      "1.2.2",
+      "2.3",
+      "1.3"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Subtle timing differences",
+      "Processing dense events",
+      "Faint sounds under masking"
+    ],
+    "skill": "Temporal localization"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "FMCXYtLCbRI",
+    "url": "https://www.youtube.com/watch?v=FMCXYtLCbRI",
+    "title": "arrhythmic ECG / EKG with auscultation heartbeat sound",
+    "uploader": "bionerd23",
+    "original_sha256": "528177cde68b29c3e6dea6b3ec15449a78e6084472e5e830be200d15de275232"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "0493d3fc264a2b46dab2e47cbb652667a58ccd81489992b75ea307b326b7a639",
+      "bytes": 38016044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        9,
+        207
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 198.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      198
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.7987508773803711,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "description": "One continuous segment of original audio. Gain was adjusted uniformly across the full recording at the original speed. The audio is 48 kHz, 16-bit stereo PCM.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "FMCXYtLCbRI",
+        "url": "https://www.youtube.com/watch?v=FMCXYtLCbRI",
+        "title": "arrhythmic ECG / EKG with auscultation heartbeat sound",
+        "uploader": "bionerd23",
+        "original_sha256": "528177cde68b29c3e6dea6b3ec15449a78e6084472e5e830be200d15de275232",
+        "source_interval_s": [
+          9,
+          207
+        ],
+        "gain_before_master": 1.0
+      }
+    ],
+    "silence_after_s": [
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "FMCXYtLCbRI"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Check both scrolling ECG traces. The same waveform reappears in the lower trace after scrolling left. Count it once. The weaker main sounds after short intervals occur at approximately 15.20, 38.78, 77.99, 117.58, 170.55, 184.50, 191.82 and 199.15 s in the source. Subtract 9 s from each. The screenshots are later than the sounds because the waveforms are easier to see on the lower trace. Text obscures event 4 on the upper trace. This shorter exploratory task lacks expert beat-by-beat annotations and does not assess disease.",
+    "frames": [
+      {
+        "time_s": 20.5,
+        "description": "1. Broad dip in lower trace at 6.20 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "972b2b8f17faeacbdbd48334f56203fec4534af7d4013e16e82ab720d068d8e2"
+      },
+      {
+        "time_s": 44,
+        "description": "2. Broad dip in lower trace at 29.78 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "2d4b9e9421db156162fca767efcbf7601fb8afb8c2b3860b2fb10c8d04ab373b"
+      },
+      {
+        "time_s": 83.3,
+        "description": "3. Broad dip in lower trace at 68.99 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "adc6ce65b56e83d27201f1ef1b6069b87e5539cdc0bc12d720d5bd16eef81f03"
+      },
+      {
+        "time_s": 123.1,
+        "description": "4. Broad dip in lower trace at 108.58 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "8c85c3c629a3a4051e3b0c26b352f6c9240c65db0032d489b3f8781d0acc8693"
+      },
+      {
+        "time_s": 175.9,
+        "description": "5. Broad dip in lower trace at 161.55 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "1f717acb814ffeeb4dc9e0791994714e62f4f6c451b7948854c1b7e839391464"
+      },
+      {
+        "time_s": 189.9,
+        "description": "6. Broad dip in lower trace at 175.50 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "59277d7063765bb5a2b9754c2d1f5fc9fb17eb932c215d05a569e1c2327891f8"
+      },
+      {
+        "time_s": 197.1,
+        "description": "7. Broad dip in lower trace at 182.82 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "c5fd36f2ab3caa3a4ba896df63ac4094f33ae994d1588ec70915833c95133e0b"
+      },
+      {
+        "time_s": 204.4,
+        "description": "8. Broad dip in lower trace at 190.15 s of input",
+        "source_id": "FMCXYtLCbRI",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "0ce35dc58b0e2f93543b7e8c372c3bd1d468aeee2184b2137e7a9bf9f5f036e3"
+      }
+    ],
+    "checks": [
+      "Count",
+      "Event 1 (s)",
+      "Event 2 (s)",
+      "Event 3 (s)",
+      "Event 4 (s)",
+      "Event 5 (s)",
+      "Event 6 (s)",
+      "Event 7 (s)",
+      "Event 8 (s)"
+    ],
+    "original_audio_peak_s": [
+      15.2,
+      38.78,
+      77.99,
+      117.58,
+      170.55,
+      184.5,
+      191.82,
+      199.15
+    ],
+    "input_peak_s": [
+      6.2,
+      29.78,
+      68.99,
+      108.58,
+      161.55,
+      175.5,
+      182.82,
+      190.15
+    ],
+    "reference": "The frame times mark when the scrolling waveform is clear on the lower trace. Event times use the main sound peaks in the original audio."
+  },
+  "overlapping_tasks": [],
+  "criterion": "The count must be exact and the times must match in chronological order within ±0.15 s each. Missing, repeated, extra or misplaced events fail."
+}

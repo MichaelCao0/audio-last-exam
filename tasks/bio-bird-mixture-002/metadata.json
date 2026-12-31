@@ -1,0 +1,123 @@
+{
+  "task_id": "bio-bird-mixture-002",
+  "status": "pending_evaluation",
+  "review_id": "bio-bird-mixture-002",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mixed bird calls",
+    "abilities": [
+      "1.3",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "LUMI4yO8g88",
+    "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+    "title": "25 Pacific Northwest Bird Sounds",
+    "uploader": "Navarre's Wild Shots",
+    "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "198e18d5acc9a79c900b4dd60d5de663a2f1da5de3e9885aa2482bf920533aa9",
+      "bytes": 892844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        18.57,
+        23.22
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.65,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 3.730359076222247,
+    "additional_tracks": [
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          30.62,
+          34.87
+        ],
+        "offset_s": 0.18,
+        "gain_before_master": 0.6545125690270001,
+        "label": "Song Sparrow"
+      },
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          48.63,
+          52.48
+        ],
+        "offset_s": 0.64,
+        "gain_before_master": 0.5341397291533603,
+        "label": "Red-breasted Nuthatch"
+      }
+    ],
+    "segment_lengths_s": [
+      4.65
+    ]
+  },
+  "ground_truth_check": {
+    "method": "The three tracks come from one creator's labeled video of Pacific Northwest birds. Check each against the on-screen English name. Only the target tracks count. The mix does not establish that the birds were together at the same place and time.",
+    "frames": [
+      {
+        "time_s": 19.01,
+        "description": "Pacific Wren",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "865cf44173f953edbdbc2a2589a54bec8120e263c8f4b51f93f8b51170421dfc",
+        "source_id": "LUMI4yO8g88"
+      },
+      {
+        "time_s": 31.060000000000002,
+        "description": "Song Sparrow",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "e4c8e674bad8373fe746a60da3e74ef1802aa2151438efb028d4ede773ff3ed4",
+        "source_id": "LUMI4yO8g88"
+      },
+      {
+        "time_s": 49.07,
+        "description": "Red-breasted Nuthatch",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "d8362d9387789f5d9c0314057ab7cc6981d64c35db804f84f3444285293d253d",
+        "source_id": "LUMI4yO8g88"
+      }
+    ],
+    "checks": [
+      "Pacific Wren",
+      "Song Sparrow",
+      "Red-breasted Nuthatch"
+    ]
+  },
+  "overlapping_tasks": [
+    "bio-bird-mixture-003"
+  ],
+  "criterion": "List exactly the three target species in any order."
+}

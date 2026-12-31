@@ -1,0 +1,106 @@
+{
+  "task_id": "bio-food-prep-002",
+  "status": "pending_evaluation",
+  "review_id": "bio-food-prep-002",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Final cut shape",
+    "abilities": [
+      "2.1",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "u7xReZSMMt8",
+    "url": "https://www.youtube.com/watch?v=u7xReZSMMt8",
+    "title": "JULIENNE Carrots the EASY Way!!! | Vegetable Chopping Channel",
+    "uploader": "Vegetable Chopping Channel",
+    "original_sha256": "29a54ec1ffbb5c534d2d42542fa937415ad20c186b7d0560b7d72abe9796f4fc"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ea09cf4dd15958c356ee2da26f1f73eba9084d92f6f6a4a7b7047e1cb88211e7",
+      "bytes": 15676844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.15,
+        81.8
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 81.65,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      81.65
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The footage shows slices around 39.52 s, a second cut into thin strips at 65.50 s and the finished product at 79.10 s. Judge the final shape only.",
+    "frames": [
+      {
+        "time_s": 0.32,
+        "description": "Whole carrot",
+        "source_id": "u7xReZSMMt8",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0d4fd4812e2f0bceb1ba5e7d2b42aeadeaa07d0b9b1f55a18f688738ea331fd5"
+      },
+      {
+        "time_s": 5.9,
+        "description": "Peeling",
+        "source_id": "u7xReZSMMt8",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "e383fea126187e61a5bce5ff430d41c2253a782af40907eafd9496ddc798696d"
+      },
+      {
+        "time_s": 39.52,
+        "description": "Slicing",
+        "source_id": "u7xReZSMMt8",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "002ce7211b6b2afaf4bcdd1805a2ea023fb1f6f97d1ad06c1f246524ef98bbd6"
+      },
+      {
+        "time_s": 65.5,
+        "description": "Cutting thin strips",
+        "source_id": "u7xReZSMMt8",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "4dadeefaf7adda9cd89ca8581f24edddea6b8f259774122ff4f2ef04a589c4ef"
+      },
+      {
+        "time_s": 79.1,
+        "description": "Finished product",
+        "source_id": "u7xReZSMMt8",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "197778098588307eda75c379c37f8117b7cd549ea03a66fe0481ab905dd126f5"
+      }
+    ],
+    "checks": [
+      "Final shape"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Accept julienne, shreds or long thin strips. Naming the ingredient, the general activity or the intermediate slicing step alone is insufficient."
+}

@@ -1,0 +1,17 @@
+{
+  "answer": [
+    "Tokyo",
+    "Yamanote Line",
+    "E235"
+  ],
+  "labels": {
+    "0": [
+      "Tokyo Metropolis"
+    ],
+    "1": [
+      "Yamanote",
+      "JR Yamanote Line",
+      "JR East Yamanote Line"
+    ]
+  }
+}

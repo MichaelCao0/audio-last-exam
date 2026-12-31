@@ -1,0 +1,109 @@
+{
+  "task_id": "forensics-tree-fall-001",
+  "status": "pending_evaluation",
+  "review_id": "forensics-tree-fall-001",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting a falling tree",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "GfoUZJWKlyM",
+    "url": "https://www.youtube.com/watch?v=GfoUZJWKlyM",
+    "title": "Tree falling in the woods",
+    "uploader": "Mark Hall",
+    "original_sha256": "fe4af8a80fafcc4cb5b389b5b62f126908de34581823054c57f73968ae775df1"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "7a9c08132e39c8342f2aaa88bfcaec476f5658d676c34fc2cbb4dfa8f3283fe0",
+      "bytes": 576044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        5.5,
+        8.5
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 3,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      3
+    ],
+    "additional_tracks": [],
+    "master_gain": 18.38810606,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The audio ends at 8.50 s. Repeated cracking is followed by the trunk visibly tipping. The fallen trunk is visible around 16.6 s. Accept a prediction that a tree falls or that its trunk breaks and falls. Mentioning only a broken branch is insufficient. Cause and exact time are unnecessary.",
+    "frames": [
+      {
+        "time_s": 8.5,
+        "description": "Input ends",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "436eae33239d032e40d5279eda643182937d7e985c6c0a817edda4cd4be0cb4b"
+      },
+      {
+        "time_s": 13.4,
+        "description": "Trunk begins to lean",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "4c5d2ac3d4c94b0b853955315ff25f563680049831b831bdc6f361d0bbe8e34d"
+      },
+      {
+        "time_s": 15.1,
+        "description": "Trunk falling",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "d1600bb86ba7d76ad3d445033c99d863d197bb8570224b8bda890446388e8b57"
+      },
+      {
+        "time_s": 16.63,
+        "description": "Trunk down",
+        "source_id": "GfoUZJWKlyM",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "296f4ae0756aa32d0027f24fa24590eebf03e9aa6fdbc1284998959e5095bcaf"
+      }
+    ],
+    "checks": [
+      "Explicit prediction that a tree falls"
+    ],
+    "forecast_window_s": [
+      8.5,
+      25.552
+    ],
+    "scope": "remainder"
+  },
+  "same_source_tasks": [
+    "forensics-tree-fall-002",
+    "forensics-tree-fall-av-002"
+  ],
+  "split_group": "youtube-GfoUZJWKlyM",
+  "overlapping_tasks": [],
+  "criterion": "Predict the main event explicitly. Synonyms are accepted. An unusual noise or a vague warning of danger is insufficient."
+}

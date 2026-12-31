@@ -1,0 +1,128 @@
+{
+  "task_id": "comm-rotary-dial-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-rotary-dial-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Decoding a rotary dial",
+    "abilities": [
+      "1.2.2",
+      "2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Processing dense events",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "Mu6Y6rQz61I",
+    "url": "https://www.youtube.com/watch?v=Mu6Y6rQz61I",
+    "title": "1980's Rotary Phone Calling the time phone number",
+    "uploader": "Paul Stafford",
+    "original_sha256": "156b4a45f53e7c45922aea4107ed5ba6871e7af2f250f2700f76501c04cd2194"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "08d168abf130f39ff61a58402239f46c1d36b47c58ff3a554d983935a30710a8",
+      "bytes": 3855404
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "ab6f3aac99fa7377889d65448209f491ccf97d1a090143b1a983ea0557dfe381",
+      "bytes": 195776
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.4,
+        20.48
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 2.5,
+    "still_times_s": [],
+    "audio_duration_s": 20.08,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Check the finger hole selected and the return of the dial for each digit. The video input ends before the first turn.",
+    "frames": [
+      {
+        "time_s": 3.55,
+        "description": "Digit 2",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "8ed45e282c0a70f7860ea32f61b04772cba0ba79897f0920dd6ca7687cca5e90"
+      },
+      {
+        "time_s": 4.82,
+        "description": "Digit 0",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "9e7fa3d673fde5cc51586e261073e71108e51b2acba325871354a50968f09c7f"
+      },
+      {
+        "time_s": 7.19,
+        "description": "Digit 2",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "03175501926981a9c7e89c10a159584b0c2eb430685062900137dc075f32df22"
+      },
+      {
+        "time_s": 8.47,
+        "description": "Digit 7",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "8877872711d0b42f9bc60048cfda45031a709a47c975d05bad1c9b590958c030"
+      },
+      {
+        "time_s": 10.43,
+        "description": "Digit 6",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "c955936c47a89a7f4f29a78bb6bf53c508da85028a8c62236520d895c7ce71b5"
+      },
+      {
+        "time_s": 12.17,
+        "description": "Digit 2",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "33a9f0db2659d1fef66af329c07625c627675ad8382b74dfd3ce4603ffa208d7"
+      },
+      {
+        "time_s": 13.94,
+        "description": "Digit 1",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "aa2456cfc8cf0042e14ba9418bec85cb4a3fa7c4112704e9d7197f59158bc7a8"
+      },
+      {
+        "time_s": 15.12,
+        "description": "Digit 4",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "0e3f2d95c8b240b91fe2b7930ea61de883f671e3cf64097f706717d7a451033f"
+      },
+      {
+        "time_s": 16.52,
+        "description": "Digit 0",
+        "path": "tests/evidence/frame-09.jpg",
+        "sha256": "83da85b2e41f359dd712aab027b56edbf7f341e5289abf1e2d4a8e2d81bfa892"
+      },
+      {
+        "time_s": 18.83,
+        "description": "Digit 1",
+        "path": "tests/evidence/frame-10.jpg",
+        "sha256": "c96b4e6348247405d09ea70fc1d92e5f3cc5d56f5200d935c45a8a20de3f2020"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "All digits must match in order. Ignore grouping spaces and hyphens."
+}

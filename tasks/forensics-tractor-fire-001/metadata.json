@@ -1,0 +1,172 @@
+{
+  "task_id": "forensics-tractor-fire-001",
+  "status": "pending_evaluation",
+  "review_id": "forensics-tractor-fire-001",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting an engine flare-up during a pull",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "lh1X9PeJSEg",
+    "url": "https://www.youtube.com/watch?v=lh1X9PeJSEg",
+    "title": "2023 Southern Invitational: Jacob Fuqua’s Tennessee Tracks | Let’s Go Pulling & Thurston Pulling",
+    "uploader": "LetsGoPulling",
+    "original_sha256": "485a8ee73d184dec9bbc123abf156e828ba7a0d091552a7dbc24b150eed097e3"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "0745845621b32b9f4664b3470b964004b73156ed3ecb7d10022908b6e5944e67",
+      "bytes": 1987244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        6.1,
+        11.1
+      ],
+      [
+        12.652,
+        17.652
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 10.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      5.35,
+      5.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.7368249851978359,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "lh1X9PeJSEg",
+        "url": "https://www.youtube.com/watch?v=lh1X9PeJSEg",
+        "title": "2023 Southern Invitational: Jacob Fuqua’s Tennessee Tracks | Let’s Go Pulling & Thurston Pulling",
+        "uploader": "LetsGoPulling",
+        "original_sha256": "485a8ee73d184dec9bbc123abf156e828ba7a0d091552a7dbc24b150eed097e3",
+        "source_interval_s": [
+          6.1,
+          11.1
+        ],
+        "gain_before_master": 0.629949298215805
+      },
+      {
+        "platform": "youtube",
+        "id": "F7mPJj53w6U",
+        "url": "https://www.youtube.com/watch?v=F7mPJj53w6U",
+        "title": "NTPA 2014: Jay Fuqua's Tennessee Tracks’ engine explosion | Jackson, TN | Let’s Go Pulling",
+        "uploader": "LetsGoPulling",
+        "original_sha256": "7a724b7ef037c0c411691ce3f416ed321c65773983e0df6ac78818b63f291f4b",
+        "source_interval_s": [
+          12.652,
+          17.652
+        ],
+        "gain_before_master": 1.0
+      }
+    ],
+    "silence_after_s": [
+      0.35,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "lh1X9PeJSEg",
+      "F7mPJj53w6U"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Both recordings feature Tennessee Tracks. A is from the 2023 Southern Invitational and the pull continues to a stop without a flare-up. B is from Jackson in 2014. Flames first appear around 18.652 s, and the input ends at 17.652 s. Both clips last 5 s. Venue and camera placement differ, so recording conditions may contribute to the differences.",
+    "frames": [
+      {
+        "time_s": 11.1,
+        "description": "A, audio cutoff",
+        "source_id": "lh1X9PeJSEg",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "a335e9695182eeecdfb474f509d18a85f02c1344112d855c651c30da1a4863e5"
+      },
+      {
+        "time_s": 13.4,
+        "description": "A, pull continues",
+        "source_id": "lh1X9PeJSEg",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "ed41ce1e3a620b63a100b2d8842b9c66503dff7072278b19faa36727a2b8450f"
+      },
+      {
+        "time_s": 18.75,
+        "description": "A, normal finish",
+        "source_id": "lh1X9PeJSEg",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "466f43992f739a8f44f076fdf147848a0b50882028117f367023d7306b7f0b7c"
+      },
+      {
+        "time_s": 17.652,
+        "description": "B, audio cutoff",
+        "source_id": "F7mPJj53w6U",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "806c3d4130c2a0bdba58d82b7ad0a7e06e33f971bd5bd97c7ad677ba6e8de974"
+      },
+      {
+        "time_s": 18.652,
+        "description": "B, ignition",
+        "source_id": "F7mPJj53w6U",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "8a3c236e36748e4967f8852af9b0b3ad3d4ede453de10fd516ccae631112bb8f"
+      },
+      {
+        "time_s": 19.27,
+        "description": "B, flames from engine",
+        "source_id": "F7mPJj53w6U",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "9c2565ac8a9a59b5a86fa1b346e0f720e4c9a34995731c66d0450e069bcc3e50"
+      }
+    ],
+    "checks": [
+      "Clip followed by the incident"
+    ],
+    "forecast_windows_s": [
+      {
+        "source_id": "lh1X9PeJSEg",
+        "interval_s": [
+          11.1,
+          19.7
+        ]
+      },
+      {
+        "source_id": "F7mPJj53w6U",
+        "interval_s": [
+          17.652,
+          21.9
+        ]
+      }
+    ],
+    "scope": "paired"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Select just the clip followed by the incident. Naming the fault, selecting both or making no definite choice fails."
+}

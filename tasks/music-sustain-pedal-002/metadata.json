@@ -1,0 +1,109 @@
+{
+  "task_id": "music-sustain-pedal-002",
+  "status": "pending_evaluation",
+  "review_id": "music-sustain-pedal-002",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Note attacks and sustain pedal",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "dgrZNnV6nSI",
+    "url": "https://www.youtube.com/watch?v=dgrZNnV6nSI",
+    "title": "Playing Piano With Pedal Vs. Without Pedal",
+    "uploader": "Piano Studio YT",
+    "original_sha256": "efd1d75b0f3416ab7c30e4890edeb0c1ce2eea9db7332f429fe485d8ffd1fee6"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "bdbddc827ec9db6817df6d6d9ba6a990dc9db14970168b519cc7b04692c68815",
+      "bytes": 167852
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        5.041,
+        5.193
+      ],
+      [
+        33.317,
+        33.469
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.874,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.722,
+      0.152
+    ],
+    "additional_tracks": [],
+    "master_gain": 5.437655418241614,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "silence_after_s": [
+      0.57,
+      0
+    ],
+    "segment_lengths_include_following_silence": true
+  },
+  "ground_truth_check": {
+    "method": "The original captions identify versions of the same canon with and without pedal. The opening bass near 146 Hz retains appreciable energy after about 0.8 s with pedal and decays noticeably after about 0.5 s without it. Attack and dynamics also differ slightly.",
+    "frames": [
+      {
+        "time_s": 3.4,
+        "description": "Title indicating pedal",
+        "source_id": "dgrZNnV6nSI",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "b408ceb69d8b558b827cbecd2c7ebc63b9239c8709e2e8abcc8947ee7b4977c5"
+      },
+      {
+        "time_s": 5.14,
+        "description": "Opening bass",
+        "source_id": "dgrZNnV6nSI",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "283f6a19a77dbffe307a65bb8b592d9d4d5f76a7242e40a284fcafcc6ac69d36"
+      },
+      {
+        "time_s": 31.9,
+        "description": "Title indicating no pedal",
+        "source_id": "dgrZNnV6nSI",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "078a4b383c27be473e7fb72e6fdcbae1d2a95c091aae26c998dfdbbb8710c188"
+      },
+      {
+        "time_s": 33.42,
+        "description": "Opening bass",
+        "source_id": "dgrZNnV6nSI",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "9e4a96df776e6d83c3096f34e45fb6f56ecb09bd86d1799219a820c11f41c16c"
+      }
+    ],
+    "checks": [
+      "A, the first clip"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Select one correct clip. Mutually exclusive answers fail."
+}

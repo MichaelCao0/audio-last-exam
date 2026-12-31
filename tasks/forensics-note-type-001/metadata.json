@@ -1,0 +1,91 @@
+{
+  "task_id": "forensics-note-type-001",
+  "status": "pending_evaluation",
+  "review_id": "forensics-note-type-001",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Distinguishing currency from practice notes",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "JR2E1DcY_Bk",
+    "url": "https://www.youtube.com/watch?v=JR2E1DcY_Bk",
+    "title": "A former bank employee counts a bundle of 500,000 yen by hand",
+    "uploader": "さりりんぼ＠子育てしつつなんとか生きてます",
+    "original_sha256": "7aff251658def8bdb6985c6348eacad8f5e395e7dfcf59b93ef550692d2ee5e3"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "71703656491cf0db0627e25ca7d2b8f38dc3f61bf17816c9967be63bc38d3b01",
+      "bytes": 768044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        10.9,
+        14.9
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      4
+    ],
+    "additional_tracks": [],
+    "master_gain": 11.69985555,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The title describes a former bank employee counting 500,000 yen. The notes resemble 10,000-yen bills and are counted in a fan. Neither title nor appearance authenticates every note. The recordings differ in technique, speed and setting, so differences cannot be attributed to the paper alone. The label comes from the creator and has no independent physical authentication.",
+    "frames": [
+      {
+        "time_s": 10.9,
+        "description": "Recording starts",
+        "source_id": "JR2E1DcY_Bk",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "c415b3b8b387f1de36fe37255780265ae0e911005c25e3f07fae488883c09099"
+      },
+      {
+        "time_s": 12.9,
+        "description": "Counting technique and note faces",
+        "source_id": "JR2E1DcY_Bk",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "687362d77ce84034302e10638816fc74987b31362a6ec784cdc949a336f5c863"
+      },
+      {
+        "time_s": 14.86,
+        "description": "Recording ends",
+        "source_id": "JR2E1DcY_Bk",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "75e4cdc907fbd7b7d558064b3ce58b3bc022211fb3c608c8056809f38d3e2535"
+      }
+    ],
+    "checks": [
+      "Note category"
+    ],
+    "label_basis": "The label follows the creator and the source footage. The physical banknotes have not been authenticated independently."
+  },
+  "overlapping_tasks": [],
+  "criterion": "Use the creator's stated purpose and the visible notes. Give one category matching the label. Vague or dual answers fail."
+}

@@ -1,0 +1,27 @@
+{
+  "source_labels": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=3oef68YabD0",
+      "publisher": "tactustherapy",
+      "source_title": "Fluent Aphasia (Wernicke's Aphasia)",
+      "input_source_interval_s": [
+        12.56,
+        29.16
+      ],
+      "published_label": "Wernicke's aphasia"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=JWC-cVQmEmY",
+      "publisher": "tactustherapy",
+      "source_title": "Broca's Aphasia (Non-Fluent Aphasia)",
+      "input_source_interval_s": [
+        21.88,
+        40.96
+      ],
+      "published_label": "Broca's aphasia"
+    }
+  ],
+  "reference_basis": "The Tactus Therapy interview titles give each subtype. The first speaker discusses the day’s activities. The second describes his former work.",
+  "clinical_context": "https://www.nidcd.nih.gov/health/aphasia",
+  "limitation": "These are published case labels. The excerpts do not provide an independent clinical assessment."
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "ind-sewing-layers-003",
+  "status": "pending_evaluation",
+  "review_id": "ind-sewing-layers-003",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Fabric layers being sewn",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LT02",
+    "url": null,
+    "title": "Sewing run B",
+    "uploader": null,
+    "original_sha256": "48371f84f00c8f95534e4e8018d69f9f096d068faed7140b09a9bf61d92452f1"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "0bd95efb5fbbc9da19cd0a6b37aa2e80d7a3d250b2f9c99b8e4892facaff8ee4",
+      "bytes": 1728044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        14.1,
+        23.1
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 9.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      9.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "channel_note": "Mono source converted to two matching channels."
+  },
+  "ground_truth_check": {
+    "method": "The recording log specifies 4 layers. The source shows the fabric being folded, fed under the presser foot and stitched. Only steady stitching is audible in the selected interval.",
+    "frames": [
+      {
+        "time_s": 2.8,
+        "description": "Folding the fabric",
+        "source_id": "local-LT02",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "36b4ee0c36bb8e57337f154092df41761ca194b9521f0beb5d06f739893bdb69"
+      },
+      {
+        "time_s": 5.35,
+        "description": "Stacked fabric",
+        "source_id": "local-LT02",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "6bdfc3e4d30ef401f34c64c56035ce4ee0311287246f7f94e21f79b9385c50c2"
+      },
+      {
+        "time_s": 10.15,
+        "description": "Preparing to feed the fabric",
+        "source_id": "local-LT02",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "adcf459b51b651fa030fa1323f74a657ed1241faefbe4c7af5ccd194ccfda00e"
+      },
+      {
+        "time_s": 16.3,
+        "description": "Continuous stitching",
+        "source_id": "local-LT02",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "dacfec3aac0504d9ef249925158c72a667c9c1156bab7ceed968b13fe7799078"
+      }
+    ],
+    "checks": [
+      "Return the number of layers as an integer."
+    ],
+    "record_sha256": "af80b8145a8a396886c17f8e8b51528722dea72c952090db8484e899b006a4a5"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return the number of layers as an integer."
+}

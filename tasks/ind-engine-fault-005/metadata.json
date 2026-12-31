@@ -1,0 +1,82 @@
+{
+  "task_id": "ind-engine-fault-005",
+  "status": "pending_evaluation",
+  "review_id": "ind-engine-fault-005",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine diagnostics",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "pQyeTUqgSaY",
+    "url": "https://www.youtube.com/watch?v=pQyeTUqgSaY",
+    "title": "Range Rover 5.0 Timing Chain Noise Before and After Tensioner Replacement",
+    "uploader": "Ross Norwood",
+    "original_sha256": "61d6f8b44e5618ff9295c85925c05c12349d72e95b7fd9d94d8008c99c0c1c5e"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "855e1b31d1ac4a02b9466834254930f1b002107153f0b22d9b54d809248e92af",
+      "bytes": 2688044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        49.0,
+        56.0
+      ],
+      [
+        10.0,
+        17.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 14.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The source creator documents the replacement of the timing chain tensioner. Clip A (49–56 s) was recorded after replacement. Clip B (10–17 s) was recorded before replacement and has a more pronounced metallic rattle. The repair record establishes the part that was replaced.",
+    "frames": [
+      {
+        "time_s": 52.64,
+        "description": "Clip A after the repair",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "8f22c1a81a39762efb38d1a321d3950d65f8677ea9cc6b8a8c271095e3cd6c6b"
+      },
+      {
+        "time_s": 13.64,
+        "description": "Clip B before the repair",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "d4f5707a7a2bf4e7dc0dc2bc3c428297bb550d38e4a7632006369ea41d28d679"
+      }
+    ],
+    "checks": [
+      "Replaced component"
+    ]
+  },
+  "overlapping_tasks": [
+    "ind-engine-fault-003"
+  ],
+  "criterion": "Name the replaced component. Accept timing chain tensioner or an unambiguous equivalent, including tensioner. A sound description, a clip label, the chain alone or multiple possible parts do not qualify."
+}

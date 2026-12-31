@@ -1,0 +1,270 @@
+{
+  "task_id": "ind-vehicle-gear-001",
+  "review_id": "ind-vehicle-gear-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Vehicle gear selection",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "Porsche NewsTV",
+    "id": "porsche-312184",
+    "url": "https://newstv.porsche.com/en/article/312184.html",
+    "title": "911 GT3 onboard at the Nürburgring Nordschleife",
+    "uploader": "Porsche AG",
+    "original_sha256": "516165755f3b83789bb3341cf16bd8fe0edcfc729c5a7842f6d903e50b907b9d",
+    "license": "Redistribution permission not verified",
+    "original_scope": "Local MP4 remux of the official web stream"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 4608044,
+      "sha256": "35fbacaefa56fcb82a311fa80cd99960a11e0ce8b3fd8ce493654ea98912001a"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 8305874,
+      "sha256": "c324b61cd31db293ef9a402b348c3a72f65056fb23bd21428b2401e9e893710b"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        273.0,
+        274.44
+      ],
+      [
+        95.28,
+        96.72
+      ],
+      [
+        57.36,
+        58.8
+      ],
+      [
+        241.48,
+        242.92
+      ],
+      [
+        375.08,
+        376.52
+      ],
+      [
+        342.2,
+        343.64
+      ],
+      [
+        182.32,
+        183.76
+      ],
+      [
+        41.32,
+        42.76
+      ],
+      [
+        224.4,
+        225.84
+      ],
+      [
+        392.2,
+        393.64
+      ],
+      [
+        269.68,
+        271.12
+      ],
+      [
+        66.36,
+        67.8
+      ]
+    ],
+    "video_source_intervals_s": [
+      [
+        273.0,
+        274.44
+      ],
+      [
+        95.28,
+        96.72
+      ],
+      [
+        57.36,
+        58.8
+      ],
+      [
+        241.48,
+        242.92
+      ],
+      [
+        375.08,
+        376.52
+      ],
+      [
+        342.2,
+        343.64
+      ],
+      [
+        182.32,
+        183.76
+      ],
+      [
+        41.32,
+        42.76
+      ],
+      [
+        224.4,
+        225.84
+      ],
+      [
+        392.2,
+        393.64
+      ],
+      [
+        269.68,
+        271.12
+      ],
+      [
+        66.36,
+        67.8
+      ]
+    ],
+    "interval_convention": "[start,end), source seconds ordered by playback. Each 1.44 s interval has 0.28 s of padding per side.",
+    "video_duration_s": 24,
+    "audio_duration_s": 24,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "segment_lengths_s": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "frame_rate": 25,
+    "description": "Cropped forward view. All telemetry, car controls and the driver were removed. The progress cue is identical in all slots. Stereo audio has per-clip gain and 30 ms fades. No retiming or pitch shift.",
+    "native_sync": true
+  },
+  "ground_truth_check": {
+    "method": "Read Gear on the original VBOX overlay. The displayed gear stays constant across all 36 source frames of each clip.",
+    "frames": [
+      {
+        "time_s": 273.72,
+        "description": "Clip 1. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "016f6621c19d342d97bcb6b699fef32af78770e57522cb35401514380cf12357"
+      },
+      {
+        "time_s": 96.0,
+        "description": "Clip 2. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "4889a780b85563eb64ecd3048dc6af3fc640e98a8828fdda8e4879dba32199c0"
+      },
+      {
+        "time_s": 58.08,
+        "description": "Clip 3. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "0c4917695b6ed65be883aaf949b8e46c29b7c5e309d4faed5cb430fdc8f758eb"
+      },
+      {
+        "time_s": 242.2,
+        "description": "Clip 4. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "00848e79e626112f7a91bcd60466105ed6cb15d2e9dfcea1c2ad1a76af5d4c81"
+      },
+      {
+        "time_s": 375.8,
+        "description": "Clip 5. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "cd605439bc473bf9651ed900fd80ecad36b56c8f649ba8f5668de5bcd6cc9678"
+      },
+      {
+        "time_s": 342.92,
+        "description": "Clip 6. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "dcaea94f941fb6fdc9eaa6e00a9a3a8cf035298a631fd990c9a7a74a7c6208c7"
+      },
+      {
+        "time_s": 183.04,
+        "description": "Clip 7. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "82bb2cda115ee300a26c9655de3ada34e2c1f11b670f4a524aee54650a0c915a"
+      },
+      {
+        "time_s": 42.04,
+        "description": "Clip 8. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "88be5316b84ef50877d7ad06dbc646c7c9312ff6efac697e357abbd8f99814b7"
+      },
+      {
+        "time_s": 225.12,
+        "description": "Clip 9. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-09.jpg",
+        "sha256": "91b0c632c5477083559e6ba87c47abe7bfa6c99c5ef759b5e55211f5d9ef4fc2"
+      },
+      {
+        "time_s": 392.92,
+        "description": "Clip 10. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-10.jpg",
+        "sha256": "f1c94ed2a823f44789a2b01b96cc15e51c37e4b0480e3ed6a9a9080dcb57919a"
+      },
+      {
+        "time_s": 270.4,
+        "description": "Clip 11. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-11.jpg",
+        "sha256": "b23bde0c3da20436eb3989aceed4d6555e48eecbe9f2f9e07057288808061189"
+      },
+      {
+        "time_s": 67.08,
+        "description": "Clip 12. Original centre frame showing gear and speed.",
+        "source_id": "porsche-312184",
+        "path": "tests/evidence/frame-12.jpg",
+        "sha256": "293411cc403d558a3ba1274a0b570b807867e31c889bd1deee836f5a7dd6963e"
+      }
+    ],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "8482e2fe24b452b6692ebd5d6e99faee1b1c05993393dd3fff0e2c9cadb25a11",
+    "checks": [
+      "Exact ordered string of 12 gears. All positions must be correct."
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Exact ordered string of 12 gears. All positions must be correct."
+}

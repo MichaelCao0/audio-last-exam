@@ -1,0 +1,103 @@
+{
+  "task_id": "comm-handwriting-004",
+  "status": "pending_evaluation",
+  "review_id": "comm-handwriting-004",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Handwriting, punctuation and drawings",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Sequence reconstruction"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "1rikzMesG_E",
+    "url": "https://www.youtube.com/watch?v=1rikzMesG_E",
+    "title": "Scritch Scritch ASMR Handwriting with Fountain Pens",
+    "uploader": "Gourmet Pens",
+    "original_sha256": "959b3f32ce2646655f7c8553352cf222e74ee37c4aa7bbdf20617c79588a89bd"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "e4e4e523d683cd883b769b232e0fdf11f8d0ee5974f35c2528e1b9482d3e0e3d",
+      "bytes": 1332524
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        21.08,
+        28.02
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.94,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.94
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The footage shows a word in cursive, an exclamation mark and a heart outline. Capitalization is irrelevant.",
+    "frames": [
+      {
+        "time_s": 21.55,
+        "description": "First stroke",
+        "source_id": "1rikzMesG_E",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "aad217ffc81fd62bc99fcbd9c7f97c69555f8e5cc3cec856b450068ecf7a7c44"
+      },
+      {
+        "time_s": 25.91,
+        "description": "Word complete",
+        "source_id": "1rikzMesG_E",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "1d876c1a052f5d3ee1f49cf131f03eb8a393dbebeddfac0beb90e32262ffcebd"
+      },
+      {
+        "time_s": 26.57,
+        "description": "Exclamation mark added",
+        "source_id": "1rikzMesG_E",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "594db312870b744270be5a05d384ba441689479e524585d28de08919bf587a36"
+      },
+      {
+        "time_s": 27.83,
+        "description": "Heart drawn",
+        "source_id": "1rikzMesG_E",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "5911edb2959b6493c1766aac8a1149b279e7c31cf7e3f59ee954d3e69bed49ea"
+      }
+    ],
+    "checks": [
+      "Hello",
+      "Exclamation mark",
+      "Heart or heart shape"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The spelling, punctuation and drawing must all be correct and in order."
+}

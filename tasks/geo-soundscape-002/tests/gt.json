@@ -1,0 +1,18 @@
+{
+  "answer": [
+    "London",
+    "spring",
+    "afternoon"
+  ],
+  "labels": {
+    "1": [
+      "springtime"
+    ],
+    "2": [
+      "17:00",
+      "evening",
+      "5 pm",
+      "5pm"
+    ]
+  }
+}

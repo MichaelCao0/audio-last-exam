@@ -1,0 +1,74 @@
+{
+  "task_id": "ind-ignition-time-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-ignition-time-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine starting state",
+    "abilities": [
+      "1.1",
+      "2.1",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "eoLjptU7cAQ",
+    "url": "https://www.youtube.com/watch?v=eoLjptU7cAQ",
+    "title": "2007 Yamaha R6 Cold Start (muffler delete)",
+    "uploader": "440HP",
+    "original_sha256": "ed5cdb28d14044ceec3ede4aa9b761a86b88cffd3b65da05e427156981e836a2"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "42cdd6ae647111a99c5dd58324e2a9694ea21274853d63f9f4b97d9579daacee",
+      "bytes": 1862444
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "aabbb326326b909dfe3f7550912ec26f26759ecb1b44461bb3c9873faec962e9",
+      "bytes": 47993
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        7.0,
+        16.7
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 2.8,
+    "still_times_s": [],
+    "audio_duration_s": 9.7,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Another series of pulsing starter sounds occurs around 00:10 in the source, followed by a sustained lower roar around 00:11. A quiet gap follows the earlier cranking attempt.",
+    "frames": [
+      {
+        "time_s": 11.5,
+        "description": "Sustained operation",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "6c6385f2a9b900beecc24b3f5c87e91ab26182e4832a30b48c0cf4e0e4f14ec4"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Measure from the start of the clip with an inclusive tolerance of ±0.50 s."
+}

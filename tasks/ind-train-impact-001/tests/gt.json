@@ -1,0 +1,23 @@
+{
+  "answer": [
+    [
+      2,
+      "8506"
+    ],
+    [
+      4,
+      "rear"
+    ]
+  ],
+  "order": [
+    [
+      "car_from_head",
+      "four_digit_number"
+    ],
+    [
+      "car_from_first_low_window_double_decker",
+      "bogie_in_passing_order"
+    ]
+  ],
+  "scoring": "Exact ordered pairs. All four fields must match with the specified JSON types."
+}

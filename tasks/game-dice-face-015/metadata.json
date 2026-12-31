@@ -1,0 +1,118 @@
+{
+  "task_id": "game-dice-face-015",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-face-015",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Initial dice values by color",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "R04",
+    "url": null,
+    "title": "Mixed-material dice · Take 4",
+    "uploader": null,
+    "original_sha256": "510f47599948fd721a430031865fc4ff6d69ff247e27254c8e8ca7196010cda2"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "c5429a5e52227a007f955e0a59080a6534b67a6fa13a5d015e95dc6574a4e4c0",
+      "bytes": 1920848
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "1219240ce620ee4b495856eed04e390d5733a27a8365010a6a53057edd456260",
+      "bytes": 20221751
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.8971458333333333,
+        10.901333333333334
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 10.0041875,
+    "still_times_s": [],
+    "audio_duration_s": 10.0041875,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      10.0041875
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.7280863012916414,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "description": "The clip starts when the cup covers the dice and runs to the end of the recording. The audio starts at the sample closest to the first retained frame. The gain is constant throughout. The recording ends with less than one frame of silence added to match the container duration.",
+    "video_fps": "4800000/160067",
+    "video_frames": 300,
+    "video_width": 1920,
+    "video_height": 1080,
+    "video_processing": "Silent H.264 at the source resolution, with the original display orientation. Start at the specified zero-based source frame, sample on a uniform frame grid aligned to the WAV, and hold the last frame to match its duration. No overlays.",
+    "source_start_frame": 26,
+    "source_start_sample": 43063
+  },
+  "ground_truth_check": {
+    "method": "Before covering, the white dice show 4, 5 and 5, and the blue die shows 3. At the end the white dice show 3, 3 and 6, and the blue die shows 5. The camera operator identified the dark die as blue.",
+    "frames": [
+      {
+        "time_s": 0.16,
+        "description": "Close-up of both colors before shaking",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "9a9e002e7c1eea16474e9f8fdf35dfbf4d9985428ea2628947999f69788fe9c0"
+      },
+      {
+        "time_s": 0.35,
+        "description": "Initial placement",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "0d46f4f0f6d1e13c4d87995b47905ca6fdac0c3447301ca77a9dcb2114846144"
+      },
+      {
+        "time_s": 9.91,
+        "description": "Full view after uncovering",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "bd9cdf5013812c31bf6bc70295756ca4140a443080263fca562dda52a6b1dde8"
+      },
+      {
+        "time_s": 10.51,
+        "description": "Close-up at rest",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "409133d331c07a9fff79d686dfc8f24df37c194a74c523e4d9f158aaf3757bc5"
+      }
+    ],
+    "checks": [
+      "Initial values of the three white dice, including repeats",
+      "Initial value of the blue die"
+    ],
+    "record_sha256": "216ad36f6d63cb3b0554f3252b8e1e0ac1c8f4d6f96bf7ac8ec41b5cc6ed940a",
+    "label_basis": "Use the original footage supplied by the camera operator. Check the upward faces before covering and after uncovering the dice. The first and last evidence frames are enlarged crops. The camera operator confirmed the color of the blue die.",
+    "record": "tests/evidence/faces.json"
+  },
+  "overlapping_tasks": [
+    "game-dice-material-face-001",
+    "game-dice-material-face-002"
+  ],
+  "criterion": "Match the three initial white values in any order and the initial blue value separately. Both groups must be correct.",
+  "limitations": "The original footage before the cut establishes the initial faces. The opaque cup hides the tumbles. The recorded sound and motion may be consistent with several initial states. This is an exploratory inference task."
+}

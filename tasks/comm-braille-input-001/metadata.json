@@ -1,0 +1,124 @@
+{
+  "task_id": "comm-braille-input-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-braille-input-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Continuous braille transcription",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "2.1",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "IMJeWOgiOtM",
+    "url": "https://www.youtube.com/watch?v=IMJeWOgiOtM",
+    "title": "Slate and Stylus 101",
+    "uploader": "Braille Adventures",
+    "original_sha256": "7a95dd73d6dbbec61eb5e04bbf10c0396a6e83a7a2b6aa91c4d2f38e3f2e2e0a"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ec4f7c85370becb494676d204aaba3271243b670e8a9130bbdbc209ffc602ae9",
+      "bytes": 1215404
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        342.56,
+        348.89
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.33,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.33
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The continuous clip from 342.56 to 348.89 s retains natural pauses. The creator says hello before writing and after turning the paper over, then recites the dots from 408 s. H uses 125, E uses 15, both Ls use 123 and O uses 135. Similar dot counts can represent different letters.",
+    "frames": [
+      {
+        "time_s": 341.25,
+        "description": "Target spoken before writing in the source",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "85750af0bb8335981a4a97d19230bb7404a5e6d446335ca7c12ad9999de22c0d"
+      },
+      {
+        "time_s": 342.84,
+        "description": "First stylus contact",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "3e93e3e58958ded00061c1b94f3a5bd01cc91f8b1b4be36e46ffc69387412538"
+      },
+      {
+        "time_s": 345.92,
+        "description": "Continuous punching",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "9b1a239c5605203984dcb1a56ea08f5734f8ef8408422df46d1dc68e32e2653d"
+      },
+      {
+        "time_s": 348.35,
+        "description": "Last letter complete",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "f9208e850fb8eb4d36cbe3c4cdbec45c7b5a4c06bdebd2c5977ea11e31d6e451"
+      },
+      {
+        "time_s": 367.1,
+        "description": "Finished word read after turning the paper over",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "60be1320a33f8a91af5cb7ba63f8bd2e54b029b2ea342b4fee06a73af259eb34"
+      },
+      {
+        "time_s": 409.52,
+        "description": "Dot positions recited individually",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "132aae99a7649696efc2f16ecde248e94aba98555228e7c5073fd64a6b32a798"
+      },
+      {
+        "time_s": 418.65,
+        "description": "Last letter",
+        "source_id": "IMJeWOgiOtM",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "18878d25f9ea310931b85343f56f936c6cab14beb689f9c68f4b721569f6c266"
+      }
+    ],
+    "checks": [
+      "Full English word"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "All five letters must be in order. Ignore case and surrounding whitespace. No extra content is accepted."
+}

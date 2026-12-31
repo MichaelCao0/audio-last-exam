@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/geo-sky-map-004"
+version = "ale-20261229.3"
+description = "Match three views of clouds and synchronized ambient recordings to eight named places."
+keywords = ["ale", "audio-reasoning", "geo"]
+
+[metadata]
+review_id = "geo-sky-map-004"
+domain = "geo"
+abilities = ["1.2.3", "2.1", "3.2", "3.4"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Architecture and Earth Science"
+taxonomy_l2 = "Geolocation of outdoor recordings"
+ability = "Identifying named places from clouds and ambient sound"
+modality = "Audio with full video"
+exploratory = true
+audio_duration_sec = 24
+video_duration_sec = 24
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

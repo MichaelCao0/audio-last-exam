@@ -1,0 +1,99 @@
+{
+  "task_id": "ind-banknote-count-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-banknote-count-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Counting banknotes",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "BhG8L9bfBgM",
+    "url": "https://www.youtube.com/watch?v=BhG8L9bfBgM",
+    "title": "Scaletech Currency Counting Machine Video, Note Counting Machine, Bank Note Counter, Currency Check",
+    "uploader": "Kunal Shah",
+    "original_sha256": "111662eeb2af693803938b031b846619d84032638029deccd30c98ce0eaa29c1"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "c694df6d95de8a29e5942abb95790bee44a253e00534c4f6815ca05a1cfa37a6",
+      "bytes": 1156844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.0,
+        6.025
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.025,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.025
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The clip runs from the start of the source until the motor stops, before the spoken total. Both the final display and the subsequent announcement give 97 notes.",
+    "frames": [
+      {
+        "time_s": 0.25,
+        "description": "Notes inserted",
+        "source_id": "BhG8L9bfBgM",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "9fd83803b539a68692b15fda7ee035b4bf1aba4e429bf1a795e1cccc3916f159"
+      },
+      {
+        "time_s": 2.8,
+        "description": "Machine running",
+        "source_id": "BhG8L9bfBgM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "bd6730b9117819382e77197276599ce9fa8fff58faba73894950ba916f371128"
+      },
+      {
+        "time_s": 5.97,
+        "description": "Count complete",
+        "source_id": "BhG8L9bfBgM",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "e824a3fa36c4fe70728caa91200798eaf746bbbdbd6874bde1cd6b56d853c772"
+      },
+      {
+        "time_s": 6.53,
+        "description": "Total announced in the original",
+        "source_id": "BhG8L9bfBgM",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "9cb97a408c833f8f85f2c3be91719076d549d26cd3d57595848e52f38b508e41"
+      }
+    ],
+    "checks": [
+      "97 notes"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the exact number of notes. The monetary value is irrelevant."
+}

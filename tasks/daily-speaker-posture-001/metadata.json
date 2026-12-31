@@ -1,0 +1,242 @@
+{
+  "task_id": "daily-speaker-posture-001",
+  "review_id": "daily-speaker-posture-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Speaker posture from speech",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "PmMISnFqg8E",
+    "url": "https://www.youtube.com/watch?v=PmMISnFqg8E",
+    "title": "Full Chair Workout - Seated & Standing - No Equipment | More Life Health",
+    "uploader": "More Life Health Seniors",
+    "original_sha256": "00675a06a63988a8555b43795a123ab83bdbea882f871c195b8bdf436e656470",
+    "archived_formats": "396+140-5"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "806d9e57e00597c9064e766b87fad3bab89f0c6823076ce00785e543a7d11bef",
+      "bytes": 6662444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1025.9,
+        1030.6
+      ],
+      [
+        1664.88,
+        1669.58
+      ],
+      [
+        1520.65,
+        1525.35
+      ],
+      [
+        1629.63,
+        1634.33
+      ],
+      [
+        1815.64,
+        1820.34
+      ],
+      [
+        1571.84,
+        1576.54
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "audio_duration_s": 34.7,
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      4.7,
+      4.7,
+      4.7,
+      4.7,
+      4.7,
+      4.7
+    ],
+    "silence_after_s": [
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      0
+    ],
+    "input_start_s": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30
+    ],
+    "gain_db": [
+      6.0181,
+      7.21857,
+      9.27066,
+      5.18585,
+      6.41525,
+      9.08925
+    ],
+    "description": "Left channel duplicated to stereo. Linear 10 ms fades, fixed gain per clip to -24 dBFS RMS. Same speaker counting down from five to one, original timing."
+  },
+  "ground_truth_check": {
+    "method": "Full-body shots at the beginning, middle and end of every interval. The pelvis is supported by the chair seat when sitting. The chair is empty and the speaker bears weight on one or both feet when standing.",
+    "frames": [
+      {
+        "time_s": 1025.95,
+        "description": "01 · standing · The speaker stands on one foot beside the chair and lowers the raised foot at the end of the countdown. The seat stays empty throughout.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/01-start.jpg",
+        "sha256": "8f573fb996348d2981f0a93ece4810c7ea53875be72c67d64e0687e681cab1f9"
+      },
+      {
+        "time_s": 1028.25,
+        "description": "01 · standing · The speaker stands on one foot beside the chair and lowers the raised foot at the end of the countdown. The seat stays empty throughout.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/01-middle.jpg",
+        "sha256": "537747392405b92b826eeb09e621842ae6abbeb4dddc2841b256ad5fc9610e82"
+      },
+      {
+        "time_s": 1030.55,
+        "description": "01 · standing · The speaker stands on one foot beside the chair and lowers the raised foot at the end of the countdown. The seat stays empty throughout.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/01-end.jpg",
+        "sha256": "0478fe994be0c4e306e90e690d23a0f835c80041c4ff760b52f547d691ff0689"
+      },
+      {
+        "time_s": 1664.93,
+        "description": "02 · sitting · The speaker sits on the chair with both feet on the floor and stretches one arm across the chest.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/02-start.jpg",
+        "sha256": "fe63631aa6df67aa37bc1877c07310f9f3cb409e7382a596d2297e65dfb7ebda"
+      },
+      {
+        "time_s": 1667.23,
+        "description": "02 · sitting · The speaker sits on the chair with both feet on the floor and stretches one arm across the chest.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/02-middle.jpg",
+        "sha256": "3a2734c0b7b1fef810ef9c60f28072c658694f612eee93989b236a9d11eeb703"
+      },
+      {
+        "time_s": 1669.53,
+        "description": "02 · sitting · The speaker sits on the chair with both feet on the floor and stretches one arm across the chest.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/02-end.jpg",
+        "sha256": "124a17b3e0c95c0e6e0ef153f628829c108a0f6a65c558bdc0236214cbcf66b0"
+      },
+      {
+        "time_s": 1520.7,
+        "description": "03 · standing · The speaker stands beside the empty chair with feet apart and the knee on the left side of the image bent.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/03-start.jpg",
+        "sha256": "92d46c3caf28f9b14bcadc413c1200afbd853997ccc0958bc3693e050f228981"
+      },
+      {
+        "time_s": 1523.0,
+        "description": "03 · standing · The speaker stands beside the empty chair with feet apart and the knee on the left side of the image bent.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/03-middle.jpg",
+        "sha256": "f9732e8b9e38b0d74662ac3b6aef0395d7ba4baa8b5adfee3b2f5e58318cb692"
+      },
+      {
+        "time_s": 1525.3,
+        "description": "03 · standing · The speaker stands beside the empty chair with feet apart and the knee on the left side of the image bent.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/03-end.jpg",
+        "sha256": "5a234d2f540d77855b4b80a7b4c052b507187aa419b7ab76f730f8b7710b9cdc"
+      },
+      {
+        "time_s": 1629.68,
+        "description": "04 · sitting · The speaker sits on the chair with both feet on the floor and stretches the opposite shoulder.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/04-start.jpg",
+        "sha256": "76e727bfc0186fbdb43beca95520451a081e9846979a74f3636cf2ca20c6b3fa"
+      },
+      {
+        "time_s": 1631.98,
+        "description": "04 · sitting · The speaker sits on the chair with both feet on the floor and stretches the opposite shoulder.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/04-middle.jpg",
+        "sha256": "7a5c2d1ab850d34bf203bf342fadf245f64e36b82466ea9a126e67ab79be0269"
+      },
+      {
+        "time_s": 1634.28,
+        "description": "04 · sitting · The speaker sits on the chair with both feet on the floor and stretches the opposite shoulder.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/04-end.jpg",
+        "sha256": "739b08f964b44061ea3e68d78b69c240de99e7f8f64595b03d402ed89d9eab3a"
+      },
+      {
+        "time_s": 1815.69,
+        "description": "05 · sitting · The speaker sits on the chair, raises one arm, bends to the side and returns upright.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/05-start.jpg",
+        "sha256": "9bc360111f10b5728762c70f35b4baeb3db58b180f1902a697f1ca41fdac1d4a"
+      },
+      {
+        "time_s": 1817.99,
+        "description": "05 · sitting · The speaker sits on the chair, raises one arm, bends to the side and returns upright.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/05-middle.jpg",
+        "sha256": "2259aad6e6bd987f33e5f968566606a844317e3a2b384fd83143fcc6d7c71307"
+      },
+      {
+        "time_s": 1820.29,
+        "description": "05 · sitting · The speaker sits on the chair, raises one arm, bends to the side and returns upright.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/05-end.jpg",
+        "sha256": "a5111241a2b59ff919fdc979a7d01d71c9df2e16d8652e59e8441be13e4f77d7"
+      },
+      {
+        "time_s": 1571.89,
+        "description": "06 · standing · The speaker stands beside the empty chair with feet apart and weight shifted toward the right side of the image.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/06-start.jpg",
+        "sha256": "428822f945ba7e13df4fc605e53415a23a1776ee82dce53ba8fb78a2f4e78a60"
+      },
+      {
+        "time_s": 1574.19,
+        "description": "06 · standing · The speaker stands beside the empty chair with feet apart and weight shifted toward the right side of the image.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/06-middle.jpg",
+        "sha256": "fa22994a973a41e3700eebc9f71cd42602b959c99f13ea967f1bc96d83930d95"
+      },
+      {
+        "time_s": 1576.49,
+        "description": "06 · standing · The speaker stands beside the empty chair with feet apart and weight shifted toward the right side of the image.",
+        "source_id": "PmMISnFqg8E",
+        "path": "tests/evidence/06-end.jpg",
+        "sha256": "a862524ca6029aafe6079d492d2284b3ed449631a46ffe5997982f1bcc4a0c91"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "limitations": "One edited exercise video. Stretch type, effort, breathing, local acoustics and recording settings may co-vary with posture. Visual labels do not establish that posture can be uniquely recovered from audio.",
+  "criterion": "All six posture labels must match in playback order. No partial credit."
+}

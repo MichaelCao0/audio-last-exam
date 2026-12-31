@@ -1,0 +1,44 @@
+{
+  "evidence": [
+    {
+      "file": "proof1.jpg",
+      "sha256": "54fb106ceee88c9261134f0c3831a3e8c4e7fdda0e7f77a03fccf3fb1329408e",
+      "source_frame": 140,
+      "center_y_in_source": 230
+    },
+    {
+      "file": "proof2.jpg",
+      "sha256": "7917dd27d9acb8d169039ac9b95f9a13928149bb97ba683b697aaad1c5ac57c4",
+      "source_frame": 141,
+      "center_y_in_source": 108
+    },
+    {
+      "file": "proof3.jpg",
+      "sha256": "6d4f4d8e88b3b82b04b8267bffad8645859bc64374bb48f4e4a17f1af86bdd95",
+      "source_frame": 180,
+      "center_y_in_source": 272
+    },
+    {
+      "file": "proof4.jpg",
+      "sha256": "261d1f07ab3ff93aa775e3fc2a4a97de38d720beb2257f6e583f67868aa358ca",
+      "source_frame": 181,
+      "center_y_in_source": 154
+    },
+    {
+      "file": "proof5.jpg",
+      "sha256": "5c0fc750a108852399070673b728744a8dbcae41428378f0f79e34aa2d4bb8e1",
+      "source_frame": 222,
+      "center_y_in_source": 200
+    },
+    {
+      "file": "proof6.jpg",
+      "sha256": "4cee4e51a885aa06e70db2b534e4227d2b8344088dc5a812f3aa13a0ee5edb41",
+      "source_frame": 223,
+      "center_y_in_source": 76
+    }
+  ],
+  "source_height": 1080,
+  "clip_first_frame": 60,
+  "source_fps": 60,
+  "measurement": "For each observed horizontal page seam, record its y coordinate at source x=960 immediately before and after the top-sixth crossing."
+}

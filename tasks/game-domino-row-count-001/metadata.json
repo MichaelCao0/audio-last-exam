@@ -1,0 +1,123 @@
+{
+  "task_id": "game-domino-row-count-001",
+  "status": "pending_evaluation",
+  "review_id": "game-domino-row-count-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Domino count by branch",
+    "abilities": [
+      "1.2.1",
+      "1.2.2",
+      "2.2",
+      "2.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Reconstructing spaces"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LD01",
+    "url": null,
+    "title": "Dominoes · LD01",
+    "uploader": null,
+    "original_sha256": "975ed1b31518d5a2cc8ea70948bee09cd76b6aba7d92c138039671d211c02c48"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "67dc4d0f2302416277714952a1ecae66b63103b4fee18325959f61211daf27e6",
+      "bytes": 1151020
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        5.9946667
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 5.9946667,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      5.9946667
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "untrimmed_original_audio": true
+  },
+  "ground_truth_check": {
+    "method": "The creator's row counts are 13, 16 and 15 for the near, middle and far rows. Check the junction and arrangement at 0.97 and 2.33 s.",
+    "frames": [
+      {
+        "time_s": 0.97,
+        "description": "Shared white section and three branches",
+        "source_id": "local-LD01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "2415fe0e40cc676244392c71e42544f75001109428f00d76124c82c046441199"
+      },
+      {
+        "time_s": 2.33,
+        "description": "Junction and full rows",
+        "source_id": "local-LD01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "b091b03fde9957d7c25291a0fa8899a168df8f6d4f24534170691d03308bea54"
+      },
+      {
+        "time_s": 3.94,
+        "description": "Nearest row finished",
+        "source_id": "local-LD01",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "00f59867b0229189691b092edc25bf8067e6a32ce90cbbb9d4f540b5fadc6f00"
+      },
+      {
+        "time_s": 4.07,
+        "description": "Far row finished while the middle row is still falling",
+        "source_id": "local-LD01",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "4b58fe3ae54ad6b32cce0f7ea17874847b8da14590577c33be15404f8afc78e9"
+      },
+      {
+        "time_s": 4.14,
+        "description": "Green tiles in the middle still tipping",
+        "source_id": "local-LD01",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "21f6d0ca13798e7bf3f57e54fc4fbb060ee8063208fcf8316f26bff05101e554"
+      },
+      {
+        "time_s": 4.21,
+        "description": "All three rows finished",
+        "source_id": "local-LD01",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "d4969da3d28b1e60601c3194dd3b36c3bce4c410c7f0904d508d75e7e7fc099e"
+      }
+    ],
+    "checks": [
+      "Near row count",
+      "Middle row count",
+      "Far row count"
+    ]
+  },
+  "overlapping_tasks": [
+    "game-domino-branches-001",
+    "game-domino-finish-003"
+  ],
+  "criterion": "Give exact counts for near, middle and far in order. The total alone is insufficient."
+}

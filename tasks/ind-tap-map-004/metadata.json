@@ -1,0 +1,188 @@
+{
+  "task_id": "ind-tap-map-004",
+  "status": "pending_evaluation",
+  "review_id": "ind-tap-map-004",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Mapping a hidden pattern by tapping",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Reconstructing spaces"
+    ],
+    "skill": "Combine a shuffled sequence of probe positions with recorded tap sounds to reconstruct a hidden grid pattern."
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "VgrMJK9DZLY",
+    "url": "https://www.youtube.com/watch?v=VgrMJK9DZLY",
+    "title": "P2 T3 Composite Tap Test",
+    "uploader": "M Level 3 Structures",
+    "upload_date": "20220527",
+    "original_sha256": "dcc3575ed1a1fa5d317769e8aa4dd32445297a2ca60e1baedde5f52654b08795"
+  },
+  "sources": [
+    {
+      "platform": "youtube",
+      "id": "VgrMJK9DZLY",
+      "url": "https://www.youtube.com/watch?v=VgrMJK9DZLY",
+      "title": "P2 T3 Composite Tap Test",
+      "uploader": "M Level 3 Structures",
+      "upload_date": "20220527",
+      "original_sha256": "dcc3575ed1a1fa5d317769e8aa4dd32445297a2ca60e1baedde5f52654b08795"
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 576044,
+      "sha256": "cf2eb2d31a15922db06c49262c63bd2bdd754c750e1d5fcc2f05b3c996105956"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 367069,
+      "sha256": "ce901d473bdcd0ac7deddba1cfa9192ab6a6138d9fc645b22c64b006f0a40899"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        311.811,
+        311.923
+      ],
+      [
+        349.868,
+        349.98
+      ],
+      [
+        332.851,
+        332.963
+      ]
+    ],
+    "interval_convention": "[start,end) on the source clock in playback order",
+    "video_duration_s": 3,
+    "still_times_s": [],
+    "audio_duration_s": 3,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.112,
+      0.112,
+      0.112
+    ],
+    "input_start_s": [
+      0.384,
+      1.384,
+      2.384
+    ],
+    "segment_gains": [
+      4.567262621762695,
+      0.8244551073598664,
+      0.9464390425445646
+    ],
+    "mono_mix": false,
+    "channel_note": "Both source channels retained with a common gain. The original is nearly mono. All spatial labels come from the displayed coordinates, never from interchannel differences.",
+    "details": "Decode to 48 kHz stereo PCM. Take 16 ms before each onset and 96 ms after. Apply 5 ms linear fade in, 15 ms fade out and a shared peak target of 0.72 per event. Pad to one second per tap with onset at 400 ms. The left 1280 by 720 pixels show five original frames per impact, centered at 400 ms and held to fill the one-second slot. The right 720 by 720 pixels show calibration and a simulated 7 by 7 scan. Only the highlighted grid gives the assigned coordinates. The camera and audio use the same source strikes. Selected 3 one-second slots of the parent release including the two references. Updated the diagram counter and progress bar. Kept the corresponding stereo samples without modification.",
+    "camera_onsets_s": [
+      311.827,
+      349.884,
+      332.867
+    ],
+    "camera_matches_audio": true,
+    "parent_slots": [
+      1,
+      2,
+      46
+    ],
+    "sampling_seed": 20261229
+  },
+  "ground_truth_check": {
+    "method": "The full parent scan provides the 49 ground-truth labels. Only observed cells can be checked acoustically from the supplied input. Unobserved labels are scored as predictions. They are not uniquely determined by the clip.",
+    "frames": [
+      {
+        "path": "tests/evidence/frame-01.jpg",
+        "bytes": 67745,
+        "sha256": "49f5d1438ae94aae73493d896104fa3b7afa5112b659b36826c46a9f674f4152",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 311.8333333,
+        "description": "Source camera frame for tap 1. Grid positions are simulated."
+      },
+      {
+        "path": "tests/evidence/frame-02.jpg",
+        "bytes": 62773,
+        "sha256": "8dbedf7c263e40567de69c3739508c59254587085f8fc313e2106fa35d54e4cc",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 349.9,
+        "description": "Source camera frame for tap 2. Grid positions are simulated."
+      },
+      {
+        "path": "tests/evidence/frame-03.jpg",
+        "bytes": 66415,
+        "sha256": "1124aaf75b3ebbf9c4231e44fda0eb94657a9dd69c1d367f5f4fa58af6040a25",
+        "source_id": "VgrMJK9DZLY",
+        "time_s": 332.8666667,
+        "description": "Source camera frame for tap 3. Grid positions are simulated."
+      }
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/observations.json",
+        "bytes": 8848,
+        "sha256": "25b0447518c51cace41000e6081f27fe24c7131d52ef1d7ac6accfc3c9f3110e"
+      },
+      {
+        "path": "tests/evidence/audit.py",
+        "bytes": 3805,
+        "sha256": "dc17df6887a62d5384a8a371845efde33cce62c77229fc138ad97c7a4e1c2f39"
+      },
+      {
+        "path": "tests/evidence/reference.mp4",
+        "bytes": 380213,
+        "sha256": "e03b263f21b3e02901956fb37ddc2d5dd3838aae064c215584394063fbcb13cc"
+      }
+    ],
+    "record": "tests/evidence/observations.json",
+    "record_sha256": "25b0447518c51cace41000e6081f27fe24c7131d52ef1d7ac6accfc3c9f3110e",
+    "checks": [
+      "Verify the source and media hashes",
+      "Decode the observed labels from audio and video",
+      "Check the withheld labels against the full parent scan",
+      "Check the complete binary matrix"
+    ]
+  },
+  "overlapping_tasks": [
+    "ind-tap-map-001",
+    "ind-tap-map-002",
+    "ind-tap-map-003"
+  ],
+  "criterion": "Exact match to the full 7 by 7 parent mask. Only binary digits are valid.",
+  "primary_dimension": "Decoding",
+  "visual_provenance": {
+    "source_id": "VgrMJK9DZLY",
+    "silent": true,
+    "full_duration": true,
+    "details": "The left 1280 by 720 pixels show five original frames per impact, centered at 400 ms and held to fill the one-second slot. The right 720 by 720 pixels show calibration and a simulated 7 by 7 scan. Only the highlighted grid gives the assigned coordinates. The camera and audio use the same source strikes."
+  },
+  "rights": {
+    "author": "M Level 3 Structures",
+    "source_url": "https://www.youtube.com/watch?v=VgrMJK9DZLY",
+    "license": "Redistribution permission not verified.",
+    "changes": "Decode to 48 kHz stereo PCM. Take 16 ms before each onset and 96 ms after. Apply 5 ms linear fade in, 15 ms fade out and a shared peak target of 0.72 per event. Pad to one second per tap with onset at 400 ms. The left 1280 by 720 pixels show five original frames per impact, centered at 400 ms and held to fill the one-second slot. The right 720 by 720 pixels show calibration and a simulated 7 by 7 scan. Only the highlighted grid gives the assigned coordinates. The camera and audio use the same source strikes. Selected 3 one-second slots of the parent release including the two references. Updated the diagram counter and progress bar. Kept the corresponding stereo samples without modification."
+  },
+  "parent_task": "ind-tap-map-001",
+  "evaluation_scope": {
+    "observed": 1,
+    "unobserved": 48,
+    "required": 49
+  }
+}

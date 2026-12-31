@@ -1,0 +1,109 @@
+{
+  "episodes": [
+    {
+      "id": "BAV013",
+      "episode": "N494",
+      "task": "med-infant-need-004",
+      "answer": "C",
+      "source": "https://www.youtube.com/watch?v=QQum-pgz794",
+      "interval": [
+        30.12,
+        33.32
+      ],
+      "evidence": [
+        28,
+        49.8
+      ],
+      "sha256": "305a415ea16f533b8fd81f232271609b6f938c2f1de74e2bba06183d224b311f",
+      "note": "在同一段录像里，宝宝两次被放下后哭起来，重新被抱起后就安静了。约 42–49 秒，拍摄者也说到宝宝一放下就哭。",
+      "position": 1,
+      "playback_s": [
+        0,
+        3.2
+      ],
+      "source_id": "QQum-pgz794",
+      "crop": [
+        500,
+        168,
+        386,
+        "none"
+      ]
+    },
+    {
+      "id": "BAV012",
+      "episode": "N422",
+      "task": "med-infant-need-003",
+      "answer": "A",
+      "source": "https://www.youtube.com/watch?v=9MDokkfGnFk",
+      "interval": [
+        17.28,
+        20.48
+      ],
+      "evidence": [
+        69,
+        91
+      ],
+      "sha256": "3017c2ac43f45da1c1bba6de30e9918a464a24d87f2464a1640a250d0f4ea5ba",
+      "note": "拍摄者说明宝宝想要奶瓶。请留意躺在白毯上的宝宝。约 70 秒奶嘴离开时又哭了，约 82 秒重新含住奶嘴后安静下来。",
+      "position": 2,
+      "playback_s": [
+        3.68,
+        6.88
+      ],
+      "source_id": "9MDokkfGnFk",
+      "crop": [
+        110,
+        52,
+        358,
+        "none"
+      ]
+    },
+    {
+      "id": "BAV015",
+      "episode": "N697",
+      "task": "med-infant-need-006",
+      "answer": "C",
+      "source": "https://www.youtube.com/watch?v=axMQRBZqNEE",
+      "interval": [
+        11.52,
+        14.72
+      ],
+      "evidence": [
+        23,
+        44
+      ],
+      "sha256": "a3744aabc22fcb3a0d88a04ab19f36e981f8ad93adb699e62147b65ab7b06727",
+      "note": "约 24–32 秒，宝宝从平躺变成被抱起，随后靠在大人肩上，哭声减弱。拍摄者也说明宝宝被妈妈抱起后不哭了。",
+      "position": 3,
+      "playback_s": [
+        7.36,
+        10.56
+      ],
+      "source_id": "axMQRBZqNEE",
+      "crop": [
+        215,
+        0,
+        544,
+        "none"
+      ]
+    }
+  ],
+  "verification": [
+    {
+      "input": "BAV013",
+      "frame_hashes_sha256": "393ebeaca316a4d74425cdae55c7e74cf461feb8383de812b99003b69e6e9fd2",
+      "pcm_sha256": "be4f976a346871b5759581b5736955c2c1264acd07389254c2d5faa4b61ae34e"
+    },
+    {
+      "input": "BAV012",
+      "frame_hashes_sha256": "e42b5cadb7cf462d10438b530a4b8ad1d6a49022b11bab78abb8fbd4cd71ccf3",
+      "pcm_sha256": "476f58c4f1f2dcbfa362dbce33b4302d0e07c68b9b15200a515e84956fc405d1"
+    },
+    {
+      "input": "BAV015",
+      "frame_hashes_sha256": "43c3f3739342df82bdbce32ba596496d406b1fb930873797205dff0479252521",
+      "pcm_sha256": "449cfa09a7008f198b3eed65b5f1d7454ccabb2301c4dc5bd3f273c2fedf9a7c"
+    }
+  ],
+  "limitations": "Caregiver descriptions and observed reactions are reference labels. They do not establish a unique cause. Speech references include automatic transcription."
+}

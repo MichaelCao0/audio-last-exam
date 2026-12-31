@@ -1,0 +1,78 @@
+{
+  "interval_convention": "Half-open intervals. Input times refer to the combined 45.5 s timeline. Frame and stereo sample indices start at zero.",
+  "input_clips": [
+    {
+      "clip": "A",
+      "source_id": "gzSi6wJxO9I",
+      "source_interval_s": [
+        7.5,
+        17.0
+      ],
+      "input_interval_s": [
+        0,
+        9.5
+      ],
+      "input_video_frames": [
+        0,
+        285
+      ],
+      "input_audio_sample_frames": [
+        0,
+        456000
+      ],
+      "pcm_sha256": "9ead4d08cee5b562e7f40e2cd47f596550a6b750d813491c9dcd61d76b3fb7f6"
+    },
+    {
+      "clip": "B",
+      "source_id": "aAMHtyORYQo",
+      "source_interval_s": [
+        8.5,
+        44.5
+      ],
+      "input_interval_s": [
+        9.5,
+        45.5
+      ],
+      "input_video_frames": [
+        285,
+        1365
+      ],
+      "input_audio_sample_frames": [
+        456000,
+        2184000
+      ],
+      "pcm_sha256": "858795c143c65e7082365f4b5154ea4789c65d13295164661f76a51eeb5ad8fd"
+    }
+  ],
+  "observations": [
+    {
+      "clip": "A",
+      "approximate_impact_times_s": [
+        4.1,
+        4.2,
+        4.31,
+        4.42
+      ],
+      "approximate_period_s": 0.11,
+      "visual_reference_s": 3.6,
+      "evidence": "Track the first coupling and the second car through the burst. The four-digit marking is clearest earlier, before the adjacent car enters. The uploader identifies car 2 as 8506. A separate return pass confirms the marking."
+    },
+    {
+      "clip": "B",
+      "approximate_impact_times_s": [
+        24.43,
+        24.73,
+        25.03,
+        25.34,
+        25.65
+      ],
+      "approximate_period_s": 0.3,
+      "visual_reference_s": 25.33,
+      "evidence": "The first two cars counted from the low-window landmark are double-deckers. Two single-deck cars follow. The extra impacts span the passage of the fourth counted car’s trailing bogie. The next car’s leading bogie passes later. The uploader identifies the Kuroiso end of original car 7. The relative position and front/rear label are inferred from the footage and timing."
+    }
+  ],
+  "limitations": [
+    "Uploader labels and timing support the references. There is no independent maintenance record.",
+    "In a separate pilot on the individual clips, an audio-only response matched both fields for B and the position for A. These trials did not test the combined task."
+  ]
+}

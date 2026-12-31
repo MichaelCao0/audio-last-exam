@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/comm-scroll-divider-001"
+version = "ale-20261227.2"
+description = "Reason about an event or property using the supplied audio and any visual context."
+keywords = ["ale", "audio-reasoning", "comm"]
+
+[metadata]
+review_id = "comm-scroll-divider-001"
+domain = "comm"
+abilities = ["1.2.2", "2.1", "2.3", "3.1"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Language and Human–Computer Interaction"
+taxonomy_l2 = "Scrolling a document"
+ability = "Transfer the visible distance per wheel detent and the page pitch to a sequence of uneven scrolls."
+modality = "Audio with full video"
+exploratory = true
+audio_duration_sec = 3.1666666666666665
+video_duration_sec = 3.1666666666666674
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

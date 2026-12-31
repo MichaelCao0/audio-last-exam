@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/sport-badminton-contact-002"
+version = "ale-20261227.1"
+description = "Infer a physical event or property from the supplied recording."
+keywords = ["ale", "audio-reasoning", "sport"]
+
+[metadata]
+review_id = "sport-badminton-contact-002"
+domain = "sport"
+abilities = ["1.1", "1.2.3", "2.2", "2.3", "3.3"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Competitive Sports"
+taxonomy_l2 = "Tracking doubles players"
+ability = "Exact counting"
+modality = "Audio only"
+exploratory = true
+audio_duration_sec = 5.2
+video_duration_sec = 0
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

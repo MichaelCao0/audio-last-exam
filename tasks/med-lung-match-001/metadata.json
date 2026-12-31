@@ -1,0 +1,192 @@
+{
+  "task_id": "med-lung-match-001",
+  "status": "pending_evaluation",
+  "review_id": "med-lung-match-001",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Matching lung sounds",
+    "abilities": [
+      "1.2.3",
+      "3.2",
+      "2.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Linking cues over time"
+    ],
+    "skill": "Sound classification"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "xxVvxdoAUPk",
+    "url": "https://www.youtube.com/watch?v=xxVvxdoAUPk",
+    "title": "Pleural Friction Rub",
+    "uploader": "Thinklabs",
+    "original_sha256": "9045860655d938e363387730ca1ec8c110fa70a743885b6e94b1181154b13e0a"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "d44e430de7936a40913b8ca1972848376716117f17b8295f7a4f90d04b389e08",
+      "bytes": 4483244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1,
+        6.5
+      ],
+      [
+        1,
+        6.5
+      ],
+      [
+        1,
+        6.5
+      ],
+      [
+        1,
+        6.5
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 23.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      5.95,
+      5.95,
+      5.95,
+      5.5
+    ],
+    "additional_tracks": [],
+    "master_gain": 1.5287803411483765,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "description": "Segments from multiple sources were matched by RMS level and separated by 0.45 s of silence. Gain was adjusted uniformly across the full recording at the original speed. The audio is 48 kHz, 16-bit stereo PCM.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "xxVvxdoAUPk",
+        "url": "https://www.youtube.com/watch?v=xxVvxdoAUPk",
+        "title": "Pleural Friction Rub",
+        "uploader": "Thinklabs",
+        "original_sha256": "9045860655d938e363387730ca1ec8c110fa70a743885b6e94b1181154b13e0a",
+        "source_interval_s": [
+          1,
+          6.5
+        ],
+        "gain_before_master": 0.38425575332222545
+      },
+      {
+        "platform": "youtube",
+        "id": "uuQmVTYBKkM",
+        "url": "https://www.youtube.com/watch?v=uuQmVTYBKkM",
+        "title": "Wheeze- COPD",
+        "uploader": "Thinklabs",
+        "original_sha256": "100c908602e61ffaaae393d03685f2dbfdf2dabc47cc9f3c5006ce63a2953985",
+        "source_interval_s": [
+          1,
+          6.5
+        ],
+        "gain_before_master": 0.32895026481043155
+      },
+      {
+        "platform": "youtube",
+        "id": "U9QdYineNao",
+        "url": "https://www.youtube.com/watch?v=U9QdYineNao",
+        "title": "Crackles- Bronchiectasis",
+        "uploader": "Thinklabs",
+        "original_sha256": "5679df4dcc5058ed031912ad9e0ad7d1bdf5fe111c2a3ff7fd092937e4bccf78",
+        "source_interval_s": [
+          1,
+          6.5
+        ],
+        "gain_before_master": 1.0
+      },
+      {
+        "platform": "youtube",
+        "id": "nokZ5sNt3fA",
+        "url": "https://www.youtube.com/watch?v=nokZ5sNt3fA",
+        "title": "Rhonchi",
+        "uploader": "Thinklabs",
+        "original_sha256": "94c79f367ca2e5c88137938e782c1d08a2fc81a651e0d659cab9a1d6772e080f",
+        "source_interval_s": [
+          1,
+          6.5
+        ],
+        "gain_before_master": 0.16047638441970896
+      }
+    ],
+    "silence_after_s": [
+      0.45,
+      0.45,
+      0.45,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "xxVvxdoAUPk",
+      "uuQmVTYBKkM",
+      "U9QdYineNao",
+      "nokZ5sNt3fA"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Check the titles and descriptions of the four Thinklabs recordings. Clip 1 has a rough rubbing sound, clip 2 has two tonal components, clip 3 has short crackles and clip 4 is low in pitch. The evidence images show the original waveforms. The publisher's labels determine the categories.",
+    "frames": [
+      {
+        "time_s": 3.1,
+        "description": "Clip 1, pleural friction rub",
+        "source_id": "xxVvxdoAUPk",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "00dcb42cb881420211cf399a84d8d3610e7115520de282601fe4e9ee63035438"
+      },
+      {
+        "time_s": 3.1,
+        "description": "Clip 2, wheeze",
+        "source_id": "uuQmVTYBKkM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "40d84bdb099e6fc54376f8c6b9f85e2fa30306b29d148f32611678e4311ed44b"
+      },
+      {
+        "time_s": 3.1,
+        "description": "Clip 3, wet crackles",
+        "source_id": "U9QdYineNao",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "47cb2e8f88cffb2e26cac8fc4e69482743b5970b96bd7822267701a057c7f541"
+      },
+      {
+        "time_s": 3.1,
+        "description": "Clip 4, rhonchi",
+        "source_id": "nokZ5sNt3fA",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "a09f7543fac644fa155be3e077b37991bc7d1d23078747c1fed358eef03cf648"
+      }
+    ],
+    "checks": [
+      "Category code for clip 1",
+      "Category code for clip 2",
+      "Category code for clip 3",
+      "Category code for clip 4"
+    ],
+    "source_labels": [
+      "Pleural Friction Rub",
+      "Wheeze",
+      "Crackles",
+      "Rhonchi"
+    ],
+    "reference": "Check the four clips against the original publishers' labels. The task only matches auscultation sounds."
+  },
+  "overlapping_tasks": [],
+  "criterion": "All four codes must be correct and in order. No disease identification is required."
+}

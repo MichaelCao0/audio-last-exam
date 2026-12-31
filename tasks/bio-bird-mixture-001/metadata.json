@@ -1,0 +1,123 @@
+{
+  "task_id": "bio-bird-mixture-001",
+  "status": "pending_evaluation",
+  "review_id": "bio-bird-mixture-001",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mixed bird calls",
+    "abilities": [
+      "1.3",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "LUMI4yO8g88",
+    "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+    "title": "25 Pacific Northwest Bird Sounds",
+    "uploader": "Navarre's Wild Shots",
+    "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "e1e8e25a41b5114b6928bf878c2711e687b7ca840e24f26aef2731016515512a",
+      "bytes": 892844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.55,
+        5.2
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.65,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 3.675907324520423,
+    "additional_tracks": [
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          6.56,
+          10.81
+        ],
+        "offset_s": 0.18,
+        "gain_before_master": 0.5482072896976512,
+        "label": "White-crowned Sparrow"
+      },
+      {
+        "source_id": "LUMI4yO8g88",
+        "title": "25 Pacific Northwest Bird Sounds",
+        "uploader": "Navarre's Wild Shots",
+        "original_sha256": "9e13cd02b388276e2a0da47cd34ef2449d7266e4cd24458634adbb9c51cfbec3",
+        "url": "https://www.youtube.com/watch?v=LUMI4yO8g88",
+        "source_interval_s": [
+          12.54,
+          16.39
+        ],
+        "offset_s": 0.64,
+        "gain_before_master": 0.7219180496850426,
+        "label": "Varied Thrush"
+      }
+    ],
+    "segment_lengths_s": [
+      4.65
+    ]
+  },
+  "ground_truth_check": {
+    "method": "The three tracks come from one creator's labeled video of Pacific Northwest birds. Check each against the on-screen English name. Only the target tracks count. The mix does not establish that the birds were together at the same place and time.",
+    "frames": [
+      {
+        "time_s": 0.99,
+        "description": "Steller’s Jay",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "bcb30f5a8d1916c8d858b31796848713f5f2d4dcf04b8a3f5902d3ef28149556",
+        "source_id": "LUMI4yO8g88"
+      },
+      {
+        "time_s": 7.0,
+        "description": "White-crowned Sparrow",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "1a60fe20b36c8c72232fa21bff68084a1a701a19554917072a48e91273333126",
+        "source_id": "LUMI4yO8g88"
+      },
+      {
+        "time_s": 12.979999999999999,
+        "description": "Varied Thrush",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "5183da2cf9c6c7d7b94de8821cb5de77cd7c8ec60e503fb654d08aeb03edca85",
+        "source_id": "LUMI4yO8g88"
+      }
+    ],
+    "checks": [
+      "Steller’s Jay",
+      "White-crowned Sparrow",
+      "Varied Thrush"
+    ]
+  },
+  "overlapping_tasks": [
+    "bio-bird-mixture-003"
+  ],
+  "criterion": "List exactly the three target species in any order."
+}

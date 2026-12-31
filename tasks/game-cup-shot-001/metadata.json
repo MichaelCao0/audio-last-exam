@@ -1,0 +1,80 @@
+{
+  "task_id": "game-cup-shot-001",
+  "status": "pending_evaluation",
+  "review_id": "game-cup-shot-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Trajectory endpoint",
+    "abilities": [
+      "3.1"
+    ],
+    "ability_names": [
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "8KchvAuKjMc",
+    "url": "https://www.youtube.com/watch?v=8KchvAuKjMc",
+    "title": "EPIC accidental go pro shot",
+    "uploader": "Brad Dulin",
+    "original_sha256": "17839f8cc3630745258f514bef6eca444a8ccb989927ca4100c1b43ff9d2fd1a"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f9d82d47f7baca0571f5c26b101cc39e12d39476490780bc9be99c51e5e62624",
+      "bytes": 572204
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "6f6b68bdb42b117ad9f7d2155f20a9cc95a667a3e45f748433cb7a10ad6e4b0d",
+      "bytes": 132319
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        17.0,
+        19.98
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 2.133333,
+    "still_times_s": [],
+    "audio_duration_s": 2.98,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The ball is at the rim of the red cup at 19.64 s and then drops inside.",
+    "frames": [
+      {
+        "time_s": 19.39,
+        "description": "Bounce at the table edge",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "9aa58ae135de433d3dd50c49cfbe6b5c8dccd68bb1e0b8ded588a1956916cb69"
+      },
+      {
+        "time_s": 19.64,
+        "description": "Reaches the rim",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "79857f9c922fbeeb73aa8f4c1a3eb5893ff1d7d9b8ee6af9f51b8faf271a9815"
+      },
+      {
+        "time_s": 19.78,
+        "description": "Enters the cup",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "ce8755a554a5fee5058a456e95557909103e70df43471cbfc6cb807677055365"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The single decision must match the outcome."
+}

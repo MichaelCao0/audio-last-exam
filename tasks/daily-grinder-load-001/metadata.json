@@ -1,0 +1,92 @@
+{
+  "task_id": "daily-grinder-load-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-grinder-load-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Comparing grinder loads",
+    "abilities": [
+      "1.2.3",
+      "1.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "CtT4rhN8s8A",
+    "url": "https://www.youtube.com/watch?v=CtT4rhN8s8A",
+    "title": "Grinding Coffee [ASMR]",
+    "uploader": "CC's Channel",
+    "original_sha256": "96679fb2c8263a2317859eb6fcde04480e7f11dc967238bb033b614589950597"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "e6719a03e3c7468aced3c5d1ea744cd2e6852315eac7f2dd2a6d92c4b0f5628d",
+      "bytes": 3072044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        49.0,
+        57.0
+      ],
+      [
+        152.0,
+        160.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 16.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      8.0,
+      8.0
+    ],
+    "additional_tracks": []
+  },
+  "ground_truth_check": {
+    "method": "The same manual grinder appears at 49–57 s in A and 152–160 s in B. The overhead view shows a clearly higher level of whole beans at the start of A. Only the amount of beans matters. Identifying the device is unnecessary.",
+    "frames": [
+      {
+        "time_s": 50.0,
+        "description": "A, nearly full hopper",
+        "source_id": "CtT4rhN8s8A",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "b422f728a03232f60b0f45a43cb417594f39f1a2c15420ad0db31a2d800d8fb6"
+      },
+      {
+        "time_s": 155.0,
+        "description": "B, lower bean level",
+        "source_id": "CtT4rhN8s8A",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "596ba96e708363e5116bcfe09728372e1e725530d72da4a8d2581efd0d753cf1"
+      },
+      {
+        "time_s": 173.0,
+        "description": "Remaining beans",
+        "source_id": "CtT4rhN8s8A",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "63f963f0488fcf3ecb3baaaebc64035578c079b410756a81ad8f526c56084fdf"
+      }
+    ],
+    "checks": [
+      "A or the first clip"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Select only the clip with more whole beans remaining. Incorrect, dual or ambiguous choices fail."
+}

@@ -1,0 +1,113 @@
+{
+  "task_id": "geo-lift-stops-001",
+  "status": "pending_evaluation",
+  "review_id": "geo-lift-stops-001",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Floor display before arrival",
+    "abilities": [
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Sequence reconstruction"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "qeQmela5KBA",
+    "url": "https://www.youtube.com/watch?v=qeQmela5KBA",
+    "title": "Mitsubishi high-speed passenger elevator (high zone) at The Exchange SOHO, Shanghai",
+    "uploader": "George Elevators",
+    "original_sha256": "f020d65b23505727dc052ed86b39e248e5fe3d14fd6819eab66cdf3d077328b8"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "0792243d09694d2dc2f74a7697833d16e759d0c4877f20aa51e2ade030203afc",
+      "bytes": 8928044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        51.6,
+        98.1
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 46.5,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      46.5
+    ],
+    "additional_tracks": [],
+    "master_gain": 2.6336028159655513,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "description": "Continuous original audio with only an overall gain adjustment."
+  },
+  "ground_truth_check": {
+    "method": "The elevator ascends from floor 1. The display shows 56 around 92.5 s and changes to 57 around 93.3 s before the doors open. The audio continues through door opening. The display is for verification only.",
+    "frames": [
+      {
+        "time_s": 53.35,
+        "description": "Starting floor",
+        "source_id": "qeQmela5KBA",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "cb1141add7a4493cb7cc2ed73eb2f91ad9350a774adb992b682f57ee21abadc8"
+      },
+      {
+        "time_s": 61.57,
+        "description": "Early ascent",
+        "source_id": "qeQmela5KBA",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "12f586db6802a9747e96003df1e1f160458cbb5d5e8d35a653b1b63653f95f27"
+      },
+      {
+        "time_s": 84.0,
+        "description": "Mid-ride",
+        "source_id": "qeQmela5KBA",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "015723ff2a4956a65d82d13b4c7476d00d0095ba499a5e457e478f87f67726be"
+      },
+      {
+        "time_s": 92.45,
+        "description": "Penultimate floor number",
+        "source_id": "qeQmela5KBA",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "0f727377568094539be86c217033b0026c1e8c6598217c347f566af7183ae27a"
+      },
+      {
+        "time_s": 94.86,
+        "description": "Display on arrival",
+        "source_id": "qeQmela5KBA",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "0459dfa4ad6a40b2a7380962a32a012e26a953dff587e73b36ef0229e684c5cd"
+      },
+      {
+        "time_s": 97.8,
+        "description": "After stopping",
+        "source_id": "qeQmela5KBA",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "36112289914200aa43e8794d9119fcd7b49c58e0e28a929128e86020b574e359"
+      }
+    ],
+    "checks": [
+      "Penultimate floor number",
+      "Final floor number"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both distinct floor numbers must match the display in order. Ignore arrows, flashes and repeat displays."
+}

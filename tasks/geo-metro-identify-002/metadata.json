@@ -1,0 +1,91 @@
+{
+  "task_id": "geo-metro-identify-002",
+  "status": "pending_evaluation",
+  "review_id": "geo-metro-identify-002",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "City and metro line",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "G2ma7cBOOLs",
+    "url": "https://www.youtube.com/watch?v=G2ma7cBOOLs",
+    "title": "Beijing Subway S1 Line from Pingguoyuan to Jin’anqiao, window view",
+    "uploader": "交通鉄道工作所",
+    "original_sha256": "f9a569d536408d429f5db17b08f15a62b4dd867daec11a4756a9ec9e30dd88fc"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "7eb8a6891ed4cd25d967d65e7d8843fae310b55ee21cc5029c4ad8862b8cbdce",
+      "bytes": 2131244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        11.0,
+        22.1
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 11.1,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      11.1
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Both the creator's title and the lettering above the train window identify Beijing's S1 Line.",
+    "frames": [
+      {
+        "time_s": 1.2,
+        "description": "Inside the station",
+        "source_id": "G2ma7cBOOLs",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "1e9fdcf96727694c5fa98e366bfb303650496cac7b29586807e5311aa4bc5462"
+      },
+      {
+        "time_s": 16.1,
+        "description": "Line name",
+        "source_id": "G2ma7cBOOLs",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "0526dbc8940401500023a4dcf115f2e005ea70eb16f11e579cdbd4acf0095a09"
+      },
+      {
+        "time_s": 89.3,
+        "description": "Near the terminus",
+        "source_id": "G2ma7cBOOLs",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "c158d2dd190745bb3996b0d598aaa49d3a14efefd7059894ea2f55f4c3f7ea6b"
+      }
+    ],
+    "checks": [
+      "Beijing",
+      "S1 Line, also accepting Beijing Subway S1 Line or Mentougou Line"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both the city and line must match. Direction is unscored."
+}

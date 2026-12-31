@@ -1,0 +1,127 @@
+{
+  "task_id": "comm-keyboard-text-003",
+  "status": "pending_evaluation",
+  "review_id": "comm-keyboard-text-003",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Transcribing overlapping keyboards",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "1.2.3",
+      "2.2",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "QnlRPLJbPnE",
+    "url": "https://www.youtube.com/watch?v=QnlRPLJbPnE",
+    "title": "Ducky Zero (2108S Blue) Keyboard typing test",
+    "uploader": "MichaelJE2",
+    "original_sha256": "f2dc9409309c61e9086c741f3fd0963a6ffed5dcccfcfc119ff312e4898b0363"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ebeecaf0224a5f189e1c3d586c75eead94dcfa066daf6f559b6917d2cdc0dc71",
+      "bytes": 441068
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1.19,
+        3.487
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 2.297,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      2.297
+    ],
+    "additional_tracks": [
+      {
+        "source_id": "REHL1B5QOMg",
+        "title": "120 WPM | Rakk Illis Outemo Red Switch Keyboard Typing Test via Monkey Type",
+        "uploader": "Franz Bartolome",
+        "original_sha256": "249c02b253e4dccba63b55e7f1ca0ce356594ad92731c3a653f43c3cedd267d2",
+        "url": "https://www.youtube.com/watch?v=REHL1B5QOMg",
+        "source_interval_s": [
+          26.1,
+          28.397
+        ],
+        "offset_s": 0,
+        "gain_before_master": 1.4129565666426847,
+        "label": "Red switch keyboard"
+      }
+    ],
+    "master_gain": 1.3306433630182086,
+    "equalize_segments_rms": false,
+    "mono_mix": true
+  },
+  "ground_truth_check": {
+    "method": "The source identifies a Ducky Zero 2108S with Cherry MX Blue switches. Four words turn green in sequence. The first keystroke of the next word, off, occurs after the clip. The Red switch track is mixed at a similar level.",
+    "frames": [
+      {
+        "time_s": 1.24,
+        "description": "First word on Blue switches",
+        "source_id": "QnlRPLJbPnE",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "b224f0f71831b8b3b5190c10b91c1616990f2f21ba45bbec709cee633dc50576"
+      },
+      {
+        "time_s": 2.22,
+        "description": "very and while",
+        "source_id": "QnlRPLJbPnE",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "4a2089ec4f27527d17b0ef438d643e8e7a74c998f32a323bc6a2728f54cf65e7"
+      },
+      {
+        "time_s": 2.9,
+        "description": "tree complete",
+        "source_id": "QnlRPLJbPnE",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "12186c4fa36f081fea01678de5f93e988e14bf51ae9b4a1d15f26193be6fbdd1"
+      },
+      {
+        "time_s": 3.49,
+        "description": "Fourth word feet",
+        "source_id": "QnlRPLJbPnE",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "73870ced62f4182941ff5d9da554ab98c6410075d9f7fcc26f52bc3a6550da9c"
+      },
+      {
+        "time_s": 26.6,
+        "description": "Interfering Red switch track",
+        "source_id": "REHL1B5QOMg",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "27af87fef3b97d21375f1030a96fa0ba0124b0c9c7fa2cfaeecca8824999a9a7"
+      }
+    ],
+    "checks": [
+      "very while tree feet"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "All four words must match in order. Ignore case, surrounding spaces and terminal punctuation."
+}

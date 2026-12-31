@@ -1,0 +1,307 @@
+{
+  "task_id": "phys-gold-impact-001",
+  "review_id": "phys-gold-impact-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Gold and gold-wrapped silver from impacts",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "source": {
+    "platform": "bilibili",
+    "id": "bilibili-gold-a",
+    "items": [
+      {
+        "bvid": "BV12h41eYEaP",
+        "title": "金包银手镯火烧锤砸会漏银吗",
+        "author": "小赵的金包银绝不漏银",
+        "url": "https://www.bilibili.com/video/BV12h41eYEaP/?t=27",
+        "onset_s": 28.213,
+        "source_sha256": "57feb9ab2917d41f729f8f2b945078cc819788393db356b062d131ccd93d7666"
+      },
+      {
+        "bvid": "BV1GrUfzFEkP",
+        "title": "测试一下 金包银的耐磨程度",
+        "author": "小赵的金包银绝不漏银",
+        "url": "https://www.bilibili.com/video/BV1GrUfzFEkP/?t=20",
+        "onset_s": 21.155,
+        "source_sha256": "43f6412b0b468e1369c7b85e1083e56af89969143d43ce9126755355c9dcb73f"
+      },
+      {
+        "bvid": "BV1TT41167G5",
+        "title": "很火的吉言黄金手镯",
+        "author": "明华金店小郑",
+        "url": "https://www.bilibili.com/video/BV1TT41167G5/?t=51",
+        "onset_s": 52.072,
+        "source_sha256": "951b427d4463edce5a37e5553ecfba3dee9d21a0fbdf07ae93ffc3b2016dd4f5"
+      },
+      {
+        "bvid": "BV1Rm421V7LH",
+        "title": "机器包出来的金包银能扛住火烧锤砸吗",
+        "author": "小赵的金包银绝不漏银",
+        "url": "https://www.bilibili.com/video/BV1Rm421V7LH/?t=33",
+        "onset_s": 34.349,
+        "source_sha256": "79cf98b84746bfcc207081b3d02aa4145f0dbead9279103ef1b03574045bcf44"
+      },
+      {
+        "bvid": "BV1iU4y1o7Y3",
+        "title": "大哥金项链改款60克开口锤纹黄金手镯，看看男的戴金镯子效果咋样",
+        "author": "熊猫敲PANDA_qiao",
+        "url": "https://www.bilibili.com/video/BV1iU4y1o7Y3/?t=33",
+        "onset_s": 34.63,
+        "source_sha256": "2a528409b1bb70b94b8330c07f0f4a9f2230fbd328ef8aac92e0c7c257fa3dd1"
+      },
+      {
+        "bvid": "BV13j6EYjEb1",
+        "title": "给大家看看金包银是怎么回事，今天带大家看看金包银为什么这么火，顺便看看它的制作过程",
+        "author": "金包银制作",
+        "url": "https://www.bilibili.com/video/BV13j6EYjEb1/?t=409",
+        "onset_s": 410.093,
+        "source_sha256": "511f58c16d78e12671317d212d612178069c3a2fb3a073a7729190e7675601ba"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f9090e43b080ff59f75ed5f0978fc9745f4e06423e79eeeb4b02fe14bd0041d3",
+      "bytes": 1382444
+    }
+  ],
+  "processing": {
+    "channels": 2,
+    "input_onsets_s": [
+      0.25,
+      1.45,
+      2.65,
+      3.85,
+      5.05,
+      6.25
+    ],
+    "source_intervals_s": [
+      [
+        28.201,
+        28.341
+      ],
+      [
+        21.143,
+        21.283
+      ],
+      [
+        52.06,
+        52.2
+      ],
+      [
+        34.337,
+        34.477
+      ],
+      [
+        34.618,
+        34.758
+      ],
+      [
+        410.081,
+        410.221
+      ]
+    ],
+    "method": "Mono, 500–8200 Hz bandpass, pre-impact noise suppression, fades, RMS matching at -27.5 dBFS, identical stereo channels.",
+    "audio_duration_s": 7.2,
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "video_audio_streams": 0,
+    "source_ids_in_playback_order": [
+      "BV12h41eYEaP",
+      "BV1GrUfzFEkP",
+      "BV1TT41167G5",
+      "BV1Rm421V7LH",
+      "BV1iU4y1o7Y3",
+      "BV13j6EYjEb1"
+    ]
+  },
+  "ground_truth_check": {
+    "frames": [
+      {
+        "time_s": 28.18,
+        "description": "A01 · S · The maker shows the open end of the bangle and describes a silver core with a gold exterior. The maker then lays the bangle flat on a metal anvil and strikes it with a hammer.",
+        "source_id": "BV12h41eYEaP",
+        "path": "tests/evidence/A01-0.jpg",
+        "sha256": "25d053bc203d9b167b5ca47e6e21252fc7686383b9e9160ba4e4a727174ca6fe"
+      },
+      {
+        "time_s": 20.6,
+        "description": "A01 · S · The maker shows the open end of the bangle and describes a silver core with a gold exterior. The maker then lays the bangle flat on a metal anvil and strikes it with a hammer.",
+        "source_id": "BV12h41eYEaP",
+        "path": "tests/evidence/A01-1.jpg",
+        "sha256": "73ab0016544f9ec3a06b21a96850c46ba3359b09663337896956e7acc1cc87c6"
+      },
+      {
+        "time_s": 22.45,
+        "description": "A01 · S · The maker shows the open end of the bangle and describes a silver core with a gold exterior. The maker then lays the bangle flat on a metal anvil and strikes it with a hammer.",
+        "source_id": "BV12h41eYEaP",
+        "path": "tests/evidence/A01-2.jpg",
+        "sha256": "f7504bdc4dbfe4597b30890a5aeb11d22c9969952f01d17a3e44a1f415596d96"
+      },
+      {
+        "time_s": 21.15,
+        "description": "A02 · S · The title and introduction identify the bangle as gold-clad silver. The maker shows how much gold was used, then strikes the bangle against a metal anvil by hand. No hammer is used in this clip.",
+        "source_id": "BV1GrUfzFEkP",
+        "path": "tests/evidence/A02-0.jpg",
+        "sha256": "3d47af378daad0e9b52f2aebdb7797fbe713054de630295d2d37ede666acd779"
+      },
+      {
+        "time_s": 0.6,
+        "description": "A02 · S · The title and introduction identify the bangle as gold-clad silver. The maker shows how much gold was used, then strikes the bangle against a metal anvil by hand. No hammer is used in this clip.",
+        "source_id": "BV1GrUfzFEkP",
+        "path": "tests/evidence/A02-1.jpg",
+        "sha256": "a8e5d122a17b3f9dab2e4cb3b14996e79e7242de857a032b0de097e5c4ccf896"
+      },
+      {
+        "time_s": 12.3,
+        "description": "A02 · S · The title and introduction identify the bangle as gold-clad silver. The maker shows how much gold was used, then strikes the bangle against a metal anvil by hand. No hammer is used in this clip.",
+        "source_id": "BV1GrUfzFEkP",
+        "path": "tests/evidence/A02-2.jpg",
+        "sha256": "fc566c43a7d3c6e86583614e0f3902d60641c0ed3faf03ee636f2ac05156d876"
+      },
+      {
+        "time_s": 52.195,
+        "description": "A03 · G · The title identifies the piece as a gold bangle. The video shows old jewelry being melted down and forged into a bar. The hammer strikes the bar on the anvil before it is bent into a bangle.",
+        "source_id": "BV1TT41167G5",
+        "path": "tests/evidence/A03-0.jpg",
+        "sha256": "9b5f9b7f60e3f8fe5500fbccc1470c8ae653d5d238c9af8de4ea23db6acbe45b"
+      },
+      {
+        "time_s": 2.6,
+        "description": "A03 · G · The title identifies the piece as a gold bangle. The video shows old jewelry being melted down and forged into a bar. The hammer strikes the bar on the anvil before it is bent into a bangle.",
+        "source_id": "BV1TT41167G5",
+        "path": "tests/evidence/A03-1.jpg",
+        "sha256": "392634f78d03eabda843b7fd2b4458c946b5e750724c9272bc40520888ca7f7c"
+      },
+      {
+        "time_s": 44.6,
+        "description": "A03 · G · The title identifies the piece as a gold bangle. The video shows old jewelry being melted down and forged into a bar. The hammer strikes the bar on the anvil before it is bent into a bangle.",
+        "source_id": "BV1TT41167G5",
+        "path": "tests/evidence/A03-2.jpg",
+        "sha256": "6bf281ae9f2f4f1923e22db05c491a2bf2c780b473c7a7b822ce3c3bc945146b"
+      },
+      {
+        "time_s": 78.0,
+        "description": "A03 · G · The title identifies the piece as a gold bangle. The video shows old jewelry being melted down and forged into a bar. The hammer strikes the bar on the anvil before it is bent into a bangle.",
+        "source_id": "BV1TT41167G5",
+        "path": "tests/evidence/A03-3.jpg",
+        "sha256": "903e221c3f20a7289a84e47ac03ea6323dbfe05d2ac9ee2aead6d802ae485825"
+      },
+      {
+        "time_s": 34.31,
+        "description": "A04 · S · The introduction describes a machine-made gold-clad silver bangle. The maker shows the cut end, hammers the patterned bangle on a round anvil and then shows the flattened area.",
+        "source_id": "BV1Rm421V7LH",
+        "path": "tests/evidence/A04-0.jpg",
+        "sha256": "719b4b3aea663030e13c9b4969dcec9a4208ab80113cc07bf46bf08cc89f0d0f"
+      },
+      {
+        "time_s": 2.6,
+        "description": "A04 · S · The introduction describes a machine-made gold-clad silver bangle. The maker shows the cut end, hammers the patterned bangle on a round anvil and then shows the flattened area.",
+        "source_id": "BV1Rm421V7LH",
+        "path": "tests/evidence/A04-1.jpg",
+        "sha256": "b1c56445a2bb2771828b07053b29af8433bb414f3e012e951f8bf8decc55a40d"
+      },
+      {
+        "time_s": 12.7,
+        "description": "A04 · S · The introduction describes a machine-made gold-clad silver bangle. The maker shows the cut end, hammers the patterned bangle on a round anvil and then shows the flattened area.",
+        "source_id": "BV1Rm421V7LH",
+        "path": "tests/evidence/A04-2.jpg",
+        "sha256": "8b29fcac584f8a4dace5be7200f349146e4071d05d60f9d5d8c2827f58090707"
+      },
+      {
+        "time_s": 38.4,
+        "description": "A04 · S · The introduction describes a machine-made gold-clad silver bangle. The maker shows the cut end, hammers the patterned bangle on a round anvil and then shows the flattened area.",
+        "source_id": "BV1Rm421V7LH",
+        "path": "tests/evidence/A04-3.jpg",
+        "sha256": "971a41865bb20721f1151198d8ee347945df317f6a7818d817fe05392f3f1c71"
+      },
+      {
+        "time_s": 34.59,
+        "description": "A05 · G · The title describes a gold necklace being remade into a gold bangle with a hammered finish. The video shows the melting and shaping process. Here the maker strikes the workpiece after bending it into a ring.",
+        "source_id": "BV1iU4y1o7Y3",
+        "path": "tests/evidence/A05-0.jpg",
+        "sha256": "d9efd9dff99bc8a0e5bdf15fc5e9f6c215da2ce9b80bd1e85e14e154c6e8b59d"
+      },
+      {
+        "time_s": 1.6,
+        "description": "A05 · G · The title describes a gold necklace being remade into a gold bangle with a hammered finish. The video shows the melting and shaping process. Here the maker strikes the workpiece after bending it into a ring.",
+        "source_id": "BV1iU4y1o7Y3",
+        "path": "tests/evidence/A05-1.jpg",
+        "sha256": "f45ddd86f70af90a6cae8498aa27391d25352668ea64ae022af580bcfc587e58"
+      },
+      {
+        "time_s": 14.5,
+        "description": "A05 · G · The title describes a gold necklace being remade into a gold bangle with a hammered finish. The video shows the melting and shaping process. Here the maker strikes the workpiece after bending it into a ring.",
+        "source_id": "BV1iU4y1o7Y3",
+        "path": "tests/evidence/A05-2.jpg",
+        "sha256": "b7db7551a0660357d2942554d8fc7952a2b483ccf9b27db4eb25b5f766dd4acb"
+      },
+      {
+        "time_s": 51.5,
+        "description": "A05 · G · The title describes a gold necklace being remade into a gold bangle with a hammered finish. The video shows the melting and shaping process. Here the maker strikes the workpiece after bending it into a ring.",
+        "source_id": "BV1iU4y1o7Y3",
+        "path": "tests/evidence/A05-3.jpg",
+        "sha256": "72f5675bb1e4bfbe2ad4fa5e0831f0d545856cf4f5c2f9fc9b1fbae39bc1cec0"
+      },
+      {
+        "time_s": 410.1,
+        "description": "A06 · S · The video shows the maker wrapping silver in gold sheet, soldering it and shaping it. The maker hammers the clad bar on an anvil before bending it into a ring.",
+        "source_id": "BV13j6EYjEb1",
+        "path": "tests/evidence/A06-0.jpg",
+        "sha256": "d22c1bb8f72974d5e38e7e98a5b2ba8a4e0376da3ce5da5bc8b52f0e1786a310"
+      },
+      {
+        "time_s": 329.0,
+        "description": "A06 · S · The video shows the maker wrapping silver in gold sheet, soldering it and shaping it. The maker hammers the clad bar on an anvil before bending it into a ring.",
+        "source_id": "BV13j6EYjEb1",
+        "path": "tests/evidence/A06-1.jpg",
+        "sha256": "1b6b04ed56663704bc89d3615d650ad988b8cb05c9d6e5d440eb6b799b4c95de"
+      },
+      {
+        "time_s": 365.0,
+        "description": "A06 · S · The video shows the maker wrapping silver in gold sheet, soldering it and shaping it. The maker hammers the clad bar on an anvil before bending it into a ring.",
+        "source_id": "BV13j6EYjEb1",
+        "path": "tests/evidence/A06-2.jpg",
+        "sha256": "1e170d8a61f8ac95bb335568145cd1a8453ccc84865071b484387663d1c2e84f"
+      },
+      {
+        "time_s": 396.0,
+        "description": "A06 · S · The video shows the maker wrapping silver in gold sheet, soldering it and shaping it. The maker hammers the clad bar on an anvil before bending it into a ring.",
+        "source_id": "BV13j6EYjEb1",
+        "path": "tests/evidence/A06-3.jpg",
+        "sha256": "1a41e7e226b80231680b0d5de761be1cbef7cd426482449fd5751b60ea695bdd"
+      },
+      {
+        "time_s": 421.5,
+        "description": "A06 · S · The video shows the maker wrapping silver in gold sheet, soldering it and shaping it. The maker hammers the clad bar on an anvil before bending it into a ring.",
+        "source_id": "BV13j6EYjEb1",
+        "path": "tests/evidence/A06-4.jpg",
+        "sha256": "ec1e2c6e2ce161b18b22456917ae9bac08ad79310fec5c599b34a5576a313677"
+      }
+    ],
+    "method": "Read each material label from the source description and the documented manufacturing steps. The materials were not independently assayed."
+  },
+  "overlapping_tasks": [
+    "phys-gold-impact-002"
+  ],
+  "limitations": "Creator-provided labels without laboratory assays. Tools, workpiece geometry, recording and editing vary. Two sources are shared across forms.",
+  "criterion": "All six labels must match in playback order."
+}

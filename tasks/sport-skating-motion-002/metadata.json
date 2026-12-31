@@ -1,0 +1,148 @@
+{
+  "task_id": "sport-skating-motion-002",
+  "status": "pending_evaluation",
+  "review_id": "sport-skating-motion-002",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Skating direction and turn",
+    "abilities": [
+      "1.2.1",
+      "1.3",
+      "2.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Reconstructing actions"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "user-provided",
+    "id": "local-LT08",
+    "url": null,
+    "title": "Ice skating on an outdoor trail",
+    "uploader": null,
+    "original_sha256": "1c7e84f2bf25627acec24a225b5584938cf3b2bfdb6cc894e1c7003ac3868975"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "b779044076375eaffaf6fb4e38d8a00bedd3feb3c033db4d1952756283f4963e",
+      "bytes": 4896044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "0a46c86158c3e2fde8bed10591c1a1b9878714dae75ce8b7de79264068420fb7",
+      "bytes": 11459756
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        25.5
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 9.6,
+    "still_times_s": [],
+    "audio_duration_s": 25.5,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      25.5
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "video_source_intervals_s": [
+      [
+        0,
+        9.6
+      ]
+    ],
+    "target_intervals_s": [
+      [
+        9.8,
+        11.1
+      ],
+      [
+        12,
+        14.6
+      ],
+      [
+        17.6,
+        19.4
+      ],
+      [
+        21.4,
+        25.0
+      ]
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Follow the uninterrupted source. In windows 1 and 3, the skater faces away from the following camera. The path is straight in window 1 and bends left in window 3. In windows 2 and 4 the skater faces the camera while traveling backward around a curve to screen right, on the skater’s own left. Score stable movement between transitions. Background music may mask blade noise.",
+    "frames": [
+      {
+        "time_s": 0.95,
+        "description": "Reference near the start",
+        "source_id": "local-LT08",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "93467e7f097f0ef3bd5aa0b59b6e6dbbab65805f00fa0236b8fc4f46f55f0370"
+      },
+      {
+        "time_s": 6.4,
+        "description": "Reference on a bend",
+        "source_id": "local-LT08",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "6b7c96f8ce3ae0dc8bd0d03603f2dc60bbc7f61f71a824d209233d1dd4044179"
+      },
+      {
+        "time_s": 10.45,
+        "description": "First window, forward on the straight",
+        "source_id": "local-LT08",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "acb46ea1a5fa1f6c81b2610249152691b385a71317df6bceeb5b0a17a28602d7"
+      },
+      {
+        "time_s": 13.4,
+        "description": "Second window, facing the camera",
+        "source_id": "local-LT08",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "1c485e8e4a5f59ed5ad10ae482f893bde5f200f8e5b3b4ce0cfb05d141f42143"
+      },
+      {
+        "time_s": 18.25,
+        "description": "Third window, forward on a left curve",
+        "source_id": "local-LT08",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "0e2782790fb2ee1912f533df75b647a994352c6a1b72e2548db7322c9341507f"
+      },
+      {
+        "time_s": 23.1,
+        "description": "Fourth window, backward on the skater’s left curve",
+        "source_id": "local-LT08",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "70c9a4910c33177331e81e7a1e231f9df7bbdb50590aa16f4390549362efe36a"
+      }
+    ],
+    "checks": [
+      "1. 9.8–11.1 s, forward straight",
+      "2. 12.0–14.6 s, backward left",
+      "3. 17.6–19.4 s, forward left",
+      "4. 21.4–25.0 s, backward left"
+    ],
+    "record_sha256": "197f463be983f0e3560d43473b428023fc5d445dcb08c36767531dcf1c3127de"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return an array of four strings in chronological order. Each string must be one of \"forward straight\", \"forward left\", \"forward right\", \"backward straight\", \"backward left\" or \"backward right\". All four must be correct."
+}

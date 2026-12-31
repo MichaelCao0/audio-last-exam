@@ -1,0 +1,445 @@
+{
+  "input_clips": [
+    {
+      "clip": 1,
+      "source_id": "BV1Kbugz2ER4",
+      "input_interval_s": [
+        0,
+        9.6
+      ],
+      "input_video_frames": [
+        0,
+        240
+      ],
+      "input_audio_sample_frames": [
+        0,
+        460800
+      ],
+      "pcm_sha256": "bf2ba9885402e2a02a7629266a366652a2b5ec2269586743e08f84e5600185c3",
+      "target_side": "left",
+      "answer": "ripe",
+      "replay_after_s": 4.8,
+      "melons": {
+        "left": {
+          "label": "ripe",
+          "source_interval_s": [
+            14.768,
+            15.368
+          ],
+          "source_knocks_s": [
+            14.928,
+            15.214
+          ],
+          "source_crop_xywh": [
+            8,
+            76,
+            336,
+            336
+          ],
+          "first_play_video_start_frame": 37,
+          "first_play_audio_start_sample": 71040,
+          "visual_tap_reference_s": [
+            1.64,
+            1.926
+          ],
+          "audio_tap_reference_s": [
+            1.64,
+            1.926
+          ],
+          "sound_shift_s": 0.0,
+          "assessment": "Direct. The second melon is described as just ripe. Its cut surface is more evenly colored.",
+          "note_zh": "第二颗。作者判为熟得刚好，开后瓜瓤着色比第一颗均匀。",
+          "frames": [
+            {
+              "time_s": 14.98,
+              "path": "tests/evidence/clip-1-left-1.jpg"
+            },
+            {
+              "time_s": 19.5,
+              "path": "tests/evidence/clip-1-left-2.jpg"
+            },
+            {
+              "time_s": 20.4,
+              "path": "tests/evidence/clip-1-left-3.jpg"
+            }
+          ]
+        },
+        "right": {
+          "label": "unripe",
+          "source_interval_s": [
+            5.148,
+            5.748
+          ],
+          "source_knocks_s": [
+            5.308,
+            5.59
+          ],
+          "source_crop_xywh": [
+            8,
+            76,
+            336,
+            336
+          ],
+          "first_play_video_start_frame": 97,
+          "first_play_audio_start_sample": 132480,
+          "visual_tap_reference_s": [
+            4.04,
+            4.322
+          ],
+          "audio_tap_reference_s": [
+            2.92,
+            3.202
+          ],
+          "sound_shift_s": -1.12,
+          "assessment": "Direct. The presenter calls the first melon unripe. Large pale areas are visible in the center and near the rind.",
+          "note_zh": "第一颗。字幕称没熟，剖面中部和边缘有大块浅色区。",
+          "frames": [
+            {
+              "time_s": 5.35,
+              "path": "tests/evidence/clip-1-right-1.jpg"
+            },
+            {
+              "time_s": 10.35,
+              "path": "tests/evidence/clip-1-right-2.jpg"
+            },
+            {
+              "time_s": 11.45,
+              "path": "tests/evidence/clip-1-right-3.jpg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "clip": 2,
+      "source_id": "BV1c5VR6bERe",
+      "input_interval_s": [
+        10,
+        19.6
+      ],
+      "input_video_frames": [
+        250,
+        490
+      ],
+      "input_audio_sample_frames": [
+        480000,
+        940800
+      ],
+      "pcm_sha256": "d475604d6007570eaeef7a6cfb2c036ee86dc0df698106efa458a63eaadf2f37",
+      "target_side": "left",
+      "answer": "unripe",
+      "replay_after_s": 4.8,
+      "melons": {
+        "left": {
+          "label": "unripe",
+          "source_interval_s": [
+            95.41,
+            96.01
+          ],
+          "source_knocks_s": [
+            95.57,
+            95.8
+          ],
+          "source_crop_xywh": [
+            178,
+            140,
+            144,
+            144
+          ],
+          "first_play_video_start_frame": 259,
+          "first_play_audio_start_sample": 497280,
+          "visual_tap_reference_s": [
+            10.52,
+            10.75
+          ],
+          "audio_tap_reference_s": [
+            10.52,
+            10.75
+          ],
+          "sound_shift_s": 0.0,
+          "assessment": "Direct. The fifth melon is described as about half ripe, including after opening it.",
+          "note_zh": "第五颗。作者判断为生瓜、约五成熟，开后再次确认，切面浅、白边厚。",
+          "frames": [
+            {
+              "time_s": 95.57,
+              "path": "tests/evidence/clip-2-left-1.jpg"
+            },
+            {
+              "time_s": 102.0,
+              "path": "tests/evidence/clip-2-left-2.jpg"
+            },
+            {
+              "time_s": 116.4,
+              "path": "tests/evidence/clip-2-left-3.jpg"
+            }
+          ]
+        },
+        "right": {
+          "label": "ripe",
+          "source_interval_s": [
+            48.056,
+            48.656
+          ],
+          "source_knocks_s": [
+            48.216,
+            48.46
+          ],
+          "source_crop_xywh": [
+            168,
+            118,
+            148,
+            148
+          ],
+          "first_play_video_start_frame": 319,
+          "first_play_audio_start_sample": 666240,
+          "visual_tap_reference_s": [
+            12.92,
+            13.164
+          ],
+          "audio_tap_reference_s": [
+            14.04,
+            14.284
+          ],
+          "sound_shift_s": 1.12,
+          "assessment": "Inferred. The third melon is called very good and praised after cutting. Interpreted as ripe in this pair.",
+          "note_zh": "第三颗。作者评价为好瓜，切开后再次肯定，按切面和评价归入成熟。无仪器测量。",
+          "frames": [
+            {
+              "time_s": 48.22,
+              "path": "tests/evidence/clip-2-right-1.jpg"
+            },
+            {
+              "time_s": 60.75,
+              "path": "tests/evidence/clip-2-right-2.jpg"
+            },
+            {
+              "time_s": 62.0,
+              "path": "tests/evidence/clip-2-right-3.jpg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "clip": 3,
+      "source_id": "BV1HwgD6gEy6",
+      "input_interval_s": [
+        20,
+        29.6
+      ],
+      "input_video_frames": [
+        500,
+        740
+      ],
+      "input_audio_sample_frames": [
+        960000,
+        1420800
+      ],
+      "pcm_sha256": "9156d4641b0ab6230f02d3bb96a7768a2c13150380c69ab72704ef965a84319e",
+      "target_side": "right",
+      "answer": "ripe",
+      "replay_after_s": 4.8,
+      "melons": {
+        "left": {
+          "label": "unripe",
+          "source_interval_s": [
+            12.422,
+            13.022
+          ],
+          "source_knocks_s": [
+            12.582,
+            12.818
+          ],
+          "source_crop_xywh": [
+            34,
+            132,
+            324,
+            324
+          ],
+          "first_play_video_start_frame": 537,
+          "first_play_audio_start_sample": 977280,
+          "visual_tap_reference_s": [
+            21.64,
+            21.876
+          ],
+          "audio_tap_reference_s": [
+            20.52,
+            20.756
+          ],
+          "sound_shift_s": -1.12,
+          "assessment": "Direct. The presenter describes pale pink flesh and roughly six tenths maturity.",
+          "note_zh": "第一颗。切开后作者描述粉白、六成熟左右。",
+          "frames": [
+            {
+              "time_s": 12.62,
+              "path": "tests/evidence/clip-3-left-1.jpg"
+            },
+            {
+              "time_s": 21.12,
+              "path": "tests/evidence/clip-3-left-2.jpg"
+            },
+            {
+              "time_s": 24.22,
+              "path": "tests/evidence/clip-3-left-3.jpg"
+            }
+          ]
+        },
+        "right": {
+          "label": "ripe",
+          "source_interval_s": [
+            32.504,
+            33.104
+          ],
+          "source_knocks_s": [
+            32.664,
+            32.892
+          ],
+          "source_crop_xywh": [
+            0,
+            142,
+            298,
+            298
+          ],
+          "first_play_video_start_frame": 597,
+          "first_play_audio_start_sample": 1146240,
+          "visual_tap_reference_s": [
+            24.04,
+            24.268
+          ],
+          "audio_tap_reference_s": [
+            24.04,
+            24.268
+          ],
+          "sound_shift_s": 0.0,
+          "assessment": "Inferred. The second fruit is described as premium and has evenly colored flesh. Interpreted as ripe in this pair.",
+          "note_zh": "第二颗。作者称精品好瓜，切面红、较均匀。按对比归入成熟，不用后两颗空裂瓜或坏瓜。",
+          "frames": [
+            {
+              "time_s": 26.8,
+              "path": "tests/evidence/clip-3-right-1.jpg"
+            },
+            {
+              "time_s": 32.7,
+              "path": "tests/evidence/clip-3-right-2.jpg"
+            },
+            {
+              "time_s": 48.6,
+              "path": "tests/evidence/clip-3-right-3.jpg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "clip": 4,
+      "source_id": "BV1egLw6MEmq",
+      "input_interval_s": [
+        30,
+        39.6
+      ],
+      "input_video_frames": [
+        750,
+        990
+      ],
+      "input_audio_sample_frames": [
+        1440000,
+        1900800
+      ],
+      "pcm_sha256": "186c54f6afb517bc10ff368a2cedb1fa77b611507834fcf044c72f6b03077d92",
+      "target_side": "left",
+      "answer": "ripe",
+      "replay_after_s": 4.8,
+      "melons": {
+        "left": {
+          "label": "ripe",
+          "source_interval_s": [
+            32.868,
+            33.468
+          ],
+          "source_knocks_s": [
+            33.028,
+            33.3
+          ],
+          "source_crop_xywh": [
+            100,
+            258,
+            124,
+            124
+          ],
+          "first_play_video_start_frame": 759,
+          "first_play_audio_start_sample": 1457280,
+          "visual_tap_reference_s": [
+            30.52,
+            30.792
+          ],
+          "audio_tap_reference_s": [
+            30.52,
+            30.792
+          ],
+          "sound_shift_s": 0.0,
+          "assessment": "Direct. The middle melon is described as just ripe. The tapping comes from the closing replay.",
+          "note_zh": "中间一颗。片尾复播，作者判为熟得刚好，有开瓜画面。第三颗过熟不用。",
+          "frames": [
+            {
+              "time_s": 12.35,
+              "path": "tests/evidence/clip-4-left-1.jpg"
+            },
+            {
+              "time_s": 18.3,
+              "path": "tests/evidence/clip-4-left-2.jpg"
+            },
+            {
+              "time_s": 20.2,
+              "path": "tests/evidence/clip-4-left-3.jpg"
+            }
+          ]
+        },
+        "right": {
+          "label": "unripe",
+          "source_interval_s": [
+            30.382,
+            30.982
+          ],
+          "source_knocks_s": [
+            30.542,
+            30.826
+          ],
+          "source_crop_xywh": [
+            0,
+            134,
+            286,
+            286
+          ],
+          "first_play_video_start_frame": 819,
+          "first_play_audio_start_sample": 1626240,
+          "visual_tap_reference_s": [
+            32.92,
+            33.204
+          ],
+          "audio_tap_reference_s": [
+            34.04,
+            34.324
+          ],
+          "sound_shift_s": 1.12,
+          "assessment": "Disputed. The first fruit is explicitly called unripe, although the cut flesh is red. The label follows the demonstration. The tapping comes from the closing replay.",
+          "note_zh": "第一颗。片尾复播，原片标为生瓜，切面仍偏红。此标签较弱，只能代表作者判断。",
+          "frames": [
+            {
+              "time_s": 3.5,
+              "path": "tests/evidence/clip-4-right-1.jpg"
+            },
+            {
+              "time_s": 8.15,
+              "path": "tests/evidence/clip-4-right-2.jpg"
+            },
+            {
+              "time_s": 10.58,
+              "path": "tests/evidence/clip-4-right-3.jpg"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "notes": "All time and frame ranges are half-open. Times reference the archived videos. Assessments are demonstrator-based, without independent ripeness or sugar measurements. Original edits and dubbing cannot be excluded."
+}

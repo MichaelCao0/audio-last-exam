@@ -1,0 +1,114 @@
+{
+  "task_id": "med-speech-language-001",
+  "status": "pending_evaluation",
+  "review_id": "med-speech-language-001",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Spoken language in conversation",
+    "abilities": [
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound classification"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "3oef68YabD0",
+    "url": "https://www.youtube.com/watch?v=3oef68YabD0",
+    "title": "Fluent Aphasia (Wernicke's Aphasia)",
+    "uploader": "tactustherapy",
+    "upload_date": "2015-09-08"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "2f738609272b7ad89b23b8e69d936c0460d6903a0e5dd05dd127ad60965ccdf1",
+      "bytes": 6988844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        12.56,
+        29.16
+      ],
+      [
+        21.88,
+        40.96
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 36.4,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      17.32,
+      19.08
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": true,
+    "mono_mix": true,
+    "description": "Two contiguous interview excerpts separated by 0.72 seconds of silence. Each excerpt has a fixed gain. Clip B includes a brief prompt by the interviewer. Original timing, 5 ms edge fades and identical left and right channels. No video, captions or identifying title cards are supplied as input.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "3oef68YabD0",
+        "url": "https://www.youtube.com/watch?v=3oef68YabD0",
+        "title": "Fluent Aphasia (Wernicke's Aphasia)",
+        "uploader": "tactustherapy",
+        "upload_date": "2015-09-08",
+        "source_interval_s": [
+          12.56,
+          29.16
+        ],
+        "gain_before_master": 1.9065476655960083
+      },
+      {
+        "platform": "youtube",
+        "id": "JWC-cVQmEmY",
+        "url": "https://www.youtube.com/watch?v=JWC-cVQmEmY",
+        "title": "Broca's Aphasia (Non-Fluent Aphasia)",
+        "uploader": "tactustherapy",
+        "upload_date": "2017-06-14",
+        "source_interval_s": [
+          21.88,
+          40.96
+        ],
+        "gain_before_master": 0.30950015783309937
+      }
+    ],
+    "source_ids_in_playback_order": [
+      "3oef68YabD0",
+      "JWC-cVQmEmY"
+    ],
+    "silence_after_s": [
+      0.72,
+      0
+    ],
+    "segment_lengths_include_following_silence": true
+  },
+  "ground_truth_check": {
+    "method": "The Tactus Therapy interview titles give each subtype. The first speaker discusses the day’s activities. The second describes his former work.",
+    "record": "tests/evidence/source-labels.json",
+    "record_sha256": "0a437794d99c566b6828ae51aa681f2c2dfa1ce8b69b3cdaac85419e2eb357bc",
+    "frames": [],
+    "checks": [
+      "Subtype for A",
+      "Subtype for B"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both published subtypes must match in order. English and Chinese equivalents are accepted."
+}

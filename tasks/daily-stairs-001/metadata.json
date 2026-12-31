@@ -1,0 +1,127 @@
+{
+  "task_id": "daily-stairs-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-stairs-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Direction of travel on stairs",
+    "abilities": [
+      "1.2.1",
+      "1.2.2",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "JUx3xhm5LCw",
+    "url": "https://www.youtube.com/watch?v=JUx3xhm5LCw",
+    "title": "ASMR Old Wooden Stairs 👣 |  Relaxing Creaking Footsteps",
+    "uploader": "Feet Maya ASMR",
+    "original_sha256": "537faa29fb574231fbbbf9e4abd5617fe6d1f894ba8ade5037c831b331ae0265"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "b6807a4a0054732ee432bee19edd26dba434e0f4e946aa43830943c1f0a045e1",
+      "bytes": 1315244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        244.63,
+        247.88
+      ],
+      [
+        249.05,
+        252.3
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.85,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      3.6,
+      3.25
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "silence_after_s": [
+      0.35,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "description": "Two 3.25 s clips from one fixed camera position with 0.35 s of silence between them. The volume and speed are unchanged. The turn is omitted."
+  },
+  "ground_truth_check": {
+    "method": "The fixed camera is below the stairs. In A the person comes down toward the camera. In B the person climbs away from it. Neither clip includes the turn between the two trips.",
+    "frames": [
+      {
+        "time_s": 244.63,
+        "description": "A, start",
+        "source_id": "JUx3xhm5LCw",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "f512b507c63b9a706fea07f02dd71fc8b145f5571e69137eebab85632ee4208a"
+      },
+      {
+        "time_s": 246.23,
+        "description": "A, middle",
+        "source_id": "JUx3xhm5LCw",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "498b82aed98097b22f81550202db4988e44014e0ce9c0bc48da70a0905c5e37d"
+      },
+      {
+        "time_s": 247.88,
+        "description": "A, end",
+        "source_id": "JUx3xhm5LCw",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "8cf4cc92d2ca92a4340242d6c21616b3713b4f448f445b2a9e48a1fdd47dc0b4"
+      },
+      {
+        "time_s": 249.05,
+        "description": "B, start",
+        "source_id": "JUx3xhm5LCw",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "44cb6e73f5b3b2974bc252a79721615ffb7cabf0376c9bbb30951cba7cf7395d"
+      },
+      {
+        "time_s": 250.65,
+        "description": "B, middle",
+        "source_id": "JUx3xhm5LCw",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "445811d5dcba8cccf22d0c7f4b7d5a26da994bac1b033fb616851956104fbfb9"
+      },
+      {
+        "time_s": 252.3,
+        "description": "B, end",
+        "source_id": "JUx3xhm5LCw",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "3d77a619b82bb0cc766c85cc1f8eb342bfb251bce67afc387a0148d1c1bf5130"
+      }
+    ],
+    "checks": [
+      "Direction in A",
+      "Direction in B"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both directions must be correct and in order. Approaching or receding alone, a missing direction or a reversal fails."
+}

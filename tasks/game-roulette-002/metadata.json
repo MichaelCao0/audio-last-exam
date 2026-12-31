@@ -1,0 +1,222 @@
+{
+  "task_id": "game-roulette-002",
+  "review_id": "game-roulette-002",
+  "status": "pending_evaluation",
+  "exploratory": true,
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Roulette pocket prediction",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "O_5cegbqqio",
+    "url": "https://www.youtube.com/watch?v=O_5cegbqqio",
+    "title": "Casino dealer spins ball inside roulette wheel: 9 real spins #roulette #training #casino",
+    "uploader": "Gaming Supplies: casino equipment",
+    "original_sha256": "ff1d723132d2fe4186f792fdc757cdad4529da49b14bd3e3579de1b845659d21"
+  },
+  "modality": "Audio and masked video",
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "3f01f45793bcefed8f29cd9a1d7bdcfae369b3837df60b17793c664a02f957c6",
+      "bytes": 5760044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "b761b2b4c796f92b24329e099cee9c777e5d8757f3936bc6406e74099eaa6910",
+      "bytes": 14079378
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        115.0,
+        125.0
+      ],
+      [
+        145.0,
+        155.0
+      ],
+      [
+        171.2,
+        181.2
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "segment_lengths_s": [
+      10,
+      10,
+      10
+    ],
+    "source_frame_intervals": [
+      [
+        6900,
+        7500
+      ],
+      [
+        8700,
+        9300
+      ],
+      [
+        10272,
+        10872
+      ]
+    ],
+    "source_audio_sample_intervals": [
+      [
+        5520000,
+        6000000
+      ],
+      [
+        6960000,
+        7440000
+      ],
+      [
+        8217600,
+        8697600
+      ]
+    ],
+    "video_duration_s": 30,
+    "audio_duration_s": 30,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "additional_tracks": [],
+    "frames_per_second": 60,
+    "crop_xywh": [
+      320,
+      500,
+      1240,
+      480
+    ],
+    "keep_ellipse_cx_cy_rx_ry": [
+      630,
+      293,
+      482,
+      216
+    ],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "description": "Concatenate three synchronized ten-second intervals without gaps. Mask the outer track throughout. Omit all post-cut video and sound. No change to the PCM samples. During the last 24 frames of every interval keep only the two lateral arcs. The mask is fixed across all spins.",
+    "tail_mask": {
+      "frames": 24,
+      "first_frame": 576,
+      "visible_condition": "Inside original ellipse, y < 344 and (x < 320 or x >= 940)"
+    }
+  },
+  "ground_truth_check": {
+    "method": "Follow the ball until it stays in the same numbered pocket as the rotor turns. Verify in two post-cut frames per spin. The intermediate moving frame is not the outcome.",
+    "frames": [
+      {
+        "time_s": 124.983333,
+        "description": "Spin 1. Last supplied frame",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-1-masked_last.jpg",
+        "sha256": "2bce77c06524d526d5a3fc8adb06f17d66d0bce8b16b93a4ff08b81e6b04fcec"
+      },
+      {
+        "time_s": 125.233333,
+        "description": "Spin 1. Ball still in motion after the cutoff",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-1-moving.jpg",
+        "sha256": "6d6964dc3505c55ec060bbd5bda26ed1c0a0949f808bb6ee8ec9c941e701a520"
+      },
+      {
+        "time_s": 126.233333,
+        "description": "Spin 1. Settled in the final pocket",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-1-pocket1.jpg",
+        "sha256": "2d0b1c886b729dabce3dc0c3236f40443764d3c927bf1f2f5a3026fd7aced6b1"
+      },
+      {
+        "time_s": 126.483333,
+        "description": "Spin 1. Same pocket after the wheel turns",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-1-pocket2.jpg",
+        "sha256": "ff91e698808d06f873c45e7c324f527ba37d005a4c5f1e1475d2eb13b888e233"
+      },
+      {
+        "time_s": 154.983333,
+        "description": "Spin 2. Last supplied frame",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-2-masked_last.jpg",
+        "sha256": "22503c39b8ba5ece427c4898031a03a9bfa7a34f42f4eb86d219e155a1ee017f"
+      },
+      {
+        "time_s": 155.05,
+        "description": "Spin 2. Ball still in motion after the cutoff",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-2-moving.jpg",
+        "sha256": "1fd80db9fe7006dec3f7a555dd19f078ea57e200ba9b0dc02a88eb450da843f5"
+      },
+      {
+        "time_s": 156.966667,
+        "description": "Spin 2. Settled in the final pocket",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-2-pocket1.jpg",
+        "sha256": "8c8d43175db2cacc638bee9494610a5ea51e404d85f19a3f9f6bb40218c82555"
+      },
+      {
+        "time_s": 157.45,
+        "description": "Spin 2. Same pocket after the wheel turns",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-2-pocket2.jpg",
+        "sha256": "c2cf99fce5a18881b9503328febe86101f701eaf55ea81f523f1916679779eb0"
+      },
+      {
+        "time_s": 181.183333,
+        "description": "Spin 3. Last supplied frame",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-3-masked_last.jpg",
+        "sha256": "948eb0df53d52fe25317371b3c164881d17ca3792c55ed952ac087fbfc99fe87"
+      },
+      {
+        "time_s": 181.3,
+        "description": "Spin 3. Ball still in motion after the cutoff",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-3-moving.jpg",
+        "sha256": "777b99d8bc6b58426651c8d387621889c231d1764b99624627ea6fadfc4c0fbc"
+      },
+      {
+        "time_s": 182.416667,
+        "description": "Spin 3. Settled in the final pocket",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-3-pocket1.jpg",
+        "sha256": "9d0dc4f2d5e6cd2fb5b4552df5b909e5c2b81cb2d7893a984bbab8ea2852f93b"
+      },
+      {
+        "time_s": 182.666667,
+        "description": "Spin 3. Same pocket after the wheel turns",
+        "source_id": "O_5cegbqqio",
+        "path": "tests/evidence/spin-3-pocket2.jpg",
+        "sha256": "1337fadd80602d076f34b72adf0b97940c197263f502d4b4e963094ba2e8c0c6"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "same_source_tasks": [
+    "game-roulette-001"
+  ],
+  "split_group": "youtube-O_5cegbqqio",
+  "criterion": "Exact ordered array of three integer pocket numbers. No partial credit.",
+  "limitations": "Exploratory prediction. Deflections after the cutoff may change the outcome. Joint AV superiority has not been established.",
+  "variant": "later-cut-v2"
+}

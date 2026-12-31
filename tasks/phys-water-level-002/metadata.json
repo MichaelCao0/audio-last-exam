@@ -1,0 +1,91 @@
+{
+  "task_id": "phys-water-level-002",
+  "status": "pending_evaluation",
+  "review_id": "phys-water-level-002",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Inferring water level",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "P5D5R19obAE",
+    "url": "https://www.youtube.com/watch?v=P5D5R19obAE",
+    "title": "SCIENCE EXPERIMENT PITCH- using glasses filled with different levels of water #science #experiment",
+    "uploader": "argenicz",
+    "original_sha256": "21f7a31f5bf0016062f19eb21b5598fd559d6d8df79b86657682cb6169700c37"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "258adb082d8cf3a8049e2f2b7885a7d9c6bc2d59b3b53f20844c4b2e4bb0c6fa",
+      "bytes": 1152044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        63.6,
+        65.6
+      ],
+      [
+        104.5,
+        106.5
+      ],
+      [
+        82.15,
+        84.15
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The third glass is labeled three-quarters full at 41 s. It is tapped in the foreground around 82 s. Use the experimental label without estimating the height in centimeters.",
+    "frames": [
+      {
+        "time_s": 41.0,
+        "description": "Marked level",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0424a837f1adea8a4553fcc6891415405d8300bf7b96d8306f91c3c94f62cbe2"
+      },
+      {
+        "time_s": 64.0,
+        "description": "Empty glass",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "35e62e33ccc02adb8a884973a27c989fc2861b32b41ec35754b85292680207e5"
+      },
+      {
+        "time_s": 105.0,
+        "description": "Full glass",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "30195e195dbb43526978062e01a12a30736a24a912ee9b09cd61439af6527029"
+      },
+      {
+        "time_s": 83.0,
+        "description": "Test glass",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "a8f8d43e79a7c527f6c5920cfe557b79b8b103cd28e6223801fde4b24d41a845"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the exact whole-number percentage shown by the experimental label, omitting the percent sign."
+}

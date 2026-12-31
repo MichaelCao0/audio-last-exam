@@ -1,0 +1,76 @@
+{
+  "task_id": "phys-resonator-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-resonator-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Identifying a resonating object",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "Jrj8DGuUkcc",
+    "url": "https://www.youtube.com/watch?v=Jrj8DGuUkcc",
+    "title": "CHOPIN on crystal singing glasses",
+    "uploader": "GlassDuo - Glass Harp",
+    "original_sha256": "398d7b7c2db65bb1821713c0285546ba434a62cb14227d0b282c51459831eb13"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "1501bbb9f901aaaa896c5792d6ad4d4a2c0ff0ea7d2fb4e7b8418bca713ed9b5",
+      "bytes": 2400044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        12.5,
+        25.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 12.5,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      12.5
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The footage shows a finger rubbing the rim of a glass.",
+    "frames": [
+      {
+        "time_s": 19.0,
+        "description": "Source frame",
+        "source_id": "Jrj8DGuUkcc",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "4e7038000cfbd726853f864ea73e293702d1b7d184b844c1c0d2c1a123160ea2"
+      }
+    ],
+    "checks": [
+      "A cup or glass, including a wine glass"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Name the object. Material and playing technique are optional."
+}

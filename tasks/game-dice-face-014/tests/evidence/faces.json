@@ -1,0 +1,18 @@
+{
+  "source_id": "R03",
+  "initial": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "final": [
+    4,
+    6,
+    6,
+    6
+  ],
+  "initial_evidence": "tests/evidence/frame-01.jpg",
+  "final_evidence": "tests/evidence/frame-03.jpg",
+  "ordering": "unordered"
+}

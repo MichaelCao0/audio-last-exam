@@ -1,0 +1,220 @@
+{
+  "task_id": "ind-train-impact-001",
+  "review_id": "ind-train-impact-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Train wheel impact localization",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Physical reasoning"
+    ],
+    "skill": "Matching repeated impacts to passing railcars"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "source": {
+    "platform": "YouTube",
+    "id": "youtube-train-impact-pair-001",
+    "items": [
+      {
+        "id": "gzSi6wJxO9I",
+        "url": "https://www.youtube.com/watch?v=gzSi6wJxO9I",
+        "title": "（2023.2.7）小田急8000形8256F（2号車8506のフラット音・・・）",
+        "uploader": "よしくま",
+        "original_sha256": "95a3b4b64f6be1656bd21cc8d89a48a5d998d0f2fa7ef8e35f74861366e61b8e",
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "id": "aAMHtyORYQo",
+        "url": "https://www.youtube.com/watch?v=aAMHtyORYQo",
+        "title": "【7号車黒磯寄り爆音フラット】E231系1000番代ヤマU526編成＋ヤマU12編成　東北線1625E列車白岡中線発車ジョイント音",
+        "uploader": "しらなかの住み人",
+        "original_sha256": "5d7a5abaf81f8743e462fe3692b376378ff30b3f9d85d174bd47430d3213e7f3",
+        "license": "Redistribution permission not verified"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 8736044,
+      "sha256": "202b4e592b94a34f8ae307dbfecb3bee7601bef0897512b4b0292e97950ff475"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 47925888,
+      "sha256": "836d524b75878dae25a13fb33f53806701ebd990c45838e1af5589536bce7974"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        7.5,
+        17.0
+      ],
+      [
+        8.5,
+        44.5
+      ]
+    ],
+    "video_source_intervals_s": [
+      [
+        7.5,
+        17.0
+      ],
+      [
+        8.5,
+        44.5
+      ]
+    ],
+    "source_ids_in_playback_order": [
+      "gzSi6wJxO9I",
+      "aAMHtyORYQo"
+    ],
+    "input_intervals_s": [
+      [
+        0,
+        9.5
+      ],
+      [
+        9.5,
+        45.5
+      ]
+    ],
+    "interval_convention": "Half-open intervals in seconds. Source times are local to each recording.",
+    "video_duration_s": 45.5,
+    "audio_duration_s": 45.5,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "segment_lengths_s": [
+      9.5,
+      36
+    ],
+    "frame_rate": 30,
+    "native_sync": true,
+    "description": "Two original-speed passes joined with a hard cut at 9.50 s. Full frames retained. The second clip was scaled from 1280 by 720 to 1920 by 1080. The input WAV concatenates the two decoded 48 kHz stereo PCM tracks without gain changes, fades or inserted sounds."
+  },
+  "ground_truth_check": {
+    "method": "Compare the recurring impacts with passing car boundaries, side numbers, low windows and bogie positions. Check the original uploader labels against the frame sequence. The frame times refer to the source videos. A null input time indicates a separate verification pass.",
+    "frames": [
+      {
+        "source_id": "gzSi6wJxO9I",
+        "time_s": 10.15,
+        "input_time_s": 2.65,
+        "description": "Leading car at the crossing.",
+        "path": "tests/evidence/clip-a-01.jpg",
+        "sha256": "3503a46a4e8bb54e698ca8f5dd83be587f22b49965a1009648bf3c725cbaa269"
+      },
+      {
+        "source_id": "gzSi6wJxO9I",
+        "time_s": 10.8,
+        "input_time_s": 3.3,
+        "description": "First connection between cars.",
+        "path": "tests/evidence/clip-a-02.jpg",
+        "sha256": "20a27694f8ba15b249512bf942ee2a1d1b6ecd0af667cc2f4fd173d03bb6dd6a"
+      },
+      {
+        "source_id": "gzSi6wJxO9I",
+        "time_s": 11.06,
+        "input_time_s": 3.56,
+        "description": "Side number on the second car.",
+        "path": "tests/evidence/clip-a-03.jpg",
+        "sha256": "c23c1f731407f940c4b2a552bc528b58618bd0f7e728e416deaa19a317a4fb81"
+      },
+      {
+        "source_id": "gzSi6wJxO9I",
+        "time_s": 11.73,
+        "input_time_s": 4.23,
+        "description": "Trailing section of the second car.",
+        "path": "tests/evidence/clip-a-04.jpg",
+        "sha256": "162009d167bb9ec6e5206842f169f45766664c80f959f3836d23282e28fabe3c"
+      },
+      {
+        "source_id": "gzSi6wJxO9I",
+        "time_s": 12.19,
+        "input_time_s": 4.69,
+        "description": "Number on the neighboring car.",
+        "path": "tests/evidence/clip-a-05.jpg",
+        "sha256": "f517c04366cd3b5480c040832fde610ee4935bfdd049727e5572bc13b3e34a42"
+      },
+      {
+        "source_id": "gzSi6wJxO9I",
+        "time_s": 31.95,
+        "input_time_s": null,
+        "description": "Same car number on the return pass, outside the test interval.",
+        "path": "tests/evidence/clip-a-06.jpg",
+        "sha256": "c426f3185b94bc41560d7951d2ac8cd34fa790efcb7f5c01f349cca452e1b88c"
+      },
+      {
+        "source_id": "aAMHtyORYQo",
+        "time_s": 15.32,
+        "input_time_s": 16.32,
+        "description": "First double-decker with low windows.",
+        "path": "tests/evidence/clip-b-01.jpg",
+        "sha256": "9c846a7d76be65b93664ff3fbba920bd7cd7606cb74ace69d8754b5aeae5d369"
+      },
+      {
+        "source_id": "aAMHtyORYQo",
+        "time_s": 18.24,
+        "input_time_s": 19.24,
+        "description": "Second double-decker with low windows.",
+        "path": "tests/evidence/clip-b-02.jpg",
+        "sha256": "1534b349fd143645cdac4fe9250342963074cdbe92ca4da1d6857ed7c9559db9"
+      },
+      {
+        "source_id": "aAMHtyORYQo",
+        "time_s": 20.32,
+        "input_time_s": 21.32,
+        "description": "Next single-deck car, counted as car 3.",
+        "path": "tests/evidence/clip-b-03.jpg",
+        "sha256": "862cc5771882468e5584e9b0ef2def312ee6b98ed28c5da6673268742cb6fb4c"
+      },
+      {
+        "source_id": "aAMHtyORYQo",
+        "time_s": 22.7,
+        "input_time_s": 23.7,
+        "description": "Leading section of car 4.",
+        "path": "tests/evidence/clip-b-04.jpg",
+        "sha256": "bd9fdd8704d081a936b19e244fbb66d57b9c3a5184444cebd53eccdb090c924d"
+      },
+      {
+        "source_id": "aAMHtyORYQo",
+        "time_s": 24.33,
+        "input_time_s": 25.33,
+        "description": "Rear bogie of car 4.",
+        "path": "tests/evidence/clip-b-05.jpg",
+        "sha256": "b25037c53bb352059cbcde8f8fa80dc1836930120deec0159654a4d57b0f26af"
+      },
+      {
+        "source_id": "aAMHtyORYQo",
+        "time_s": 25.06,
+        "input_time_s": 26.06,
+        "description": "Leading bogie of the next car.",
+        "path": "tests/evidence/clip-b-06.jpg",
+        "sha256": "324159c963e79af9fa55e9098b5097d043958c9540eae7ea50eefd6ac7fe49e2"
+      }
+    ],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "b934f6471cd0b4cf226b5c6e791fc7891db120a0b4b545996e3ea910537cdccc",
+    "checks": [
+      "Both ordered pairs must match exactly. No partial credit for a correct clip, position or identifier."
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both ordered pairs must match exactly. No partial credit for a correct clip, position or identifier."
+}

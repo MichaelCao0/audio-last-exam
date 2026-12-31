@@ -1,0 +1,116 @@
+{
+  "task_id": "game-dice-face-016",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-face-016",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Initial value of a single die",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "R02",
+    "url": "",
+    "title": "Guess the dice / Video 2.mp4",
+    "uploader": "Contributor-supplied footage",
+    "original_sha256": "0f64545dbdc4279546377637d3752c287cc5d6e0dc42550a3bb1377f13af21c9"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4c60967c9d445e43d70620876cae673ba742942321ef7eff51fcde97696814c7",
+      "bytes": 1673392
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "40f2619d9eae71a296849430b0df8adc1d44adc015fa7baff179ed142354aaca",
+      "bytes": 17115369
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        6.324645833333333,
+        15.04
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 8.715354166666666,
+    "still_times_s": [],
+    "audio_duration_s": 8.715354166666666,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      8.715354166666666
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.7322367270694139,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "video_fps": "12528000/418337",
+    "video_frames": 261,
+    "video_width": 1080,
+    "video_height": 1920,
+    "video_processing": "Silent H.264 at the source resolution, with the original display orientation. Start at the specified zero-based source frame, sample on a uniform frame grid aligned to the WAV, and hold the last frame to match its duration. No overlays.",
+    "source_start_frame": 189,
+    "source_start_sample": 303583,
+    "description": "The clip starts when the cup covers the dice and runs to the end of the recording. The audio starts at the sample closest to the first retained frame. The gain is constant throughout."
+  },
+  "ground_truth_check": {
+    "method": "The die moves as it enters the tray. It settles with 6 facing up before the cup covers it and shows 5 after the cup is lifted.",
+    "frames": [
+      {
+        "time_s": 1.39,
+        "description": "Close-up after placement",
+        "source_id": "R02",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0dca2792d9339528f05aa27545d893c9e9bafa75c369a324a723d517542f16c2"
+      },
+      {
+        "time_s": 3.59,
+        "description": "Before covering",
+        "source_id": "R02",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "297fff22cdae9e5fcec3a689cb4af185df5792ec44e22b284244e67a78b70d7c"
+      },
+      {
+        "time_s": 5.7,
+        "description": "Shaking",
+        "source_id": "R02",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "445f525f0450a452cbfbd327f8d1a1c36c5901869a729e91beb3facaf7e952a8"
+      },
+      {
+        "time_s": 14.64,
+        "description": "Close-up at the end",
+        "source_id": "R02",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "61b56bfcbf7d15be0631dd4ffd638b523ebeb1580251d41c2dc8228358197382"
+      }
+    ],
+    "checks": [
+      "Initial upward value at rest before covering"
+    ],
+    "record_sha256": "93b11d3f690664e7496a995ecccc47cb65a66f0e3ccc63bfa2ec18ebed0af228",
+    "label_basis": "Use the original footage supplied by the camera operator. Check the upward faces before covering and after uncovering the dice. The first and last evidence frames are enlarged crops.",
+    "record": "tests/evidence/faces.json"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Match the initial top face after the die settles and before the cup covers it.",
+  "limitations": "The original footage before the cut establishes the initial faces. The opaque cup hides the tumbles. The recorded sound and motion may be consistent with several initial states. This is an exploratory inference task."
+}

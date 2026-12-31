@@ -1,0 +1,27 @@
+{
+  "answer": [
+    "Steller’s Jay",
+    "White-crowned Sparrow",
+    "Pacific Wren"
+  ],
+  "unordered": true,
+  "labels": {
+    "0": [
+      "暗冠蓝鸦",
+      "暗冠藍鴉",
+      "Cyanocitta stelleri",
+      "Stellers Jay"
+    ],
+    "1": [
+      "白冠带鹀",
+      "白冠帶鵐",
+      "Zonotrichia leucophrys",
+      "White crowned Sparrow"
+    ],
+    "2": [
+      "太平洋鹪鹩",
+      "太平洋鷦鷯",
+      "Troglodytes pacificus"
+    ]
+  }
+}

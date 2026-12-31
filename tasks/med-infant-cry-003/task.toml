@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/med-infant-cry-003"
+version = "ale-20261228.1"
+description = "Use a labeled infant cry to classify three other episodes from the same infant."
+keywords = ["ale", "audio-reasoning", "med"]
+
+[metadata]
+review_id = "med-infant-cry-003"
+domain = "med"
+abilities = ["1.2.3", "2.1", "3.2"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Health and Medicine"
+taxonomy_l2 = "Infant cry classification"
+ability = "Comparison and matching"
+modality = "Audio only"
+exploratory = true
+audio_duration_sec = 40.0
+video_duration_sec = 0
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

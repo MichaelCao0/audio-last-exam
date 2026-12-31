@@ -1,0 +1,77 @@
+{
+  "task_id": "sport-billiards-motion-001",
+  "status": "pending_evaluation",
+  "review_id": "sport-billiards-motion-001",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Billiard ball collision",
+    "abilities": [
+      "1.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "Ypu3DbDg8ws",
+    "url": "https://www.youtube.com/watch?v=Ypu3DbDg8ws",
+    "title": "ASMR 10-Ball POV | Pure Pool Sounds 🎱",
+    "uploader": "Pool POV",
+    "original_sha256": "6523750060c6b3d0d4c51902baeaf073f5e4b46afb7a38366f0709fcc2852a9b"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "8a6e7b9da28e4c04999213993dfbc795bf97dbc8499c390f9e06999bdc5d098d",
+      "bytes": 84524
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        98.38,
+        98.82
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.44,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The balls collide around 98.70 s. The object ball travels toward a corner pocket. The light-colored cue ball moves right by more than its diameter.",
+    "frames": [
+      {
+        "time_s": 98.69,
+        "description": "Balls in contact",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "1c0eb7d49611ab42a369d7820507ac0655d13d44f390160e04b21092fd147c50"
+      },
+      {
+        "time_s": 98.95,
+        "description": "Balls separating",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "4d2b2efb703a779d02dfb1974b1f9996e82739b851f3348b13564da9673a630c"
+      },
+      {
+        "time_s": 99.13,
+        "description": "Cue ball continues moving",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "91e468e55b4b2602ab10bc7a60dd8e846b8e8678a05f530666d3524c619b23ec"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give a single decision. Spinning in place does not count as displacement."
+}

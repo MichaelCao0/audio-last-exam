@@ -1,0 +1,310 @@
+{
+  "input_clips": [
+    {
+      "part": "G001",
+      "clip": "A1",
+      "source_id": "O4DdWpJ3NMk",
+      "source_interval_s": [
+        250,
+        260
+      ],
+      "input_interval_s": [
+        0,
+        10
+      ],
+      "sha256": "bef9833d0180c816da555b0ccdf14c89712848fb57e5429c069b965ad9283e6e",
+      "pcm_sha256": "76c4d57c7d78353bb6a11542fce73e03ed3661601c75930816b5f183eeffde3e",
+      "original_channels": 2
+    },
+    {
+      "part": "G001",
+      "clip": "A2",
+      "source_id": "O4DdWpJ3NMk",
+      "source_interval_s": [
+        270,
+        278
+      ],
+      "input_interval_s": [
+        10,
+        18
+      ],
+      "sha256": "2a686e131bad0038c9d50757d7aef1b50a2cd90d041469e523b4405a922097c6",
+      "pcm_sha256": "bb7d7b6db4ea6605e1b947584ce359eff27fa5c8f4415e135a4f0205d861a9d7",
+      "original_channels": 2
+    },
+    {
+      "part": "S001",
+      "clip": "B",
+      "source_id": "cVvaIR7Ygn0",
+      "source_interval_s": [
+        1,
+        15
+      ],
+      "input_interval_s": [
+        18,
+        32
+      ],
+      "sha256": "83581e88e7d80ee260e52216ff6acb295c1770f971f12fa5c96932d478ef55a6",
+      "pcm_sha256": "3e39ccfbf4cc732ca00ab5a763995024fc7fe986c40316bd561da294c1b99642",
+      "original_channels": 1
+    },
+    {
+      "part": "S002",
+      "clip": "C1",
+      "source_id": "YV4GVmT4S94",
+      "source_interval_s": [
+        41,
+        47
+      ],
+      "input_interval_s": [
+        32,
+        38
+      ],
+      "sha256": "d47231bbce93d303e59cb21a78533425328ca05b383166c1c76cad5fca929caf",
+      "pcm_sha256": "622d4560ce06fb646cc3c977d2e6f58189f0b8e5b89982da886d5162067aa07f",
+      "original_channels": 2
+    },
+    {
+      "part": "S002",
+      "clip": "C2",
+      "source_id": "YV4GVmT4S94",
+      "source_interval_s": [
+        86,
+        100
+      ],
+      "input_interval_s": [
+        38,
+        52
+      ],
+      "sha256": "cf3a24be18fc6a2b3d467018b347f122fc47413f355e5ddcf870e04ac6b925c1",
+      "pcm_sha256": "1ad1e61cedd3accb806dd53c6c8cd928392d27cce1482b4f760de1cd250c62fe",
+      "original_channels": 2
+    },
+    {
+      "part": "S003",
+      "clip": "D",
+      "source_id": "_U_I8pO6gNQ",
+      "source_interval_s": [
+        104,
+        119
+      ],
+      "input_interval_s": [
+        52,
+        67
+      ],
+      "sha256": "d1f069d3e16acd38504bb68d46c84a06b71970fa3f85b2db7c4d0db03b32a8ce",
+      "pcm_sha256": "5b263a38fcd8ca12ef072c13803549377f264c8ee1c9c9bfb2b477d99536fc01",
+      "original_channels": 2
+    }
+  ],
+  "measurement_notes": {
+    "G001": "Compute the standard deviation in 2 ms blocks after a third-order 1.6–9.5 kHz bandpass. Compare repeated envelope groups with the returning shaft texture and stained-wheel color. In 640 by 360 active pixels, track green at x=218:242, y=237:261 and red minus blue at x=199:261, y=276:330. The first 1.25 s contain four pairs of prominent peaks.",
+    "S001": "Analyze the spectrum of 1 ms RMS levels in 4–12 Hz. Align the active frames by template translation and compare brightness spectra on annuli between 45% and 100% of the radius, centered near (220,129), r=24 and (196,213), r=41. The upper and lower wheel faces vary at different rates. Repeated highlights, harmonics and sampling aliases make visual modulation rates insufficient to identify a unique complete revolution.",
+    "S002": "Use C1 at 3–6 s and C2 at 1–4 s relative to each segment. Sum Welch power spectral densities over 1–3 kHz with 4096-sample windows at 48 kHz. Compare the teeth beneath the small gear in both clips. The sound mixes the whole machine, with several changes in motion and no isolated gear recording.",
+    "S003": "The machine starts near 0.33 s. Speech starts near 3.4 s and pauses near 10.4–11.3 s with machinery still audible. Compare the stationary mesh and the 1–10 s steady interval. The pale face varies at about 4.57 Hz. The dark wheel has repeated holes, with a weaker component near 2.29 Hz and a 13-frame return of the full pattern. These are approximate recurrence times, not tachometer readings."
+  },
+  "measurements": {
+    "A1": {
+      "envelope_lag_s": [
+        [
+          0.306,
+          0.668
+        ],
+        [
+          0.61,
+          0.639
+        ],
+        [
+          0.916,
+          0.606
+        ],
+        [
+          0.11,
+          0.142
+        ]
+      ],
+      "shaft_lag_s": [
+        [
+          0.3,
+          0.791
+        ],
+        [
+          0.6,
+          0.675
+        ]
+      ],
+      "stain_lag_s": [
+        [
+          1.2333,
+          0.584
+        ]
+      ],
+      "shaft_hz": 3.252,
+      "stain_hz": 0.806,
+      "early_peak_times_s": [
+        0.142,
+        0.26,
+        0.446,
+        0.562,
+        0.758,
+        0.874,
+        1.064,
+        1.18
+      ]
+    },
+    "A2": {
+      "envelope_lag_s": [
+        [
+          0.334,
+          0.527
+        ],
+        [
+          0.67,
+          0.409
+        ],
+        [
+          1.004,
+          0.35
+        ],
+        [
+          0.114,
+          0.307
+        ]
+      ],
+      "shaft_lag_s": [
+        [
+          0.3333,
+          0.743
+        ],
+        [
+          0.6667,
+          0.712
+        ]
+      ],
+      "stain_lag_s": [
+        [
+          1.3333,
+          0.739
+        ]
+      ],
+      "shaft_hz": 2.974,
+      "stain_hz": 0.747
+    },
+    "B": {
+      "broadband_rms_hz": [
+        6.958,
+        9.308,
+        11.566,
+        10.773
+      ],
+      "lags_s": [
+        [
+          0.431,
+          0.222
+        ],
+        [
+          0.428,
+          0.222
+        ],
+        [
+          0.426,
+          0.215
+        ],
+        [
+          0.433,
+          0.202
+        ]
+      ],
+      "upper_silver_brightness_hz": [
+        9.272,
+        5.156,
+        7.661,
+        4.365
+      ],
+      "lower_left_brightness_hz": [
+        3.472,
+        6.958,
+        9.214,
+        3.047
+      ],
+      "lower_centre_brightness_hz": [
+        3.062,
+        9.258,
+        2.3,
+        2.021
+      ],
+      "lower_right_brightness_hz": [
+        9.185,
+        3.076,
+        2.402,
+        5.127
+      ]
+    },
+    "C1": {
+      "power_db_1_3khz": -33.794,
+      "envelope_hz": [
+        7.111,
+        11.505,
+        9.583,
+        7.935
+      ]
+    },
+    "C2": {
+      "power_db_1_3khz": -27.415,
+      "envelope_hz": [
+        11.597,
+        5.798,
+        4.12,
+        9.369
+      ]
+    },
+    "D": {
+      "pale": {
+        "brightness_hz": [
+          4.57,
+          9.126,
+          1.26,
+          1.523
+        ],
+        "lags_s": [
+          [
+            0.2,
+            0.499
+          ],
+          [
+            0.4333,
+            0.337
+          ]
+        ]
+      },
+      "holes": {
+        "brightness_hz": [
+          9.126,
+          2.285,
+          4.57,
+          11.499
+        ],
+        "lags_s": [
+          [
+            0.4333,
+            0.545
+          ],
+          [
+            0.1,
+            0.34
+          ],
+          [
+            0.3333,
+            0.274
+          ],
+          [
+            0.2333,
+            0.205
+          ]
+        ]
+      }
+    }
+  },
+  "measurement_units": "Spectral peaks in Hz. Each lag entry contains seconds and normalized correlation. Source times are approximate within one source frame.",
+  "limits": "The four questions concern visible and audible observations. The footage does not establish damage to an individual gear. No answer uses material from outside the supplied intervals."
+}

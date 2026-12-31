@@ -1,0 +1,98 @@
+{
+  "task_id": "daily-pencil-count-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-pencil-count-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting pencils being gathered",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "HY6K_5x_lPc",
+    "url": "https://www.youtube.com/watch?v=HY6K_5x_lPc",
+    "title": "ASMR Pencil Sharpening | No Talking",
+    "uploader": "Ivy Lily ASMR",
+    "original_sha256": "7ba0dbaaace62ea78674e023de1ce52ffb1fa68437baac22159d5ea85079396d"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "5f56ff31e6704d3a2f6ba1f598f5891be1c76ccf0ba375b2a280936affcd3d5a",
+      "bytes": 9792044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        395.6,
+        446.6
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 51.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      51.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.6730373310344667,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "description": "Continuous original audio with only an overall gain adjustment."
+  },
+  "ground_truth_check": {
+    "method": "Compare frames at 398.00 and 438.00 s. Count tips from left to right. One light pencil, four with different appearances, one dark pencil, two natural wood pencils and one with a metal tip are followed by eight on the right, totaling 17. Ignore repeat collisions.",
+    "frames": [
+      {
+        "time_s": 398,
+        "description": "Count individual tips after spreading",
+        "source_id": "HY6K_5x_lPc",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "4e786f9cf71a15b9f4128c9654a3cc208da2ca5d097e37603bb5baa9b21c0ecc"
+      },
+      {
+        "time_s": 420,
+        "description": "Same pencils moved again",
+        "source_id": "HY6K_5x_lPc",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "6f99ac837198dcebb141ddbf83045a861ca125ae3a257ee2a2b9a8a1c72b9e7c"
+      },
+      {
+        "time_s": 438,
+        "description": "Spread again to verify",
+        "source_id": "HY6K_5x_lPc",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "ae89d44b410bda5bb9bb5a08aa148409335a45380f6aa5829bbc7892ff958ac0"
+      },
+      {
+        "time_s": 445.5,
+        "description": "Pencils gathered",
+        "source_id": "HY6K_5x_lPc",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "9265223f02935c888f531cb5319d47004d230a0c5c69ec98560c76f54f88a7b4"
+      }
+    ],
+    "checks": [
+      "Total pencil count"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Count the entire group, including mechanical pencils, without double-counting repeated moves. Only the exact total is accepted."
+}

@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/music-score-deviation-001"
+version = "ale-20261223.0"
+description = "Infer a physical event or property from the supplied recording."
+keywords = ["ale", "audio-reasoning", "music"]
+
+[metadata]
+review_id = "music-score-deviation-001"
+domain = "music"
+abilities = ["1.3", "2.1", "2.2", "3.2", "3.3"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Music and Acoustics"
+taxonomy_l2 = "Score deviations"
+ability = "Sequence reconstruction"
+modality = "Audio only"
+exploratory = false
+audio_duration_sec = 4.0
+video_duration_sec = 0
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

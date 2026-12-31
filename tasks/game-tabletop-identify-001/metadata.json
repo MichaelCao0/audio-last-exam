@@ -1,0 +1,69 @@
+{
+  "task_id": "game-tabletop-identify-001",
+  "status": "pending_evaluation",
+  "review_id": "game-tabletop-identify-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Sport identification",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "XDD6FcaSmzk",
+    "url": "https://www.youtube.com/watch?v=XDD6FcaSmzk",
+    "title": "Sound Action 340 - Foosball table",
+    "uploader": "Alexander Refsum Jensenius",
+    "original_sha256": "c16d91160dff6326f179fbf058be8c26e0bc532305747bd86c207cb3f3adb7a1"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "03a8b2e3b9444eae88f54378ff96cef12a4cefe60ac2e8525c7f69cb1e9e564c",
+      "bytes": 825644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.1,
+        4.4
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.3,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Figures controlled by horizontal rods strike the ball.",
+    "frames": [
+      {
+        "time_s": 0.9,
+        "description": "Rods across the table",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "396c1ee27a8b2a5cb2081c05ee1d37030db8f50bc90c0b848d969cb4392c89b6"
+      },
+      {
+        "time_s": 2.7,
+        "description": "Ball struck",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "363cef90aa2885ef8a03f65df05cb70c290a858ddba3b43de2ee833080c9c568"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the full name of the game. Football or billiards alone is insufficient."
+}

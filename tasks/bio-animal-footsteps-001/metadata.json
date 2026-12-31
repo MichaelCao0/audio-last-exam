@@ -1,0 +1,113 @@
+{
+  "task_id": "bio-animal-footsteps-001",
+  "status": "pending_evaluation",
+  "review_id": "bio-animal-footsteps-001",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Identifying an animal across surfaces",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "abvUJBFLTpE",
+    "url": "https://www.youtube.com/watch?v=abvUJBFLTpE",
+    "title": "💕 How do baby duck feet sound like on different surfaces?💕 [Try not to laugh or even smile] 146",
+    "uploader": "Cuddles",
+    "original_sha256": "f08cc6e63bf877678468bec4aa0574236218f5cbaa03a7ae781de2e03aabe4d9"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "91f255ef772900766b90e2caba69f136320e4e90a645ad5375ae7b5bf304369b",
+      "bytes": 908204
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        8.7,
+        10.03
+      ],
+      [
+        19.11,
+        20.44
+      ],
+      [
+        38.07,
+        39.4
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.73,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      1.7,
+      1.7,
+      1.33
+    ],
+    "additional_tracks": [],
+    "master_gain": 1.4665382040264174,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "silence_after_s": [
+      0.37,
+      0.37,
+      0
+    ],
+    "segment_lengths_include_following_silence": true
+  },
+  "ground_truth_check": {
+    "method": "The owner leads a duckling across outdoor boards, indoor tiles and a smooth floor. Each clip captures its steps as it passes the camera, avoiding the introduction, prominent calls and the owner's main footfalls. Cross-check the source description against all three scenes.",
+    "frames": [
+      {
+        "time_s": 1.93,
+        "description": "Owner introduces the duckling",
+        "source_id": "abvUJBFLTpE",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "af57d238f06e4a8f489b49546e311cc06f34756cd4b632ccbcdce1aab1c4e2bc"
+      },
+      {
+        "time_s": 9.1,
+        "description": "A, outdoor boards",
+        "source_id": "abvUJBFLTpE",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "f27830001cce2d448b042acab6fcdb8e7e3f12608e8297d7eafe7545f2ecb10c"
+      },
+      {
+        "time_s": 19.78,
+        "description": "B, indoor tiles",
+        "source_id": "abvUJBFLTpE",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "d9e07f0dc84517c92ce94f61b2c0838069856853657355a8ed9566f5025918ab"
+      },
+      {
+        "time_s": 38.28,
+        "description": "C, indoor floor",
+        "source_id": "abvUJBFLTpE",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "8457c611e7882fad73db975dc6402543ecd73c15ab2549476084845797c2da02"
+      }
+    ],
+    "checks": [
+      "Duck, including duckling or domestic duck"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Identify the animal specifically. Broad categories such as bird, poultry or waterfowl do not qualify."
+}

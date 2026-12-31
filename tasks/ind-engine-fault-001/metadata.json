@@ -1,0 +1,75 @@
+{
+  "task_id": "ind-engine-fault-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-engine-fault-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine diagnostics",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Cause and state"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "KdGA1vlmB4A",
+    "url": "https://www.youtube.com/watch?v=KdGA1vlmB4A",
+    "title": "What Engine Knock (Rod Knock) Sounds and Looks Like!",
+    "uploader": "Zanes Garage",
+    "original_sha256": "e476490b80e63a6960272d13a39b60077c4585b7f1a2a2613c9356a2d88876e9"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "35e8a52beea4f971c49efdb907ed2338734f902e6b80d2ed70dfd76e5cfb2fb1",
+      "bytes": 2880044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        21.0,
+        36.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 15.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Check the creator's description of the No. 3 connecting rod bearing and the teardown starting around 02:01. The audio alone cannot establish the cylinder number, which is unscored.",
+    "frames": [
+      {
+        "time_s": 26.0,
+        "description": "Knocking sound",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "749a48695560719b081768af397012821a26230344a8a9200706cc39f13953ff"
+      },
+      {
+        "time_s": 123.0,
+        "description": "Teardown",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "b9a7578fa5401e0d2f79a06c66a404d46c0b0ea7c18934cdaaccfa0d6968a0d3"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Identify the component and the type of damage. A description of the sound or a generic engine fault is insufficient."
+}

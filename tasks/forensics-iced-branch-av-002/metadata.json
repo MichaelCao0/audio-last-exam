@@ -1,0 +1,133 @@
+{
+  "task_id": "forensics-iced-branch-av-002",
+  "status": "pending_evaluation",
+  "review_id": "forensics-iced-branch-av-002",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting another branch break",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "VOoZL8C5Ewc",
+    "url": "https://www.youtube.com/watch?v=VOoZL8C5Ewc",
+    "title": "Branches Fall from Oak Tree During Cold Weather in Texas",
+    "uploader": "Storyful News & Weather",
+    "original_sha256": "1fc3cff66d275b394ce00f912d9c1344e4309f716c7c6dfc3c42454bd43db2a7"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "1b50516ca195bf03217368fc95558045a6599477495cc4266a012df90b58cf39",
+      "bytes": 3014444
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "3ef9bc925517d2d500dd9edea36f25d4c59cbd5ecee51d1b506b8a28a82dfefb",
+      "bytes": 1728229
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        2.65,
+        18.35
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 15.7,
+    "still_times_s": [],
+    "audio_duration_s": 15.7,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      15.7
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.7454233555323113,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "video_fps": 30,
+    "video_frames": 471,
+    "source_video_frames_half_open": [
+      80,
+      550
+    ],
+    "source_video_fps": "30000/1001",
+    "first_source_frame_s": 2.6693333333333333,
+    "last_source_frame_s": 18.3183,
+    "max_initial_offset_ms": 19.333,
+    "video_processing": "Select only frames with presentation times inside the source interval, reset timestamps to zero and encode as silent H.264. Resample to 30 fps and hold the last in-window frame to match the WAV duration."
+  },
+  "ground_truth_check": {
+    "method": "The recording ends at 18.35 s in the source. The branches remain in place through 21.35 s, with no new break. The next clear break at about 44 s falls outside the window.",
+    "frames": [
+      {
+        "time_s": 3.13,
+        "description": "Before the first break",
+        "source_id": "VOoZL8C5Ewc",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "40325fffdcf514ce53e983068c412cef713241fc856fca414a3e3524a9b877a1"
+      },
+      {
+        "time_s": 5.4,
+        "description": "First large branch falls",
+        "source_id": "VOoZL8C5Ewc",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "7da0218091e414d5c02507bddd877f75101d97c1d28fd27bb6ee645d67f5b024"
+      },
+      {
+        "time_s": 18.35,
+        "description": "End of recording",
+        "source_id": "VOoZL8C5Ewc",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "8e93f069c63fa1278a3d80e97ce9ffc3f23c38c000e56b09372e294821a73c79"
+      },
+      {
+        "time_s": 19.85,
+        "description": "1.5 s after cutoff",
+        "source_id": "VOoZL8C5Ewc",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "aa3165bd99ecde4eca0d71d403ad788a5543951928268f2cfcd1cdea3def5b72"
+      },
+      {
+        "time_s": 21.34,
+        "description": "End of the 3 s window",
+        "source_id": "VOoZL8C5Ewc",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "a96625f2f8d818b78d3221434dce52ce8d8d7072f2191141c9e25e1d4a280610"
+      }
+    ],
+    "checks": [
+      "Whether another branch breaks within 3 s"
+    ],
+    "forecast_window_s": [
+      18.35,
+      21.35
+    ]
+  },
+  "same_source_tasks": [
+    "forensics-iced-branch-002"
+  ],
+  "split_group": "youtube-VOoZL8C5Ewc",
+  "overlapping_tasks": [
+    "forensics-iced-branch-002"
+  ],
+  "criterion": "Give one decision for the 3 s immediately following the recording. Ignore later events.",
+  "original_task_id": "forensics-iced-branch-002"
+}

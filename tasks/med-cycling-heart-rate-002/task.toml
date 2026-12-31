@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/med-cycling-heart-rate-002"
+version = "ale-20261229.1"
+description = "Estimate a cyclist's heart rate from synchronized race audio and video."
+keywords = ["ale", "audio-reasoning", "med"]
+
+[metadata]
+review_id = "med-cycling-heart-rate-002"
+domain = "med"
+abilities = ["1.3", "2.1", "3.2"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Health and Medicine"
+taxonomy_l2 = "Heart rate during cycling"
+ability = "Quantitative estimation"
+modality = "Audio with full video"
+exploratory = true
+audio_duration_sec = 30
+video_duration_sec = 30
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

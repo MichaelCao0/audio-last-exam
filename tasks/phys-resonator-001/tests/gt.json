@@ -1,0 +1,29 @@
+{
+  "answer": "glass",
+  "normalization": "word",
+  "aliases": [
+    "cup",
+    "cups",
+    "glasses",
+    "wine glass",
+    "wine glasses",
+    "crystal glasses",
+    "singing glasses",
+    "goblet",
+    "goblets",
+    "drinking glass",
+    "glass cup",
+    "crystal glass",
+    "wineglass",
+    "wineglasses",
+    "crystal wine glass",
+    "stemmed glass",
+    "singing glass",
+    "water glass",
+    "glass goblet",
+    "wine goblet",
+    "crystal goblet",
+    "drinking glasses",
+    "wine glass rim"
+  ]
+}

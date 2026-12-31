@@ -1,0 +1,4816 @@
+[
+  {
+    "id": "phys-ball-range-001",
+    "task": "phys-ball-range-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Relative rolling distance",
+    "skill": "Motion and outcomes",
+    "duration": 12.7,
+    "mode": "Audio with opening video",
+    "source": "local-LT07",
+    "visible": 12.7,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "2.2",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "phys-ball-stop-001",
+    "task": "phys-ball-stop-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Final position on a tabletop",
+    "skill": "Quantitative estimation",
+    "duration": 14.2,
+    "mode": "Audio with opening video",
+    "source": "local-LT06",
+    "visible": 14.2,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "phys-bounce-count-001",
+    "task": "phys-bounce-count-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Bounce prediction",
+    "skill": "Exact counting",
+    "duration": 0.21,
+    "mode": "Audio only",
+    "source": "A6I3JI4vJv0",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "2.3"
+    ],
+    "ability_names": [
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "phys-bounce-time-001",
+    "task": "phys-bounce-time-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Bounce prediction",
+    "skill": "Quantitative estimation",
+    "duration": 0.3,
+    "mode": "Audio only",
+    "source": "A6I3JI4vJv0",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.1",
+      "2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Processing dense events",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-bounce-time-002",
+    "task": "phys-bounce-time-002",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "First rebound interval",
+    "skill": "Quantitative estimation",
+    "duration": 0.45,
+    "mode": "Audio only",
+    "source": "5rYrQHqoCHI",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-bounce-time-003",
+    "task": "phys-bounce-time-003",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Ranking rebound times",
+    "skill": "Sequence reconstruction",
+    "duration": 1.32,
+    "mode": "Audio only",
+    "source": "5rYrQHqoCHI",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-coin-slide-value-002",
+    "task": "phys-coin-slide-value-002",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Coin denomination from sliding friction",
+    "skill": "Sources and properties",
+    "duration": 0.44,
+    "mode": "Audio only",
+    "source": "local-LT03",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "phys-friction-coefficient-011",
+    "task": "phys-friction-coefficient-011",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Apparent kinetic friction from fingertip motion and sound",
+    "skill": "Numerical estimation",
+    "duration": 3.0,
+    "mode": "Audio with full video",
+    "source": "sens3-m11-p1",
+    "visible": 3.0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "phys-friction-coefficient-012",
+    "task": "phys-friction-coefficient-012",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Apparent kinetic friction from fingertip motion and sound",
+    "skill": "Numerical estimation",
+    "duration": 3.0,
+    "mode": "Audio with full video",
+    "source": "sens3-m42-p2",
+    "visible": 3.0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "phys-friction-coefficient-013",
+    "task": "phys-friction-coefficient-013",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Apparent kinetic friction in five fingertip sliding trials",
+    "skill": "Numerical estimation",
+    "duration": 15.0,
+    "mode": "Audio only",
+    "source": "sens3-audio-set-1",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "sources": [
+      "sens3-m29-p2",
+      "sens3-m12-p1",
+      "sens3-m37-p2",
+      "sens3-m17-p1",
+      "sens3-m28-p1"
+    ]
+  },
+  {
+    "id": "phys-friction-coefficient-014",
+    "task": "phys-friction-coefficient-014",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Apparent kinetic friction in five fingertip sliding trials",
+    "skill": "Numerical estimation",
+    "duration": 15.0,
+    "mode": "Audio only",
+    "source": "sens3-audio-set-2",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "sources": [
+      "sens3-m12-p2",
+      "sens3-m01-p2",
+      "sens3-m30-p2",
+      "sens3-m13-p2",
+      "sens3-m26-p1"
+    ]
+  },
+  {
+    "id": "phys-gold-impact-001",
+    "task": "phys-gold-impact-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Gold and gold-wrapped silver from impacts",
+    "skill": "Comparison and matching",
+    "duration": 7.2,
+    "mode": "Audio only",
+    "source": "bilibili-gold-a",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "BV12h41eYEaP",
+      "BV1GrUfzFEkP",
+      "BV1TT41167G5",
+      "BV1Rm421V7LH",
+      "BV1iU4y1o7Y3",
+      "BV13j6EYjEb1"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "phys-gold-impact-002",
+    "task": "phys-gold-impact-002",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Gold and gold-wrapped silver from impacts",
+    "skill": "Comparison and matching",
+    "duration": 7.2,
+    "mode": "Audio only",
+    "source": "bilibili-gold-b",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "BV1TZ4y1a7XH",
+      "BV1Rm421V7LH",
+      "BV13j6EYjEb1",
+      "BV15W4y1d7iq",
+      "BV1xT4y1U7So",
+      "BV1x64y157L5"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "phys-initial-water-001",
+    "task": "phys-initial-water-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Initial contents of a glass",
+    "skill": "Motion and outcomes",
+    "duration": 4.09,
+    "mode": "Audio only",
+    "source": "RQ194ARuq6E",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "3.1"
+    ],
+    "ability_names": [
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-pour-volume-001",
+    "task": "phys-pour-volume-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Pour volume estimation",
+    "skill": "Quantitative estimation",
+    "duration": 12.4,
+    "mode": "Audio only",
+    "source": "local-T01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-ramp-speed-001",
+    "task": "phys-ramp-speed-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Comparing speeds over equal intervals",
+    "skill": "Comparison and matching",
+    "duration": 3.35,
+    "mode": "Audio only",
+    "source": "6zHCRpwdmd4",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.2",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-resonator-001",
+    "task": "phys-resonator-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Identifying a resonating object",
+    "skill": "Sources and properties",
+    "duration": 12.5,
+    "mode": "Audio only",
+    "source": "Jrj8DGuUkcc",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "phys-sphere-count-001",
+    "task": "phys-sphere-count-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Counting poured steel balls",
+    "skill": "Exact counting",
+    "duration": 5.926,
+    "mode": "Audio only",
+    "source": "dwXpZrZmeKU",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "dwXpZrZmeKU"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.2",
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "phys-sugar-water-001",
+    "task": "phys-sugar-water-001",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Identifying sugar water from a tapped glass",
+    "skill": "Sources and properties",
+    "duration": 6.826667,
+    "mode": "Audio with full video",
+    "source": "local-SW01",
+    "visible": 6.833333,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-sugar-water-002",
+    "task": "phys-sugar-water-002",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Identifying sugar water from a tapped glass",
+    "skill": "Sources and properties",
+    "duration": 5.269333,
+    "mode": "Audio with full video",
+    "source": "local-SW02",
+    "visible": 5.266667,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "phys-water-level-002",
+    "task": "phys-water-level-002",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Inferring water level",
+    "skill": "Comparison and matching",
+    "duration": 6.0,
+    "mode": "Audio only",
+    "source": "P5D5R19obAE",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "phys",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "med-beat-tracking-001",
+    "task": "med-beat-tracking-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Tracking heart rhythm events",
+    "skill": "Temporal localization",
+    "duration": 198.0,
+    "mode": "Audio only",
+    "source": "FMCXYtLCbRI",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "med",
+    "abilities": [
+      "2.1",
+      "1.2.2",
+      "2.3",
+      "1.3"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Subtle timing differences",
+      "Processing dense events",
+      "Faint sounds under masking"
+    ]
+  },
+  {
+    "id": "med-cycling-heart-rate-002",
+    "task": "med-cycling-heart-rate-002",
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Heart rate during cycling",
+    "abilities": [
+      "1.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Quantitative estimation",
+    "duration": 30.0,
+    "mode": "Audio with full video",
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "source": "local-R4N072",
+    "visible": 30.0,
+    "explore": true
+  },
+  {
+    "id": "med-infant-cry-001",
+    "task": "med-infant-cry-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Infant cry classification",
+    "skill": "Comparison and matching",
+    "duration": 40.0,
+    "mode": "Audio only",
+    "source": "enes1a-ae8c5da1c9c2",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "enes1a-ae8c5da1c9c2",
+      "enes1a-a88747316f18",
+      "enes1a-bcc388b7edb2",
+      "enes1a-0f2aef4e7782"
+    ],
+    "domain": "med",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "med-infant-cry-002",
+    "task": "med-infant-cry-002",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Infant cry classification",
+    "skill": "Comparison and matching",
+    "duration": 40.0,
+    "mode": "Audio only",
+    "source": "enes1a-3bea45d92cbc",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "enes1a-3bea45d92cbc",
+      "enes1a-eb0ec3f961cf",
+      "enes1a-9045f63ce747",
+      "enes1a-9cadc511eec1"
+    ],
+    "domain": "med",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "med-infant-cry-003",
+    "task": "med-infant-cry-003",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Infant cry classification",
+    "skill": "Comparison and matching",
+    "duration": 40.0,
+    "mode": "Audio only",
+    "source": "enes1a-713dc43bb590",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "enes1a-713dc43bb590",
+      "enes1a-57b44318b3ef",
+      "enes1a-68e6c65acb49",
+      "enes1a-8a5bf79c4222"
+    ],
+    "domain": "med",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "med-infant-needs-001",
+    "task": "med-infant-needs-001",
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Audiovisual infant cry classification",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Inferring a recorded need from facial movements and crying",
+    "duration": 10.56,
+    "mode": "Audio with full video",
+    "source": "infant-episodes-bcg001",
+    "sources": [
+      "J_lRfoUQsew",
+      "9PUzzRWgCVQ",
+      "KIdRgv475Pw"
+    ],
+    "visible": 10.56,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ]
+  },
+  {
+    "id": "med-infant-needs-002",
+    "task": "med-infant-needs-002",
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Audiovisual infant cry classification",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Inferring a recorded need from facial movements and crying",
+    "duration": 10.56,
+    "mode": "Audio with full video",
+    "source": "infant-episodes-bcg002",
+    "sources": [
+      "7NLp9xswCJI",
+      "H587HBMMyks",
+      "ugHjU43cJ8Y"
+    ],
+    "visible": 10.56,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ]
+  },
+  {
+    "id": "med-infant-needs-003",
+    "task": "med-infant-needs-003",
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Audiovisual infant cry classification",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Inferring a recorded need from facial movements and crying",
+    "duration": 10.56,
+    "mode": "Audio with full video",
+    "source": "infant-episodes-bcg003",
+    "sources": [
+      "QQum-pgz794",
+      "9MDokkfGnFk",
+      "axMQRBZqNEE"
+    ],
+    "visible": 10.56,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ]
+  },
+  {
+    "id": "med-lung-match-001",
+    "task": "med-lung-match-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Matching lung sounds",
+    "skill": "Sound classification",
+    "duration": 23.35,
+    "mode": "Audio only",
+    "source": "xxVvxdoAUPk",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "med",
+    "abilities": [
+      "1.2.3",
+      "3.2",
+      "2.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Linking cues over time"
+    ]
+  },
+  {
+    "id": "med-monitor-rate-001",
+    "task": "med-monitor-rate-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Reconstructing simulated monitor readings",
+    "skill": "Numerical estimation",
+    "duration": 30.9,
+    "mode": "Audio only",
+    "source": "kvo53rg9uEw",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "med",
+    "abilities": [
+      "2.2",
+      "2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "med-rppg-seated-001",
+    "task": "med-rppg-seated-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Heart rate of a seated speaker",
+    "skill": "Numerical estimation",
+    "duration": 30,
+    "mode": "Audio with full video",
+    "source": "qRHNGbKBCz4",
+    "visible": 30,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "med",
+    "abilities": [
+      "1.2.2",
+      "2.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time"
+    ]
+  },
+  {
+    "id": "med-snoring-posture-001",
+    "task": "med-snoring-posture-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Snoring and sleep posture",
+    "skill": "Comparison and matching",
+    "duration": 24.35,
+    "mode": "Audio only",
+    "source": "ZJ_tTtWRD34",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "med",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "med-speech-language-001",
+    "task": "med-speech-language-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Spoken language in conversation",
+    "skill": "Sound classification",
+    "duration": 36.4,
+    "mode": "Audio only",
+    "source": "3oef68YabD0",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "med",
+    "abilities": [
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "med-throat-overlap-001",
+    "task": "med-throat-overlap-001",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Overlapping throat sounds",
+    "skill": "Comparison and matching",
+    "duration": 19.0,
+    "mode": "Audio only",
+    "media": [
+      "input.wav"
+    ],
+    "visible": 0,
+    "sources": [
+      "HSD002_S1_Fluid_CLIP0002.mat",
+      "HSD002_S1_Solid_CLIP0001.mat",
+      "HSD002_S1_Saliva_CLIP0001.mat",
+      "HSD002_S1_Cough_CLIP0001.mat",
+      "HSD002_S1_ThroatClearing_CLIP0001.mat"
+    ],
+    "source": "HSD002_S1_Fluid_CLIP0002.mat",
+    "explore": false,
+    "domain": "med",
+    "abilities": [
+      "1.3",
+      "2.2",
+      "1.2.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Subtle timing differences"
+    ]
+  },
+  {
+    "id": "bio-animal-footsteps-001",
+    "task": "bio-animal-footsteps-001",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Identifying an animal across surfaces",
+    "skill": "Sources and properties",
+    "duration": 4.73,
+    "mode": "Audio only",
+    "source": "abvUJBFLTpE",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "abvUJBFLTpE"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-bark-mimicry-001",
+    "task": "bio-bark-mimicry-001",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Bark mimicry",
+    "skill": "Sources and properties",
+    "duration": 48.0,
+    "mode": "Audio only",
+    "source": "NGT2KFko9_U",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "NGT2KFko9_U",
+      "dtlAbiQik78",
+      "5r8HR7BSWqE",
+      "NOJ98xF5oQs",
+      "OWBpccB5KhA",
+      "jrW_-blb3sw",
+      "peIfrdYkPvw",
+      "HZq4i63kPzs",
+      "CX7V6V2EQLM",
+      "56shT3uQlrM",
+      "VTMw1EjDjdc",
+      "NIgVfFu9PqU",
+      "QucEKY4Ypso",
+      "ILdrO82aQRM",
+      "cfFxRp-jJFA",
+      "ab1se0dkeCU"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-bird-mixture-001",
+    "task": "bio-bird-mixture-001",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mixed bird calls",
+    "skill": "Sources and properties",
+    "duration": 4.65,
+    "mode": "Audio only",
+    "source": "LUMI4yO8g88",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "LUMI4yO8g88"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.3",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-bird-mixture-002",
+    "task": "bio-bird-mixture-002",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mixed bird calls",
+    "skill": "Sources and properties",
+    "duration": 4.65,
+    "mode": "Audio only",
+    "source": "LUMI4yO8g88",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "LUMI4yO8g88"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.3",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-bird-mixture-003",
+    "task": "bio-bird-mixture-003",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Identifying multiple bird species",
+    "skill": "Sources and properties",
+    "duration": 5.2,
+    "mode": "Audio only",
+    "source": "LUMI4yO8g88",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "LUMI4yO8g88"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-chopper-ingredient-001",
+    "task": "bio-chopper-ingredient-001",
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Food processing sounds",
+    "abilities": [
+      "1.2.3",
+      "1.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Sound classification",
+    "duration": 16.0,
+    "mode": "Audio only",
+    "media": [
+      "input.wav"
+    ],
+    "source": "local-R4N070",
+    "visible": 0,
+    "explore": true
+  },
+  {
+    "id": "bio-chopper-ingredient-002",
+    "task": "bio-chopper-ingredient-002",
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Food processing sounds",
+    "abilities": [
+      "1.2.3",
+      "1.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Sound classification",
+    "duration": 16.0,
+    "mode": "Audio only",
+    "media": [
+      "input.wav"
+    ],
+    "source": "local-R4N071",
+    "visible": 0,
+    "explore": true
+  },
+  {
+    "id": "bio-chopper-pair-001",
+    "task": "bio-chopper-pair-001",
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Food processing sounds",
+    "abilities": [
+      "1.2.3",
+      "1.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Sound classification",
+    "duration": 43.0,
+    "mode": "Audio only",
+    "media": [
+      "input.wav"
+    ],
+    "source": "local-1226-4-pair",
+    "sources": [
+      "1226-4-trial-1",
+      "1226-4-trial-2"
+    ],
+    "visible": 0,
+    "explore": true
+  },
+  {
+    "id": "bio-food-prep-001",
+    "task": "bio-food-prep-001",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Ingredient and knife cut",
+    "skill": "Sources and properties",
+    "duration": 8.0,
+    "mode": "Audio only",
+    "source": "zgUF7l2UG5M",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "bio-food-prep-002",
+    "task": "bio-food-prep-002",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Final cut shape",
+    "skill": "Cause and state",
+    "duration": 81.65,
+    "mode": "Audio only",
+    "source": "u7xReZSMMt8",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "u7xReZSMMt8"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "2.1",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "bio-food-prep-006",
+    "task": "bio-food-prep-006",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Matching chopping sounds to ingredients",
+    "skill": "Comparison and matching",
+    "duration": 11.64,
+    "mode": "Audio with still images",
+    "source": "mnJewFAksAQ",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "image1.jpg",
+      "image2.jpg"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-frog-chorus-001",
+    "task": "bio-frog-chorus-001",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Animal vocalization",
+    "skill": "Tracking one caller in an overlapping chorus from a synchronized visual reference",
+    "duration": 19.0,
+    "mode": "Audio with full video",
+    "source": "commons-c4ad5bd829303ab8",
+    "visible": 19,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "commons-c4ad5bd829303ab8"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.3",
+      "2.1",
+      "2.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "bio-mosquito-flight-001",
+    "task": "bio-mosquito-flight-001",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mosquito flight tones",
+    "skill": "Sources and properties",
+    "duration": 4.6,
+    "mode": "Audio only",
+    "source": "AAA003277",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "AAA003277",
+      "AAA001348",
+      "AAA001673",
+      "AAA001057",
+      "AAA003517",
+      "AAA002963"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-mosquito-flight-002",
+    "task": "bio-mosquito-flight-002",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mosquito flight tones",
+    "skill": "Sources and properties",
+    "duration": 4.6,
+    "mode": "Audio only",
+    "source": "AAA003839",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "AAA003839",
+      "AAA001634",
+      "AAA003643",
+      "AAA001620",
+      "AAA002623",
+      "AAA002208"
+    ],
+    "domain": "bio",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "bio-watermelon-ripeness-001",
+    "task": "bio-watermelon-ripeness-001",
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Watermelon ripeness from synchronized knocks",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Predicting the demonstrated ripeness of the melon whose taps match the sound",
+    "duration": 39.6,
+    "mode": "Audio with full video",
+    "source": "watermelon-knocks-4pairs-20261229",
+    "sources": [
+      "BV1Kbugz2ER4",
+      "BV1c5VR6bERe",
+      "BV1HwgD6gEy6",
+      "BV1egLw6MEmq"
+    ],
+    "visible": 39.6,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ]
+  },
+  {
+    "id": "ind-banknote-count-001",
+    "task": "ind-banknote-count-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Counting banknotes",
+    "skill": "Exact counting",
+    "duration": 6.025,
+    "mode": "Audio only",
+    "source": "BhG8L9bfBgM",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "BhG8L9bfBgM"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "ind-component-detachment-001",
+    "task": "ind-component-detachment-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Forecasting component detachment",
+    "skill": "Cause and state",
+    "duration": 35.5,
+    "mode": "Audio only",
+    "source": "X21B_ViwsL0",
+    "sources": [
+      "X21B_ViwsL0",
+      "PvglJ7Z57Sw",
+      "gZ6OZK2Qu60",
+      "dq6T5BojXc8",
+      "0kPwBHhGgoY",
+      "ZlnhGRr6INQ",
+      "xyMTKKDkCDk",
+      "t0I5U0zbfPc"
+    ],
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "ind-engine-fault-001",
+    "task": "ind-engine-fault-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine diagnostics",
+    "skill": "Cause and state",
+    "duration": 15.0,
+    "mode": "Audio only",
+    "source": "KdGA1vlmB4A",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "ind-engine-fault-003",
+    "task": "ind-engine-fault-003",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine diagnostics",
+    "skill": "Cause and state",
+    "duration": 9.0,
+    "mode": "Audio with still images",
+    "source": "pQyeTUqgSaY",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "image1.jpg",
+      "image2.jpg",
+      "image3.jpg"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "ind-engine-fault-005",
+    "task": "ind-engine-fault-005",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine diagnostics",
+    "skill": "Cause and state",
+    "duration": 14.0,
+    "mode": "Audio only",
+    "source": "pQyeTUqgSaY",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "ind-gear-teeth-001",
+    "task": "ind-gear-teeth-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Tooth counts of meshing gears",
+    "skill": "Quantitative estimation",
+    "duration": 6.35,
+    "mode": "Audio only",
+    "source": "QwXK4e4uqXY",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "QwXK4e4uqXY"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "ind-ignition-time-001",
+    "task": "ind-ignition-time-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Engine starting state",
+    "skill": "Quantitative estimation",
+    "duration": 9.7,
+    "mode": "Audio with opening video",
+    "source": "eoLjptU7cAQ",
+    "visible": 2.8,
+    "explore": false,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.1",
+      "2.1",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "ind-sewing-layers-001",
+    "task": "ind-sewing-layers-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Fabric layers being sewn",
+    "skill": "Sources and properties",
+    "duration": 4.9,
+    "mode": "Audio only",
+    "source": "fhiW0a94DvM",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "fhiW0a94DvM"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "ind-sewing-layers-002",
+    "task": "ind-sewing-layers-002",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Fabric layers being sewn",
+    "skill": "Sources and properties",
+    "duration": 9.0,
+    "mode": "Audio only",
+    "source": "local-LT01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "ind-sewing-layers-003",
+    "task": "ind-sewing-layers-003",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Fabric layers being sewn",
+    "skill": "Sources and properties",
+    "duration": 9.0,
+    "mode": "Audio only",
+    "source": "local-LT02",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "ind-tap-map-001",
+    "task": "ind-tap-map-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Mapping a hidden pattern by tapping",
+    "skill": "Combine a shuffled sequence of probe positions with recorded tap sounds to reconstruct a hidden grid pattern.",
+    "duration": 51,
+    "mode": "Audio with full video",
+    "source": "VgrMJK9DZLY",
+    "visible": 51,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "ind-tap-map-002",
+    "task": "ind-tap-map-002",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Mapping a hidden pattern by tapping",
+    "skill": "Combine a shuffled sequence of probe positions with recorded tap sounds to reconstruct a hidden grid pattern.",
+    "duration": 25,
+    "mode": "Audio with full video",
+    "source": "VgrMJK9DZLY",
+    "visible": 25,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "ind-tap-map-003",
+    "task": "ind-tap-map-003",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Mapping a hidden pattern by tapping",
+    "skill": "Combine a shuffled sequence of probe positions with recorded tap sounds to reconstruct a hidden grid pattern.",
+    "duration": 5,
+    "mode": "Audio with full video",
+    "source": "VgrMJK9DZLY",
+    "visible": 5,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "ind-tap-map-004",
+    "task": "ind-tap-map-004",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Mapping a hidden pattern by tapping",
+    "skill": "Combine a shuffled sequence of probe positions with recorded tap sounds to reconstruct a hidden grid pattern.",
+    "duration": 3,
+    "mode": "Audio with full video",
+    "source": "VgrMJK9DZLY",
+    "visible": 3,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "ind-vehicle-gear-001",
+    "task": "ind-vehicle-gear-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Vehicle gear selection",
+    "skill": "Cause and state",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "porsche-312184",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "ind-vehicle-gear-004",
+    "task": "ind-vehicle-gear-004",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Vehicle gear selection",
+    "skill": "Cause and state",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "porsche-194224",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "ind-gear-motion-001",
+    "task": "ind-gear-motion-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Gear motion and mechanical sound",
+    "skill": "Cross-modal timing and mechanical inference",
+    "duration": 67,
+    "mode": "Audio with full video",
+    "source": "youtube-lathe-gear-motion-001",
+    "visible": 67,
+    "explore": false,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "O4DdWpJ3NMk",
+      "cVvaIR7Ygn0",
+      "YV4GVmT4S94",
+      "_U_I8pO6gNQ"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "ind-train-impact-001",
+    "task": "ind-train-impact-001",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Train wheel impact localization",
+    "skill": "Matching repeated impacts to passing railcars",
+    "duration": 45.5,
+    "mode": "Audio with full video",
+    "source": "youtube-train-impact-pair-001",
+    "visible": 45.5,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "gzSi6wJxO9I",
+      "aAMHtyORYQo"
+    ],
+    "domain": "ind",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "geo-lift-stops-001",
+    "task": "geo-lift-stops-001",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Floor display before arrival",
+    "skill": "Sequence reconstruction",
+    "duration": 46.5,
+    "mode": "Audio only",
+    "source": "qeQmela5KBA",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "geo-metro-identify-001",
+    "task": "geo-metro-identify-001",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Rail line and train model",
+    "skill": "Sources and properties",
+    "duration": 12.2,
+    "mode": "Audio only",
+    "source": "rf31bArHywU",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "rf31bArHywU"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "geo-metro-identify-002",
+    "task": "geo-metro-identify-002",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "City and metro line",
+    "skill": "Sources and properties",
+    "duration": 11.1,
+    "mode": "Audio only",
+    "source": "G2ma7cBOOLs",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "G2ma7cBOOLs"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "geo-metro-identify-003",
+    "task": "geo-metro-identify-003",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Train model and station",
+    "skill": "Sources and properties",
+    "duration": 9.0,
+    "mode": "Audio only",
+    "source": "IK0QUyyn3So",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "IK0QUyyn3So"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "geo-metro-identify-004",
+    "task": "geo-metro-identify-004",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Rail line and train model",
+    "skill": "Sources and properties",
+    "duration": 8.0,
+    "mode": "Audio only",
+    "source": "axZj2r-c46k",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "axZj2r-c46k"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "geo-sky-location-004",
+    "task": "geo-sky-location-004",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Outdoor recording location",
+    "skill": "Inferring the recording setting from sky and sound",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "commons-105267911",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "sources": [
+      "commons-105267911",
+      "commons-75836042",
+      "commons-121919960"
+    ]
+  },
+  {
+    "id": "geo-sky-map-001",
+    "task": "geo-sky-map-001",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "commons-125182831",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "sources": [
+      "commons-125182831",
+      "commons-72951969",
+      "commons-110413294"
+    ]
+  },
+  {
+    "id": "geo-sky-map-002",
+    "task": "geo-sky-map-002",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "commons-4526813",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "sources": [
+      "commons-4526813",
+      "commons-178835387",
+      "commons-190662799"
+    ]
+  },
+  {
+    "id": "geo-sky-map-003",
+    "task": "geo-sky-map-003",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "commons-165929346",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "sources": [
+      "commons-165929346",
+      "commons-28921148",
+      "commons-171886190"
+    ]
+  },
+  {
+    "id": "geo-sky-map-004",
+    "task": "geo-sky-map-004",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "duration": 24,
+    "mode": "Audio with full video",
+    "source": "commons-27789446",
+    "visible": 24,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "sources": [
+      "commons-27789446",
+      "commons-37312381",
+      "commons-27334866"
+    ]
+  },
+  {
+    "id": "geo-soundscape-002",
+    "task": "geo-soundscape-002",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Setting and time of day",
+    "skill": "Sources and properties",
+    "duration": 8.0,
+    "mode": "Audio only",
+    "source": "61HtaXtdImU",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "61HtaXtdImU"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "geo-soundscape-003",
+    "task": "geo-soundscape-003",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Setting and time of day",
+    "skill": "Sources and properties",
+    "duration": 8.0,
+    "mode": "Audio only",
+    "source": "VTEnMWocAl4",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "VTEnMWocAl4"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "geo-wind-direction-001",
+    "task": "geo-wind-direction-001",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Wind and running direction",
+    "skill": "Estimating reported wind origin and running heading",
+    "duration": 6,
+    "mode": "Audio with full video",
+    "source": "deovr-9cp61c",
+    "visible": 6,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "deovr-9cp61c"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "geo-wind-direction-002",
+    "task": "geo-wind-direction-002",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Wind and running direction",
+    "skill": "Matching the louder low-frequency recording to a running direction",
+    "duration": 12.5,
+    "mode": "Audio with full video",
+    "source": "deovr-2u8ncp",
+    "visible": 12.5,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "deovr-2u8ncp"
+    ],
+    "domain": "geo",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "sport-badminton-contact-001",
+    "task": "sport-badminton-contact-001",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Tracking doubles players",
+    "skill": "Exact counting",
+    "duration": 5.68,
+    "mode": "Audio with opening video",
+    "source": "QToG6GPBlFQ",
+    "visible": 1.0,
+    "explore": false,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.2.1",
+      "1.3",
+      "2.2",
+      "2.3",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "sport-badminton-contact-002",
+    "task": "sport-badminton-contact-002",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Tracking doubles players",
+    "skill": "Exact counting",
+    "duration": 5.2,
+    "mode": "Audio only",
+    "source": "local-badminton-34600585265",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "2.2",
+      "2.3",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "sport-basket-time-001",
+    "task": "sport-basket-time-001",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Basketball shot outcome",
+    "skill": "Quantitative estimation",
+    "duration": 4.6,
+    "mode": "Audio with opening video",
+    "source": "N7RNoleA7Sk",
+    "visible": 1.6,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "sport-basketball-route-001",
+    "task": "sport-basketball-route-001",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Complex basketball trajectory",
+    "skill": "Sequence reconstruction",
+    "duration": 5.68,
+    "mode": "Audio only",
+    "source": "dLexm3rgRxA",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "2.1",
+      "3.1",
+      "3.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing actions",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "sport-billiards-motion-001",
+    "task": "sport-billiards-motion-001",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Billiard ball collision",
+    "skill": "Motion and outcomes",
+    "duration": 0.44,
+    "mode": "Audio only",
+    "source": "Ypu3DbDg8ws",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "sport-identify-003",
+    "task": "sport-identify-003",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Sport identification",
+    "skill": "Sources and properties",
+    "duration": 8.0,
+    "mode": "Audio only",
+    "source": "kUTzDAu0O48",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "sport-identify-006",
+    "task": "sport-identify-006",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Sport identification",
+    "skill": "Sources and properties",
+    "duration": 4.8,
+    "mode": "Audio only",
+    "source": "W1Dd7IwCyww",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "sport-identify-013",
+    "task": "sport-identify-013",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Sport identification",
+    "skill": "Sources and properties",
+    "duration": 20.0,
+    "mode": "Audio only",
+    "source": "vQqdJ-xAV3M",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "sport-skating-motion-002",
+    "task": "sport-skating-motion-002",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Skating direction and turn",
+    "skill": "Motion and outcomes",
+    "duration": 25.5,
+    "mode": "Audio with opening video",
+    "source": "local-LT08",
+    "visible": 9.6,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.2.1",
+      "1.3",
+      "2.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "sport-table-tennis-target-001",
+    "task": "sport-table-tennis-target-001",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Table tennis bounce location",
+    "skill": "Motion and outcomes",
+    "duration": 0.055,
+    "mode": "Audio only",
+    "source": "bOi89_jjzxE",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "bOi89_jjzxE"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "sport-tt-corner-002",
+    "task": "sport-tt-corner-002",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Identifying a corner from an onboard recording",
+    "skill": "Sources and properties",
+    "duration": 46.0,
+    "mode": "Audio with still images",
+    "source": "local-LT09",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "image1.jpg"
+    ],
+    "domain": "sport",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-cup-shot-001",
+    "task": "game-cup-shot-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Trajectory endpoint",
+    "skill": "Motion and outcomes",
+    "duration": 2.98,
+    "mode": "Audio with opening video",
+    "source": "8KchvAuKjMc",
+    "visible": 2.133333,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "3.1"
+    ],
+    "ability_names": [
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-dice-compare-001",
+    "task": "game-dice-compare-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Counting multiple groups",
+    "skill": "Comparison and matching",
+    "duration": 2.4,
+    "mode": "Audio only",
+    "source": "DcoHkXgoDeM",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "game-dice-count-001",
+    "task": "game-dice-count-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Counting dice in a cup",
+    "skill": "Exact counting",
+    "duration": 9.38,
+    "mode": "Audio only",
+    "source": "1DZ_b29KAys",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "game",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "game-dice-count-002",
+    "task": "game-dice-count-002",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Counting dice in a cup",
+    "skill": "Exact counting",
+    "duration": 4.28,
+    "mode": "Audio only",
+    "source": "R03",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "game",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "game-dice-face-004",
+    "task": "game-dice-face-004",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Final value of a single die",
+    "skill": "Motion and outcomes",
+    "duration": 12.865,
+    "mode": "Audio only",
+    "source": "R01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-dice-face-014",
+    "task": "game-dice-face-014",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Initial values of four dice",
+    "skill": "Motion and outcomes",
+    "duration": 10.233979166666666,
+    "mode": "Audio with full video",
+    "source": "R03",
+    "visible": 10.233979166666666,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-dice-face-015",
+    "task": "game-dice-face-015",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Initial dice values by color",
+    "skill": "Motion and outcomes",
+    "duration": 10.0041875,
+    "mode": "Audio with full video",
+    "source": "R04",
+    "visible": 10.0041875,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-dice-face-016",
+    "task": "game-dice-face-016",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Initial value of a single die",
+    "skill": "Cause and state",
+    "duration": 8.715354166666666,
+    "mode": "Audio with full video",
+    "source": "R02",
+    "visible": 8.715354166666666,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-dice-material-face-001",
+    "task": "game-dice-material-face-001",
+    "l2": "Value of the distinct die",
+    "skill": "Motion and outcomes",
+    "duration": 10.9013333,
+    "mode": "Audio only",
+    "visible": 0,
+    "source": "R04",
+    "sources": [
+      "R04"
+    ],
+    "media": [
+      "input.wav"
+    ],
+    "explore": true,
+    "domain": "game",
+    "l1": "Games, Magic and Puzzles",
+    "chapter": 7,
+    "abilities": [
+      "1.2.3",
+      "2.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Tracking multiple sources"
+    ]
+  },
+  {
+    "id": "game-dice-material-face-002",
+    "task": "game-dice-material-face-002",
+    "l2": "Values of the remaining dice",
+    "skill": "Motion and outcomes",
+    "duration": 10.9013333,
+    "mode": "Audio only",
+    "visible": 0,
+    "source": "R04",
+    "sources": [
+      "R04"
+    ],
+    "media": [
+      "input.wav"
+    ],
+    "explore": true,
+    "domain": "game",
+    "l1": "Games, Magic and Puzzles",
+    "chapter": 7,
+    "abilities": [
+      "1.2.3",
+      "2.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Tracking multiple sources"
+    ]
+  },
+  {
+    "id": "game-domino-branches-001",
+    "task": "game-domino-branches-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Domino branch count",
+    "skill": "Exact counting",
+    "duration": 5.9946667,
+    "mode": "Audio only",
+    "source": "local-LD01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LD01"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.1",
+      "2.2",
+      "2.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-domino-finish-001",
+    "task": "game-domino-finish-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Domino chain reaction",
+    "skill": "Quantitative estimation",
+    "duration": 0.27,
+    "mode": "Audio with still images",
+    "source": "GD0ISRtp7wk",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "image1.jpg"
+    ],
+    "domain": "game",
+    "abilities": [
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-domino-finish-003",
+    "task": "game-domino-finish-003",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Domino branch completion order",
+    "skill": "Sequence reconstruction",
+    "duration": 5.9946667,
+    "mode": "Audio only",
+    "source": "local-LD01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LD01"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.1",
+      "1.2.1",
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "3.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-domino-row-count-001",
+    "task": "game-domino-row-count-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Domino count by branch",
+    "skill": "Exact counting",
+    "duration": 5.9946667,
+    "mode": "Audio only",
+    "source": "local-LD01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LD01"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.1",
+      "1.2.2",
+      "2.2",
+      "2.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-marble-bell-001",
+    "task": "game-marble-bell-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Track direction",
+    "skill": "Motion and outcomes",
+    "duration": 6.4,
+    "mode": "Audio with opening video",
+    "source": "y4fQwKaSGcY",
+    "visible": 2.8,
+    "explore": false,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "2.1",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "game-maze-route-001",
+    "task": "game-maze-route-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Reconstructing walls in a wraparound maze",
+    "skill": "Sequence reconstruction",
+    "duration": 150.0937917,
+    "mode": "Audio only",
+    "source": "dfUaEDO3qoo",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "dfUaEDO3qoo"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.1",
+      "1.2.2",
+      "2.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-maze-sweeps-001",
+    "task": "game-maze-sweeps-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Ball trajectories",
+    "skill": "Infer when the center of a rolling ball passes the rim of a hole from the timing of the drop and landing.",
+    "duration": 9.783479166666666,
+    "mode": "Audio with full video",
+    "source": "source-7980ce60cfac292d",
+    "visible": 9.783333333333333,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "source-7980ce60cfac292d"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "game-roulette-001",
+    "task": "game-roulette-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Roulette pocket prediction",
+    "skill": "Motion and outcomes",
+    "duration": 30,
+    "mode": "Audio and masked video",
+    "source": "O_5cegbqqio",
+    "visible": 30,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-roulette-002",
+    "task": "game-roulette-002",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Roulette pocket prediction",
+    "skill": "Motion and outcomes",
+    "duration": 30,
+    "mode": "Audio and masked video",
+    "source": "O_5cegbqqio",
+    "visible": 30,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "game",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "game-tabletop-identify-001",
+    "task": "game-tabletop-identify-001",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Sport identification",
+    "skill": "Sources and properties",
+    "duration": 4.3,
+    "mode": "Audio only",
+    "source": "XDD6FcaSmzk",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "game",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "music-missing-performer-001",
+    "task": "music-missing-performer-001",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Ensemble performance",
+    "skill": "Matching playing gestures to individual parts in a mix",
+    "duration": 48.581867,
+    "mode": "Audio with full video",
+    "source": "urmp-12",
+    "visible": 48.581867,
+    "explore": false,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "music",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ],
+    "sources": [
+      "urmp-12",
+      "urmp-08",
+      "urmp-06",
+      "urmp-31",
+      "urmp-14",
+      "urmp-44"
+    ]
+  },
+  {
+    "id": "music-nonet-seating-001",
+    "task": "music-nonet-seating-001",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Locating players in a mixed nonet",
+    "skill": "Spatial localization",
+    "duration": 30.0,
+    "mode": "Audio with still images",
+    "source": "6AhLXBTZ-8E",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "image1.jpg"
+    ],
+    "domain": "music",
+    "abilities": [
+      "1.2.1",
+      "2.2",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "music-score-deviation-001",
+    "task": "music-score-deviation-001",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Score deviations",
+    "skill": "Sequence reconstruction",
+    "duration": 4.0,
+    "mode": "Audio only",
+    "source": "j0FynYzQvcM",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "j0FynYzQvcM",
+      "ksw2dD-lW6M"
+    ],
+    "domain": "music",
+    "abilities": [
+      "1.3",
+      "2.1",
+      "2.2",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "music-sustain-pedal-002",
+    "task": "music-sustain-pedal-002",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Note attacks and sustain pedal",
+    "skill": "Comparison and matching",
+    "duration": 0.874,
+    "mode": "Audio only",
+    "source": "dgrZNnV6nSI",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "dgrZNnV6nSI"
+    ],
+    "domain": "music",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "music-tap-dance-001",
+    "task": "music-tap-dance-001",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Counting tap dancers",
+    "skill": "Exact counting",
+    "duration": 11.0,
+    "mode": "Audio only",
+    "source": "qBG6QNW4ca0",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "music",
+    "abilities": [
+      "1.2.2",
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "music-wind-seating-001",
+    "task": "music-wind-seating-001",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Locating wind instruments",
+    "skill": "Spatial localization",
+    "duration": 80.0,
+    "mode": "Audio with still images",
+    "source": "gdcwebcasts.201204mus2000",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "image1.jpg"
+    ],
+    "domain": "music",
+    "abilities": [
+      "1.2.1",
+      "2.2",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "comm-braille-input-001",
+    "task": "comm-braille-input-001",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Continuous braille transcription",
+    "skill": "Content decoding",
+    "duration": 6.33,
+    "mode": "Audio only",
+    "source": "IMJeWOgiOtM",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "IMJeWOgiOtM"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "2.1",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-dialect-quote-001",
+    "task": "comm-dialect-quote-001",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Dialect and quoted price",
+    "skill": "Content decoding",
+    "duration": 4.2,
+    "mode": "Audio only",
+    "source": "kMzjuyXFVak",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "kMzjuyXFVak"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "comm-handwriting-001",
+    "task": "comm-handwriting-001",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Handwritten character recognition",
+    "skill": "Content decoding",
+    "duration": 30.05,
+    "mode": "Audio only",
+    "source": "4ttxqFcjo8Y",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-handwriting-002",
+    "task": "comm-handwriting-002",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Reconstructing handwritten text",
+    "skill": "Sources and properties",
+    "duration": 8.97,
+    "mode": "Audio only",
+    "source": "LD3Ts0sHI5Y",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-handwriting-004",
+    "task": "comm-handwriting-004",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Handwriting, punctuation and drawings",
+    "skill": "Sequence reconstruction",
+    "duration": 6.94,
+    "mode": "Audio only",
+    "source": "1rikzMesG_E",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-keyboard-text-001",
+    "task": "comm-keyboard-text-001",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Keystroke transcription",
+    "skill": "Content decoding",
+    "duration": 2.24,
+    "mode": "Audio only",
+    "source": "XN_HwPFPSeE",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-keyboard-text-002",
+    "task": "comm-keyboard-text-002",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Keystroke transcription",
+    "skill": "Content decoding",
+    "duration": 0.28,
+    "mode": "Audio only",
+    "source": "XBh-qFWqsiU",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "XBh-qFWqsiU"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-keyboard-text-003",
+    "task": "comm-keyboard-text-003",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Transcribing overlapping keyboards",
+    "skill": "Content decoding",
+    "duration": 2.297,
+    "mode": "Audio only",
+    "source": "QnlRPLJbPnE",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "QnlRPLJbPnE",
+      "REHL1B5QOMg"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.1",
+      "1.2.2",
+      "1.2.3",
+      "2.2",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-rotary-dial-001",
+    "task": "comm-rotary-dial-001",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Decoding a rotary dial",
+    "skill": "Content decoding",
+    "duration": 20.08,
+    "mode": "Audio with opening video",
+    "source": "Mu6Y6rQz61I",
+    "visible": 2.5,
+    "explore": false,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.2.2",
+      "2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Processing dense events",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "comm-scroll-divider-001",
+    "task": "comm-scroll-divider-001",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Scrolling a document",
+    "skill": "Transfer the visible distance per wheel detent and the page pitch to a sequence of uneven scrolls.",
+    "duration": 3.1666666666666665,
+    "mode": "Audio with full video",
+    "source": "source-75e4289b96f75e68",
+    "visible": 3.1666666666666674,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "source-75e4289b96f75e68"
+    ],
+    "domain": "comm",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Processing dense events",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-box-cushioning-001",
+    "task": "forensics-box-cushioning-001",
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Identifying protective packaging from box impacts",
+    "abilities": [
+      "1.2.1",
+      "1.2.3",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ],
+    "skill": "Sources and properties",
+    "duration": 6.0,
+    "mode": "Audio with full video",
+    "source": "local-box-cushioning-001",
+    "sources": [
+      "local-box-drop-01",
+      "local-box-drop-04",
+      "local-box-drop-02",
+      "local-box-drop-03"
+    ],
+    "visible": 6.0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ]
+  },
+  {
+    "id": "forensics-box-cushioning-002",
+    "task": "forensics-box-cushioning-002",
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Identifying protective packaging from box impacts",
+    "abilities": [
+      "1.2.1",
+      "1.2.3",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ],
+    "skill": "Sources and properties",
+    "duration": 6.0,
+    "mode": "Audio with full video",
+    "source": "local-box-cushioning-002",
+    "sources": [
+      "local-box-drop-04",
+      "local-box-drop-04",
+      "local-box-drop-02",
+      "local-box-drop-02"
+    ],
+    "visible": 6.0,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ]
+  },
+  {
+    "id": "forensics-fastener-looseness-001",
+    "task": "forensics-fastener-looseness-001",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Identifying a loose wheel nut",
+    "skill": "Comparison and matching",
+    "duration": 2.36,
+    "mode": "Audio only",
+    "source": "_tGawC5jIuM",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "forensics-iced-branch-002",
+    "task": "forensics-iced-branch-002",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting another branch break",
+    "skill": "Motion and outcomes",
+    "duration": 15.7,
+    "mode": "Audio only",
+    "source": "VOoZL8C5Ewc",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-iced-branch-av-002",
+    "task": "forensics-iced-branch-av-002",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting another branch break",
+    "skill": "Motion and outcomes",
+    "duration": 15.7,
+    "mode": "Audio with full video",
+    "source": "VOoZL8C5Ewc",
+    "visible": 15.7,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-note-sequence-001",
+    "task": "forensics-note-sequence-001",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Imitation notes in a counting sequence",
+    "skill": "Sequence identification",
+    "duration": 8.34,
+    "mode": "Audio only",
+    "source": "local-LT04",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Processing dense events",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "forensics-note-sequence-002",
+    "task": "forensics-note-sequence-002",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Imitation notes in a counting sequence",
+    "skill": "Sequence identification",
+    "duration": 6.8,
+    "mode": "Audio only",
+    "source": "local-LT05",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Processing dense events",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "forensics-note-type-001",
+    "task": "forensics-note-type-001",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Distinguishing currency from practice notes",
+    "skill": "Sources and properties",
+    "duration": 4,
+    "mode": "Audio only",
+    "source": "JR2E1DcY_Bk",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "forensics-tractor-fire-001",
+    "task": "forensics-tractor-fire-001",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting an engine flare-up during a pull",
+    "skill": "Comparison and matching",
+    "duration": 10.35,
+    "mode": "Audio only",
+    "source": "lh1X9PeJSEg",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-tree-fall-001",
+    "task": "forensics-tree-fall-001",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting a falling tree",
+    "skill": "Motion and outcomes",
+    "duration": 3,
+    "mode": "Audio only",
+    "source": "GfoUZJWKlyM",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-tree-fall-002",
+    "task": "forensics-tree-fall-002",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Cracking before a tree falls",
+    "skill": "Motion and outcomes",
+    "duration": 3,
+    "mode": "Audio only",
+    "source": "GfoUZJWKlyM",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-tree-fall-av-002",
+    "task": "forensics-tree-fall-av-002",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Cracking before a tree falls",
+    "skill": "Motion and outcomes",
+    "duration": 3,
+    "mode": "Audio with full video",
+    "source": "GfoUZJWKlyM",
+    "visible": 3,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "forensics-winch-cable-001",
+    "task": "forensics-winch-cable-001",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting winch cable failure",
+    "skill": "Comparison and matching",
+    "duration": 8.35,
+    "mode": "Audio only",
+    "source": "mqwOlUJZMYQ",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "forensics",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "daily-alarm-count-001",
+    "task": "daily-alarm-count-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Peak simultaneous alarm count",
+    "skill": "Exact counting",
+    "duration": 18.31,
+    "mode": "Audio only",
+    "source": "uKEzK9DNZiQ",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "daily-bag-count-001",
+    "task": "daily-bag-count-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting bells in a bag",
+    "skill": "Exact counting",
+    "duration": 11.8,
+    "mode": "Audio only",
+    "source": "S01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "daily-grinder-load-001",
+    "task": "daily-grinder-load-001",
+    "l2": "Comparing grinder loads",
+    "skill": "Comparison and matching",
+    "duration": 16.0,
+    "mode": "Audio only",
+    "visible": 0,
+    "source": "CtT4rhN8s8A",
+    "sources": [
+      "CtT4rhN8s8A"
+    ],
+    "media": [
+      "input.wav"
+    ],
+    "explore": true,
+    "domain": "daily",
+    "l1": "Everyday Life and Behavior",
+    "chapter": 11,
+    "abilities": [
+      "1.2.3",
+      "1.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking"
+    ]
+  },
+  {
+    "id": "daily-jar-contents-001",
+    "task": "daily-jar-contents-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying hidden objects from overlapping shaking sounds",
+    "skill": "Matching overlapping sounds to moving jars",
+    "duration": 5.92,
+    "mode": "Audio with full video",
+    "source": "pawjhX6sLSU",
+    "visible": 5.92,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "daily-jar-contents-002",
+    "task": "daily-jar-contents-002",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying hidden objects from overlapping shaking sounds",
+    "skill": "Identifying the contents of a mixture of five jars",
+    "duration": 8.88,
+    "mode": "Audio with full video",
+    "source": "pawjhX6sLSU",
+    "visible": 8.88,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "daily-keys-count-001",
+    "task": "daily-keys-count-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting keys",
+    "skill": "Exact counting",
+    "duration": 9.35,
+    "mode": "Audio only",
+    "source": "CWoEZXGi1CE",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "CWoEZXGi1CE"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "daily-loading-crew-003",
+    "task": "daily-loading-crew-003",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Moving cargo from a boat to a loading platform",
+    "skill": "Sequence reconstruction",
+    "duration": 13.7,
+    "mode": "Audio with opening video",
+    "source": "N2P_DnXzxgU",
+    "visible": 4.3,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "2.1",
+      "2.2",
+      "3.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "daily-loading-crew-004",
+    "task": "daily-loading-crew-004",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Division of labor while loading",
+    "skill": "Cause and state",
+    "duration": 18.0,
+    "mode": "Audio only",
+    "source": "78u5UzBQA4Q",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "2.2",
+      "3.3",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions",
+      "Reconstructing spaces"
+    ]
+  },
+  {
+    "id": "daily-loading-crew-005",
+    "task": "daily-loading-crew-005",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying cargo loaded onto a pickup",
+    "skill": "Sources and properties",
+    "duration": 11.2,
+    "mode": "Audio only",
+    "source": "i45KC8Ac79Y",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "2.1",
+      "2.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources"
+    ]
+  },
+  {
+    "id": "daily-loading-crew-006",
+    "task": "daily-loading-crew-006",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting loaders in a short clip",
+    "skill": "Exact counting",
+    "duration": 6.9,
+    "mode": "Audio only",
+    "source": "D4HC5-GS4sE",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "daily-paper-layers-001",
+    "task": "daily-paper-layers-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Sheets cut together",
+    "skill": "Exact counting",
+    "duration": 5.28,
+    "mode": "Audio only",
+    "source": "local-LP01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LP01"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "daily-paper-layers-002",
+    "task": "daily-paper-layers-002",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Sheets cut together",
+    "skill": "Exact counting",
+    "duration": 6.46,
+    "mode": "Audio only",
+    "source": "local-LP01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LP01"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "daily-paper-mix-001",
+    "task": "daily-paper-mix-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Detecting mixed paper stock",
+    "skill": "Comparison and matching",
+    "duration": 2.43,
+    "mode": "Audio only",
+    "source": "local-LP01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LP01",
+      "local-LP02"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "1.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Faint sounds under masking"
+    ]
+  },
+  {
+    "id": "daily-pencil-count-001",
+    "task": "daily-pencil-count-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting pencils being gathered",
+    "skill": "Exact counting",
+    "duration": 51.0,
+    "mode": "Audio only",
+    "source": "HY6K_5x_lPc",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ]
+  },
+  {
+    "id": "daily-speaker-posture-001",
+    "task": "daily-speaker-posture-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Speaker posture from speech",
+    "skill": "Comparison and matching",
+    "duration": 34.7,
+    "mode": "Audio only",
+    "source": "PmMISnFqg8E",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "daily-stairs-001",
+    "task": "daily-stairs-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Direction of travel on stairs",
+    "skill": "Motion and outcomes",
+    "duration": 6.85,
+    "mode": "Audio only",
+    "source": "JUx3xhm5LCw",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "JUx3xhm5LCw"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.1",
+      "1.2.2",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ]
+  },
+  {
+    "id": "daily-staple-sheets-001",
+    "task": "daily-staple-sheets-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting stapled sheets",
+    "skill": "Exact counting",
+    "duration": 1.43,
+    "mode": "Audio only",
+    "source": "local-LS01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "local-LS01"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ]
+  },
+  {
+    "id": "daily-utensil-identify-001",
+    "task": "daily-utensil-identify-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying a tapping tool",
+    "skill": "Sources and properties",
+    "duration": 9.8,
+    "mode": "Audio only",
+    "source": "zW-wRmqA4SA",
+    "visible": 0,
+    "explore": false,
+    "media": [
+      "input.wav"
+    ],
+    "sources": [
+      "zW-wRmqA4SA"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "daily-walking-weight-001",
+    "task": "daily-walking-weight-001",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Body weight estimation from gait and footsteps",
+    "skill": "Estimating two body weights from footfalls and visible movement",
+    "duration": 14.9,
+    "mode": "Audio with full video",
+    "source": "local-walking-pair-001",
+    "visible": 14.9,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "local-walk-p1-t2",
+      "local-walk-p2-t2"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "daily-walking-weight-002",
+    "task": "daily-walking-weight-002",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Body weight estimation from gait and footsteps",
+    "skill": "Estimating two body weights from footfalls and visible movement",
+    "duration": 14.5,
+    "mode": "Audio with full video",
+    "source": "local-walking-pair-002",
+    "visible": 14.5,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "local-walk-p1-t3",
+      "local-walk-p2-t1"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  },
+  {
+    "id": "daily-walking-weight-003",
+    "task": "daily-walking-weight-003",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Body weight estimation from gait and footsteps",
+    "skill": "Estimating two body weights from footfalls and visible movement",
+    "duration": 14.8,
+    "mode": "Audio with full video",
+    "source": "local-walking-pair-003",
+    "visible": 14.8,
+    "explore": true,
+    "media": [
+      "input.wav",
+      "input.mp4"
+    ],
+    "sources": [
+      "local-walk-p2-t3",
+      "local-walk-p1-t1"
+    ],
+    "domain": "daily",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ]
+  }
+]

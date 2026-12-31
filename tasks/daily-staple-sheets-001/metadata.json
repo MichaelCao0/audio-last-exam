@@ -1,0 +1,106 @@
+{
+  "task_id": "daily-staple-sheets-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-staple-sheets-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting stapled sheets",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LS01",
+    "url": null,
+    "title": "Stapling seven sheets · LS01",
+    "uploader": null,
+    "original_sha256": "7f4a2d71b4bcb59b524ffa5b192d35af21381f60dad19a3fac1d4513054d889c"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f22b3317a57375865017e73d7a9b46ce350eadeb91d54e319247c41d26002a04",
+      "bytes": 274604
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        13.54,
+        14.97
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 1.43,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      1.43
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The camera operator displays seven sheets at the beginning. The sheets are stacked and stapled on the same table. Only the sounds around the stapling action are retained.",
+    "frames": [
+      {
+        "time_s": 0.05,
+        "description": "Start of the count in the source",
+        "source_id": "local-LS01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "3d2e7f5e8fb427c5e301beda315a8657ecee3a2374e71a2fba34a861aafe51e0"
+      },
+      {
+        "time_s": 4.5,
+        "description": "Sheets spread for verification",
+        "source_id": "local-LS01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "42ffc3f63e17bce58b1d58ae1a2552eb865363bd1090565d9feab82753c51097"
+      },
+      {
+        "time_s": 13.63,
+        "description": "Stapler in position",
+        "source_id": "local-LS01",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "1f0420e7ea292166915315e15e509d5b3f30f60da628b0e6fa0192df7bdf250a"
+      },
+      {
+        "time_s": 14.49,
+        "description": "Press complete",
+        "source_id": "local-LS01",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "bb61f7bfba701303943d064fe199f62d19be40ed3fdcd7e60b35859d75a13e25"
+      },
+      {
+        "time_s": 21.05,
+        "description": "After stapling",
+        "source_id": "local-LS01",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "4e21eac36ea68d60998a1d9d8559d4854a666ddd262ae05d9badee4d267ee79f"
+      }
+    ],
+    "checks": [
+      "7 sheets"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Only the exact number of sheets is accepted. Presses or individual noises do not count as sheets."
+}

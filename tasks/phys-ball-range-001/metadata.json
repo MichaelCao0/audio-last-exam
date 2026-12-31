@@ -1,0 +1,109 @@
+{
+  "task_id": "phys-ball-range-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-ball-range-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Relative rolling distance",
+    "abilities": [
+      "1.2.1",
+      "2.1",
+      "2.2",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LT07",
+    "url": null,
+    "title": "Two balls on a tabletop",
+    "uploader": null,
+    "original_sha256": "3d5dd7f22f45951776b80c88f3dc0960ed28c33184a932dae25e5abc6f971756"
+  },
+  "modality": "Audio with opening video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "60fa28870e86e28f480540380d3960832ca07fbe0c8dfa68798beb350b439b15",
+      "bytes": 2438444
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "679842bbf66435236294fab435caff5c9ab9bab9cb22197488db8b25cef41af6",
+      "bytes": 5406443
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        12.7
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 12.7,
+    "still_times_s": [],
+    "audio_duration_s": 12.7,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      12.7
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The recording log identifies the smaller ball as traveling farther. The wider view after the pan shows the small yellow ball beyond the larger green ball. This part of the recording is withheld.",
+    "frames": [
+      {
+        "time_s": 0.89,
+        "description": "Release",
+        "source_id": "local-LT07",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "6522b0503c3402cc3e64d2619adc2f9d7c6c15d0cef30cba83d9770b884d4bf2"
+      },
+      {
+        "time_s": 12.6,
+        "description": "Before the pan",
+        "source_id": "local-LT07",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "8d6b4373f9c455d52677569e01251c4b18316c0f5866782c5acdca421d423f24"
+      },
+      {
+        "time_s": 18.6,
+        "description": "Relative positions of the two balls",
+        "source_id": "local-LT07",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "d7fda3bee849a102e67c8582a045ee4b286a558f4dac67b7cda52ddedc81fe0a"
+      },
+      {
+        "time_s": 20.55,
+        "description": "Wide view of the endpoints",
+        "source_id": "local-LT07",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "9b1fd7ed7b12b83372caf46e7af979960fb8c6bef1ae216430dbfbf15e77c5ae"
+      }
+    ],
+    "checks": [
+      "Return either \"larger ball\" or \"smaller ball\" as a string."
+    ],
+    "record_sha256": "8d710227d1903a8def560f64c7c3ad01ed61ab6e877d61689f1d7fac03b76afe"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return either \"larger ball\" or \"smaller ball\" as a string."
+}

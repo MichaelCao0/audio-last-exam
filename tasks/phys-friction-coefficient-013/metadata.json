@@ -1,0 +1,399 @@
+{
+  "task_id": "phys-friction-coefficient-013",
+  "review_id": "phys-friction-coefficient-013",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Apparent kinetic friction in five fingertip sliding trials",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Numerical estimation"
+  },
+  "source": {
+    "platform": "4TU.ResearchData",
+    "id": "sens3-audio-set-1",
+    "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+    "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+    "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "7aa0c08aca90fb954118bdafb5645836c27d7e682a60fb8011976d3ef661cf8b",
+      "bytes": 2880044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        27.63,
+        30.63
+      ],
+      [
+        24.95,
+        27.95
+      ],
+      [
+        4.48,
+        7.48
+      ],
+      [
+        23.42,
+        26.42
+      ],
+      [
+        25.16,
+        28.16
+      ]
+    ],
+    "source_ids_in_playback_order": [
+      "sens3-m29-p2",
+      "sens3-m12-p1",
+      "sens3-m37-p2",
+      "sens3-m17-p1",
+      "sens3-m28-p1"
+    ],
+    "sequential_sources": [
+      {
+        "platform": "4TU.ResearchData",
+        "id": "sens3-m29-p2",
+        "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+        "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+        "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "archive": "https://data.4tu.nl/file/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396/4e61e01c-7076-4ded-b40c-44646361155f",
+        "member_dir": "Material29/Sliding_Friction-roughness/Participant2",
+        "material_id": 29,
+        "participant": 2,
+        "original_sha256": "af0ff68a71ff2a438b6479c2733e271c7d912029a5b46e9897dab579b14a554a",
+        "hash_scope": "Original 3.60 s microphone PCM context WAV (0.30 s padding each side), not the full remote archive.",
+        "source_excerpt_sha256": {
+          "IR_pos.csv": "8c395697e42f51c7d8093c1f2f50ba1a2752e4379630a7f5d62b10b32f150356",
+          "mic_context.wav": "af0ff68a71ff2a438b6479c2733e271c7d912029a5b46e9897dab579b14a554a",
+          "sensor.csv.gz": "62c92f046637833da0157dbffbdf5ad14de64aac4c177aa7cb07c6d11d13cd09",
+          "top_context.mp4": "47a6f7229acc080b9f6ac678a8e2df5ba27f4a941874808003836b82e37104ba"
+        }
+      },
+      {
+        "platform": "4TU.ResearchData",
+        "id": "sens3-m12-p1",
+        "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+        "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+        "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "archive": "https://data.4tu.nl/file/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396/d9bc323f-9a05-4fa4-87eb-d4575da191e7",
+        "member_dir": "Material12/Sliding_Friction-roughness/Participant1",
+        "material_id": 12,
+        "participant": 1,
+        "original_sha256": "13b06a08c885f2641ba56bbef4b6e2612c4bd3071d9cd72ac4b4e43134078e53",
+        "hash_scope": "Original 3.60 s microphone PCM context WAV (0.30 s padding each side), not the full remote archive.",
+        "source_excerpt_sha256": {
+          "IR_pos.csv": "1957fa5ead27926f2a6d32e0e67f93883f352033fe5a9c8ab63994f01f83d98f",
+          "mic_context.wav": "13b06a08c885f2641ba56bbef4b6e2612c4bd3071d9cd72ac4b4e43134078e53",
+          "sensor.csv.gz": "3c8bb4994c1d2157ea923bbe25a61f572bfeeba1d4da79b137473beab26ccc7b",
+          "top_context.mp4": "f8d8329e4e3ef21b68932847b9e0fa00061c7c725cc8554c89dc73f82c9ec830"
+        }
+      },
+      {
+        "platform": "4TU.ResearchData",
+        "id": "sens3-m37-p2",
+        "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+        "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+        "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "archive": "https://data.4tu.nl/file/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396/a7fc88f4-91a7-4477-b533-23c22d12874c",
+        "member_dir": "Material37/Sliding_Friction-roughness/Participant2",
+        "material_id": 37,
+        "participant": 2,
+        "original_sha256": "e3305562aedf57b0f2cee4217c8deb87e25830811d9d94110a56976987f95bee",
+        "hash_scope": "Original 3.60 s microphone PCM context WAV (0.30 s padding each side), not the full remote archive.",
+        "source_excerpt_sha256": {
+          "IR_pos.csv": "2bd689410e57a5b84d20b31aee58be1f5aebe36ee79327c6113dc67928efd570",
+          "mic_context.wav": "e3305562aedf57b0f2cee4217c8deb87e25830811d9d94110a56976987f95bee",
+          "sensor.csv.gz": "e08a323b32018206f9f9f28be0c3df1cdcc8451a2204bc14c86ba65120784228",
+          "top_context.mp4": "219e84b79c025c110684d8a2917acbe60cfc8f8368116c81779cd1526576d49d"
+        }
+      },
+      {
+        "platform": "4TU.ResearchData",
+        "id": "sens3-m17-p1",
+        "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+        "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+        "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "archive": "https://data.4tu.nl/file/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396/a2a2611d-dba2-4afc-bf76-dd2b0ec04d1d",
+        "member_dir": "Material17/Sliding_Friction-roughness/Participant1",
+        "material_id": 17,
+        "participant": 1,
+        "original_sha256": "7f46a31a0516e5ffc596514184e7107fb5de3d245cf25b71890377dc1bf8ee21",
+        "hash_scope": "Original 3.60 s microphone PCM context WAV (0.30 s padding each side), not the full remote archive.",
+        "source_excerpt_sha256": {
+          "IR_pos.csv": "15208aaaa8352812c8d4899df356145482a7bf5c34ac039a3054ef52720959a5",
+          "mic_context.wav": "7f46a31a0516e5ffc596514184e7107fb5de3d245cf25b71890377dc1bf8ee21",
+          "sensor.csv.gz": "d599ca7543fe4b13d9fb637aa3f5e6ec7129d6941fa2e3dbccf2684daeff0e3b",
+          "top_context.mp4": "e6d3feb0beaee290cf997fd82ecd8d73238c6a46b615eca1ee6bb4ed9554b122"
+        }
+      },
+      {
+        "platform": "4TU.ResearchData",
+        "id": "sens3-m28-p1",
+        "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+        "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+        "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "archive": "https://data.4tu.nl/file/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396/7a495dfb-87d1-4085-a758-c4651550d3ea",
+        "member_dir": "Material28/Sliding_Friction-roughness/Participant1",
+        "material_id": 28,
+        "participant": 1,
+        "original_sha256": "2f9f049082181794509d3f662eac2645c4a3f676ec611363b623591d00003b07",
+        "hash_scope": "Original 3.60 s microphone PCM context WAV (0.30 s padding each side), not the full remote archive.",
+        "source_excerpt_sha256": {
+          "IR_pos.csv": "a61c9e2961de8be9f4e26b9289a8877d5fd89ec6f2dc5118ef996353a33bbd20",
+          "mic_context.wav": "2f9f049082181794509d3f662eac2645c4a3f676ec611363b623591d00003b07",
+          "sensor.csv.gz": "ec91c7f6d6180d08816f52da37cce3548d4a41ef11141537ec9fee0738ed4093",
+          "top_context.mp4": "3b2841bb56e8808c105e1b85aef7f089da7b5b4b6fb2747ca305cdfdaa10abf7"
+        }
+      }
+    ],
+    "input_intervals_s": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        12,
+        15
+      ]
+    ],
+    "interval_convention": "[start,end) in seconds. Each source interval uses its own microphone clock.",
+    "segment_lengths_s": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 15,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "video_audio_streams": 0,
+    "mono_mix": true,
+    "channel_mapping": "Mono duplicated to both channels. No spatial cues.",
+    "description": "Five three-second recordings concatenated in order, without silence, crossfades or further processing. The per-clip record describes filtering, gain and alignment."
+  },
+  "ground_truth_check": {
+    "method": "Compute each reference independently. For each 10 ms bin, first average each measured force component. Use median(hypot(Fx,Fy)/(-Fz)) over valid bins, rounded to six decimals.",
+    "checks": [
+      "Normal force 0.10–1.00 N",
+      "Speed 25–220 mm/s",
+      "Change in tangential force direction over +/-20 ms at most 45 degrees.",
+      "The source clock offsets are estimated."
+    ],
+    "record": "tests/evidence/clips.json",
+    "record_sha256": "64f013cfe45d61f8e3a4433a23ecc175c57bcc323f7b38e5bd941f7ada5fe1dd",
+    "files": [
+      {
+        "path": "tests/evidence/A/force-trace.csv",
+        "sha256": "f03a6693139dd717bb7042f81b23e73a0fe42c2d975fc7441a0df7b19aaac70d",
+        "bytes": 43194
+      },
+      {
+        "path": "tests/evidence/B/force-trace.csv",
+        "sha256": "e4c3dbca19e6e48ad88fc40a8a7be9bacfbac8422a21e6cae227ee110482f966",
+        "bytes": 43011
+      },
+      {
+        "path": "tests/evidence/C/force-trace.csv",
+        "sha256": "60f0d70639827c05d2a3ad3e5c10ece8953632ab71e7966e7743cdcd3fdf7560",
+        "bytes": 44140
+      },
+      {
+        "path": "tests/evidence/D/force-trace.csv",
+        "sha256": "d9321af2bcfbc3b6595b1ea2936433b144e54e2ba921c9d3e0f09eb6dcda10ef",
+        "bytes": 43427
+      },
+      {
+        "path": "tests/evidence/E/force-trace.csv",
+        "sha256": "9d13d3601f3b11ae95bfea45f8d05f0835e0aae8083068c8b0de76aa4bb0c335",
+        "bytes": 43211
+      }
+    ],
+    "frames": [
+      {
+        "time_s": 28.022727,
+        "frame_index": 1233,
+        "description": "Sliding, 0.25 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m29-p2",
+        "path": "tests/evidence/A/frame-01.jpg",
+        "sha256": "ee69bacb54b42dedcf6ffb8f51e55b3a5b27faaa5ce1ae24d790b8f8e1be315b",
+        "clip": "A"
+      },
+      {
+        "time_s": 29.272727,
+        "frame_index": 1288,
+        "description": "Sliding, 1.50 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m29-p2",
+        "path": "tests/evidence/A/frame-02.jpg",
+        "sha256": "6c5dfe1bdff514ae4b3aa095e97a2b52214f333e01dcbe6e2eed70f7aab5a50e",
+        "clip": "A"
+      },
+      {
+        "time_s": 30.522727,
+        "frame_index": 1343,
+        "description": "Sliding, 2.75 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m29-p2",
+        "path": "tests/evidence/A/frame-03.jpg",
+        "sha256": "744cb01e0e60540a3cbc66ad45b6955ce9273c375da25c6c9c3762497c42a624",
+        "clip": "A"
+      },
+      {
+        "time_s": 25.409091,
+        "frame_index": 1118,
+        "description": "Sliding, 0.25 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m12-p1",
+        "path": "tests/evidence/B/frame-01.jpg",
+        "sha256": "8896cc655ae6630a484737ff6bb247c56fb0d9967456e4175851cfa206450351",
+        "clip": "B"
+      },
+      {
+        "time_s": 26.659091,
+        "frame_index": 1173,
+        "description": "Sliding, 1.50 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m12-p1",
+        "path": "tests/evidence/B/frame-02.jpg",
+        "sha256": "66bb822dbb40ab5af412b05bf393ccd2cec789a36a7e8e0ab8340c529edf809b",
+        "clip": "B"
+      },
+      {
+        "time_s": 27.909091,
+        "frame_index": 1228,
+        "description": "Sliding, 2.75 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m12-p1",
+        "path": "tests/evidence/B/frame-03.jpg",
+        "sha256": "58679636803a82128ba76252085855bd651df730bd80ccbfb6e0ea3a7f0482ed",
+        "clip": "B"
+      },
+      {
+        "time_s": 4.818182,
+        "frame_index": 212,
+        "description": "Sliding, 0.25 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m37-p2",
+        "path": "tests/evidence/C/frame-01.jpg",
+        "sha256": "0931e33d3a6dddf210b7e9809bee33327dafc02e7d9ff8a02fca0bf5fca73c27",
+        "clip": "C"
+      },
+      {
+        "time_s": 6.068182,
+        "frame_index": 267,
+        "description": "Sliding, 1.50 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m37-p2",
+        "path": "tests/evidence/C/frame-02.jpg",
+        "sha256": "9d5aff16a217265ed2c4d83f1b0c38848d23ff38829d8340076e1e2faa44c1e7",
+        "clip": "C"
+      },
+      {
+        "time_s": 7.318182,
+        "frame_index": 322,
+        "description": "Sliding, 2.75 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m37-p2",
+        "path": "tests/evidence/C/frame-03.jpg",
+        "sha256": "12119d5661f82590757a3d587980a12df0cb2e055ef6d085aba222023b7f61cf",
+        "clip": "C"
+      },
+      {
+        "time_s": 23.818182,
+        "frame_index": 1048,
+        "description": "Sliding, 0.25 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m17-p1",
+        "path": "tests/evidence/D/frame-01.jpg",
+        "sha256": "2a0d4e92f92104a5398c64a6fd6af73f77cd9bed33097c9ebb02f12d7d5fb18a",
+        "clip": "D"
+      },
+      {
+        "time_s": 25.068182,
+        "frame_index": 1103,
+        "description": "Sliding, 1.50 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m17-p1",
+        "path": "tests/evidence/D/frame-02.jpg",
+        "sha256": "80f255d7cd5a81d820d0e219a4c9031972bcabdfd5ab23c88c7986747d49d4bd",
+        "clip": "D"
+      },
+      {
+        "time_s": 26.318182,
+        "frame_index": 1158,
+        "description": "Sliding, 2.75 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m17-p1",
+        "path": "tests/evidence/D/frame-03.jpg",
+        "sha256": "12b5e2aa59b9aa6206f5f4d49852e1cbed06692ecbd8c87305bd97be112c47c6",
+        "clip": "D"
+      },
+      {
+        "time_s": 25.590909,
+        "frame_index": 1126,
+        "description": "Sliding, 0.25 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m28-p1",
+        "path": "tests/evidence/E/frame-01.jpg",
+        "sha256": "d852af495979954ddedf6ac846799d935b41e6b72283cf06d3ac6b21b5de44e0",
+        "clip": "E"
+      },
+      {
+        "time_s": 26.840909,
+        "frame_index": 1181,
+        "description": "Sliding, 1.50 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m28-p1",
+        "path": "tests/evidence/E/frame-02.jpg",
+        "sha256": "d2861e05c47b13b5d8a499ed80f2374be40e4bc69b64ca9079c7d9176d9b2d76",
+        "clip": "E"
+      },
+      {
+        "time_s": 28.090909,
+        "frame_index": 1236,
+        "description": "Sliding, 2.75 s into the excerpt. Video is for review only.",
+        "source_id": "sens3-m28-p1",
+        "path": "tests/evidence/E/frame-03.jpg",
+        "sha256": "33eb271f0b53d3c87a7a5244867a402ac74467e804c1036dc25e44d0f1a4195a",
+        "clip": "E"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "sens3-material-12",
+  "criterion": "All five estimates in playback order must have an absolute error of at most 0.05 each, including both endpoints.",
+  "related_tasks": [
+    "phys-friction-coefficient-014"
+  ]
+}

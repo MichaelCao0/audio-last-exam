@@ -1,0 +1,93 @@
+{
+  "task_id": "ind-gear-teeth-001",
+  "status": "pending_evaluation",
+  "review_id": "ind-gear-teeth-001",
+  "classification": {
+    "domain": "ind",
+    "chapter": 4,
+    "l1": "Industrial Manufacturing",
+    "l2": "Tooth counts of meshing gears",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "QwXK4e4uqXY",
+    "url": "https://www.youtube.com/watch?v=QwXK4e4uqXY",
+    "title": "Making a GOOGOL:1 Reduction with Lego Gears",
+    "uploader": "Brick Experiment Channel",
+    "original_sha256": "e363f5678d2d46f398eb79d3184b497e2b034cca1fd60492bfa9f8f83136a311"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "6f18d64621a9a47d0c8f102f1382ce18605db171d7da46875b8342a35d8d8683",
+      "bytes": 1219244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        4.6,
+        10.95
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.35
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Only two gears are installed in the first setup. The source labels their tooth counts and the 3-to-1 ratio. There is no independent speed reference in the audio. Blind testing is needed to establish whether the absolute counts can be recovered.",
+    "frames": [
+      {
+        "time_s": 4.7,
+        "description": "Both gears and tooth counts",
+        "source_id": "QwXK4e4uqXY",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "fc5cfb527dab45de8d182b4a405501559b811c3ab482747e3d03f6924d0db053"
+      },
+      {
+        "time_s": 9.5,
+        "description": "Ratio and rotation",
+        "source_id": "QwXK4e4uqXY",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "b34b4bbe652eb215d31aa9980ab391cfc352b63ef4d2a61bfd8c9508ea5bafd4"
+      },
+      {
+        "time_s": 12.0,
+        "description": "Another pair added later",
+        "source_id": "QwXK4e4uqXY",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "0b6a0951eeb9d0ffa790739a2ed7d103be07f55ac1c790ba76109c49e7ef6e7c"
+      }
+    ],
+    "checks": [
+      "8 teeth",
+      "24 teeth"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both counts must be exact. The ratio alone is insufficient."
+}

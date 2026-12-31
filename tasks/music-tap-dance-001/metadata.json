@@ -1,0 +1,85 @@
+{
+  "task_id": "music-tap-dance-001",
+  "status": "pending_evaluation",
+  "review_id": "music-tap-dance-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Counting tap dancers",
+    "abilities": [
+      "1.2.2",
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Tracking multiple sources",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "qBG6QNW4ca0",
+    "url": "https://www.youtube.com/watch?v=qBG6QNW4ca0",
+    "title": "Irish Dance A Capella Hard Shoe Routine",
+    "uploader": "Armstrong Dance",
+    "original_sha256": "84cbdabb63f478e3c84783d80abcc9083a74c6be8e42f26d8f8329101f491cbd"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "6110af583c641422f2a9dcca0c62ce8e953ba4d0bf532dd715b5195e1d654096",
+      "bytes": 2112044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        9.0,
+        20.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 11.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      11.0
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Count individual dancers in the wide shot. Synchronized steps can merge into a single accent.",
+    "frames": [
+      {
+        "time_s": 14.0,
+        "description": "Wide shot for counting",
+        "source_id": "qBG6QNW4ca0",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "43bc35d0b9b49d02b63924ca73a1ec98d34722d9e951ac25be00c05889f1ee85"
+      },
+      {
+        "time_s": 18.99,
+        "description": "Second check",
+        "source_id": "qBG6QNW4ca0",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "3767332a32db718778f165b86488969affb9a6af5b897a082b3ec8d2f52c7da6"
+      }
+    ],
+    "checks": [
+      "9 dancers"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The dancer count must be exact."
+}

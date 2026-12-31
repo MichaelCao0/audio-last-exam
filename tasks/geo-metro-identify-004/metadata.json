@@ -1,0 +1,91 @@
+{
+  "task_id": "geo-metro-identify-004",
+  "status": "pending_evaluation",
+  "review_id": "geo-metro-identify-004",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Rail line and train model",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "axZj2r-c46k",
+    "url": "https://www.youtube.com/watch?v=axZj2r-c46k",
+    "title": "Taipei Metro Tamsui-Xinyi Line C301 (GTO-VVVF) arriving at and departing from Shilin Station",
+    "uploader": "鉄道･航空関連Channel!!",
+    "original_sha256": "f791acb6b5e939d0a3a09903d47c65a9998a35ef3e832598a9d8dec1e12bab91"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "920e0d02637519d9941d9c32fb112a94dc4b8ca7dd94fd54887c08bcb1c6866f",
+      "bytes": 1536044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        58.0,
+        66.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      8.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The creator identifies a C301 on the Tamsui-Xinyi Line. The footage shows the platform and train body.",
+    "frames": [
+      {
+        "time_s": 43.1,
+        "description": "Train at the station",
+        "source_id": "axZj2r-c46k",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "58dad58eb67f16f79593ab6e9f7516abbd7259383445681a99f1d25a8cb45ea4"
+      },
+      {
+        "time_s": 60.4,
+        "description": "Traction motor sound",
+        "source_id": "axZj2r-c46k",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "cac3457df0b5baf62bd2828e7b41dd16bbfcd474a2d95eae00a9ac92b6f95207"
+      },
+      {
+        "time_s": 69.5,
+        "description": "Rear of train",
+        "source_id": "axZj2r-c46k",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "b9c531405da1e9ff5d5335bb1f229434bf53162b691d9826eb243501ebf1d238"
+      }
+    ],
+    "checks": [
+      "Tamsui-Xinyi Line, also accepting Red Line or R Line",
+      "C301"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both the line and the model must match."
+}

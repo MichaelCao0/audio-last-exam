@@ -1,0 +1,90 @@
+{
+  "task_id": "game-domino-finish-001",
+  "status": "pending_evaluation",
+  "review_id": "game-domino-finish-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Domino chain reaction",
+    "abilities": [
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "GD0ISRtp7wk",
+    "url": "https://www.youtube.com/watch?v=GD0ISRtp7wk",
+    "title": "Dominoes and Sound Wave Speed",
+    "uploader": "Daniel Ghann",
+    "original_sha256": "6833b6b9da4ad064d26326fa05b7e42778ce748b28d95a45a20ac041adad53cf"
+  },
+  "modality": "Audio with still images",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "a09d282b84c953f0d43f2abac9f562f0398fdd117e46cc04f3e3f6bbe730c1c4",
+      "bytes": 51884
+    },
+    {
+      "path": "environment/assets/image1.jpg",
+      "sha256": "fdc544543497ba532f13385b0d9d2062e4f60b6594e5c2c8b3d0421c3a17997e",
+      "bytes": 38449
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        2.32,
+        2.59
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [
+      2.0
+    ],
+    "audio_duration_s": 0.27,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The recording starts at 2.32 s in the source. Both rows start falling on the right. The leftmost orange domino in the lower row lies flat around 3.23 s. Faint background music is present.",
+    "frames": [
+      {
+        "time_s": 2.0,
+        "description": "Wide view",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "fdc544543497ba532f13385b0d9d2062e4f60b6594e5c2c8b3d0421c3a17997e"
+      },
+      {
+        "time_s": 2.43,
+        "description": "Falling begins",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "40d416e15733203457c585a2b08af53d60e6cd5390eef550a7f5c16afd1cb73f"
+      },
+      {
+        "time_s": 2.96,
+        "description": "Upper row finished",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "b32897acec5d2da82c6bab770c424a15e0e96c47ae22028185629a1b7a8c6c6b"
+      },
+      {
+        "time_s": 3.23,
+        "description": "Last tile flat",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "13951ae6617b4b73731cc8a39311a8c85b114f9a6c2b0236d7cf8e1e0faa4584"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Measure from the recording start until the last tile lies flat. The tolerance is ±0.10 s inclusive."
+}

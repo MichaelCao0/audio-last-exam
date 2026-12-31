@@ -1,0 +1,159 @@
+{
+  "source_id": "pawjhX6sLSU",
+  "round_duration_s": 2.96,
+  "gold_border_round": null,
+  "mix_scale": 0.854989,
+  "source_and_input_intervals": "Seconds from zero, start inclusive, end exclusive. All five clips overlap for 0.96 seconds per round.",
+  "clips": [
+    {
+      "round": 1,
+      "jar": 3,
+      "item": "tubular crimp beads",
+      "source_interval_s": [
+        610.08,
+        611.52
+      ],
+      "input_interval_s": [
+        0.52,
+        1.96
+      ],
+      "evidence_frame": "item-7.jpg",
+      "gain_db": -3.3
+    },
+    {
+      "round": 1,
+      "jar": 1,
+      "item": "buttons",
+      "source_interval_s": [
+        429.24,
+        430.68
+      ],
+      "input_interval_s": [
+        0.64,
+        2.08
+      ],
+      "evidence_frame": "item-5.jpg",
+      "gain_db": -3.22
+    },
+    {
+      "round": 1,
+      "jar": 5,
+      "item": "gold sequins",
+      "source_interval_s": [
+        246.0,
+        247.44
+      ],
+      "input_interval_s": [
+        0.76,
+        2.2
+      ],
+      "evidence_frame": "item-2.jpg",
+      "gain_db": 8.48
+    },
+    {
+      "round": 1,
+      "jar": 2,
+      "item": "walnut",
+      "source_interval_s": [
+        594.72,
+        596.16
+      ],
+      "input_interval_s": [
+        0.88,
+        2.32
+      ],
+      "evidence_frame": "item-4.jpg",
+      "gain_db": -2.15
+    },
+    {
+      "round": 1,
+      "jar": 4,
+      "item": "dried corn kernels",
+      "source_interval_s": [
+        102.0,
+        103.44
+      ],
+      "input_interval_s": [
+        1.0,
+        2.44
+      ],
+      "evidence_frame": "item-1.jpg",
+      "gain_db": -4.01
+    },
+    {
+      "round": 2,
+      "jar": 2,
+      "item": "walnut",
+      "source_interval_s": [
+        594.72,
+        596.16
+      ],
+      "input_interval_s": [
+        3.48,
+        4.92
+      ],
+      "evidence_frame": "item-4.jpg",
+      "gain_db": -2.15
+    },
+    {
+      "round": 2,
+      "jar": 4,
+      "item": "dried corn kernels",
+      "source_interval_s": [
+        102.0,
+        103.44
+      ],
+      "input_interval_s": [
+        3.6,
+        5.04
+      ],
+      "evidence_frame": "item-1.jpg",
+      "gain_db": -4.01
+    },
+    {
+      "round": 2,
+      "jar": 1,
+      "item": "buttons",
+      "source_interval_s": [
+        429.24,
+        430.68
+      ],
+      "input_interval_s": [
+        3.72,
+        5.16
+      ],
+      "evidence_frame": "item-5.jpg",
+      "gain_db": -3.22
+    },
+    {
+      "round": 2,
+      "jar": 5,
+      "item": "gold sequins",
+      "source_interval_s": [
+        246.0,
+        247.44
+      ],
+      "input_interval_s": [
+        3.84,
+        5.28
+      ],
+      "evidence_frame": "item-2.jpg",
+      "gain_db": 8.48
+    },
+    {
+      "round": 2,
+      "jar": 3,
+      "item": "tubular crimp beads",
+      "source_interval_s": [
+        610.08,
+        611.52
+      ],
+      "input_interval_s": [
+        3.96,
+        5.4
+      ],
+      "evidence_frame": "item-7.jpg",
+      "gain_db": -3.3
+    }
+  ]
+}

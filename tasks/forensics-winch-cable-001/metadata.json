@@ -1,0 +1,180 @@
+{
+  "task_id": "forensics-winch-cable-001",
+  "status": "pending_evaluation",
+  "review_id": "forensics-winch-cable-001",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Predicting winch cable failure",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "mqwOlUJZMYQ",
+    "url": "https://www.youtube.com/watch?v=mqwOlUJZMYQ",
+    "title": "Pulling my truck out of the quarry - cable snaps",
+    "uploader": "Ryan Roberts",
+    "original_sha256": "468a985cf35545ff5d5d86eb7882b5d7115db3df59fa15b95b3a6e25458213fb"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "a95d0f9326e901a087ca358e1b5d3a73b4645a414b987682f67df5fe3cbc3b4d",
+      "bytes": 1603244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        74.62,
+        78.62
+      ],
+      [
+        58.05,
+        62.05
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.35,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      4.35,
+      4.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 0.8975961875820465,
+    "equalize_segments_rms": true,
+    "mono_mix": false,
+    "description": "Original location recordings with matched RMS levels and a 0.35 s gap. The subsequent video and location audio are for verification only.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "mqwOlUJZMYQ",
+        "url": "https://www.youtube.com/watch?v=mqwOlUJZMYQ",
+        "title": "Pulling my truck out of the quarry - cable snaps",
+        "uploader": "Ryan Roberts",
+        "original_sha256": "468a985cf35545ff5d5d86eb7882b5d7115db3df59fa15b95b3a6e25458213fb",
+        "source_interval_s": [
+          74.62,
+          78.62
+        ],
+        "gain_before_master": 1.0
+      },
+      {
+        "platform": "youtube",
+        "id": "mqwOlUJZMYQ",
+        "url": "https://www.youtube.com/watch?v=mqwOlUJZMYQ",
+        "title": "Pulling my truck out of the quarry - cable snaps",
+        "uploader": "Ryan Roberts",
+        "original_sha256": "468a985cf35545ff5d5d86eb7882b5d7115db3df59fa15b95b3a6e25458213fb",
+        "source_interval_s": [
+          58.05,
+          62.05
+        ],
+        "gain_before_master": 0.8105526956067707
+      }
+    ],
+    "silence_after_s": [
+      0.35,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "mqwOlUJZMYQ",
+      "mqwOlUJZMYQ"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Both clips use the same camera position and their chronology is shuffled. A ends at 78.62 s in the source. A loud break and recoil occur at 79.5–80.2 s, and the creator confirms a broken cable. B ends at 62.05 s. A loud impact follows but the cable remains under load and the vehicle stays attached. Check only the two 4 s windows.",
+    "frames": [
+      {
+        "time_s": 78.62,
+        "description": "A, input ends",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "9962001474ef59ba599b5072eb6a0a1d13327e53209b7cdb3b4f42a7ea649589"
+      },
+      {
+        "time_s": 79.43,
+        "description": "A, cable under load",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "a3faa2f6b010cd00f0503e4c1ed7c6a384607a1fdc2e7198cf033e98b728617e"
+      },
+      {
+        "time_s": 80.04,
+        "description": "A, sudden recoil",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "57b16687cefa5c61d472d06e916e662289e6479dcd85c31f206533854bb70439"
+      },
+      {
+        "time_s": 81.43,
+        "description": "A, scene after break",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "3167cd824cc0e5802ec531e79ac4dd6c6ed2c24007e5bb1a9981d22adc0925f5"
+      },
+      {
+        "time_s": 62.05,
+        "description": "B, input ends",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "69960136826010740af863eba1c04a853e1f3eeb76f79612d348a7630b6700ff"
+      },
+      {
+        "time_s": 63.1,
+        "description": "B, impact",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "7b66933225d4924facb0021591fb2078c2dd3983e4147f6aed0eb8f97a451467"
+      },
+      {
+        "time_s": 65.9,
+        "description": "B, vehicle still in place",
+        "source_id": "mqwOlUJZMYQ",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "b8d568275ead7f31aa1673f4b9fa302216a9fa580dc7376e905c40bd70d8aaee"
+      }
+    ],
+    "checks": [
+      "Clip corresponding to the event"
+    ],
+    "forecast_windows_s": [
+      {
+        "source_id": "mqwOlUJZMYQ",
+        "interval_s": [
+          78.62,
+          82.62
+        ]
+      },
+      {
+        "source_id": "mqwOlUJZMYQ",
+        "interval_s": [
+          62.05,
+          66.05
+        ]
+      }
+    ],
+    "scope": "paired"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Use only the specified window after each clip. Select the single correct clip. Both clips, an ambiguous choice or just a description fails."
+}

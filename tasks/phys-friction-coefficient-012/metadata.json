@@ -1,0 +1,152 @@
+{
+  "task_id": "phys-friction-coefficient-012",
+  "review_id": "phys-friction-coefficient-012",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Apparent kinetic friction from fingertip motion and sound",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Numerical estimation"
+  },
+  "source": {
+    "platform": "4TU.ResearchData",
+    "id": "sens3-m42-p2",
+    "url": "https://doi.org/10.4121/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396.v1",
+    "title": "SENS3: Multisensory Database of Finger-Surface Interactions and Corresponding Sensations",
+    "uploader": "Jagan K Balasubramanian, Bence L Kodak, Yasemin Vardar",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "archive": "https://data.4tu.nl/file/e7f8f6dd-b61c-42fc-bea9-5ff103cbe396/3965044b-073c-449f-9196-d8739c3f2038",
+    "member_dir": "Material42/Sliding_Friction-roughness/Participant2",
+    "material_id": 42,
+    "participant": 2,
+    "original_sha256": "2ee9312c08be4e699188129fd2fe0838541cbd4fa7f7dd63dc152369bca6fab3",
+    "hash_scope": "Original 3.60 s microphone PCM context WAV (0.30 s padding each side), not the full remote archive.",
+    "source_excerpt_sha256": {
+      "IR_pos.csv": "d57b15bd1d80d8aa52f278a85beec814e737a7645594738e2b5e111a5d34c1e5",
+      "mic_context.wav": "2ee9312c08be4e699188129fd2fe0838541cbd4fa7f7dd63dc152369bca6fab3",
+      "sensor.csv.gz": "3f28adab192024090b79109b2c0ccfb9046c3af7d92e4bcd65e1bdba3dfba2bf",
+      "top_context.mp4": "b92b6ca8d0296f24dbe780f0917e83c1bf050953ec298c5bec29823d369a049b"
+    },
+    "full_camera_sha256": "8218dda2132e9ee4fb525183b7ce4666c826e8d300936a294b5c9f2145074648",
+    "full_microphone_sha256": "bf09b48dcc5dbda9274b7465d05e3d4f8bbbb04e8694bde0e6bc960e11f6edff"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "8c3cae3245d12d8fc8f33d8cd483b6d66967d4c7fd6a6efd890dad707ac70d7e",
+      "bytes": 576044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "2a4fdf137c9deb418fd23b012cabe56db684a65af68cd51e5bdde2921e14a126",
+      "bytes": 2781779
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        4.56,
+        7.56
+      ]
+    ],
+    "interval_convention": "[start,end), original microphone clock",
+    "video_duration_s": 3,
+    "still_times_s": [],
+    "audio_duration_s": 3,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "mono_mix": true,
+    "channel_mapping": "Mono duplicated to both channels. No spatial cues.",
+    "source_clip": "F12",
+    "intermediate_sha256": "ab9ef19561f3748cf9ba98f9a3090002b909c344f893bba4ec2a3890d1aada12",
+    "filter": "700 Hz fourth-order Butterworth, zero-phase, 10 ms fades; mono resampled from 44100 to 48000 Hz using scipy.signal.resample_poly(160,147), then duplicated.",
+    "gain_db": 65.622,
+    "source_video_start_frame": 206,
+    "camera_fps": 44,
+    "sensor_start_s": 4.7,
+    "audio_lag_ms": -140,
+    "ir_lag_ms": 50,
+    "audio_speed_r": 0.7122,
+    "video_position_r": 0.99,
+    "video_frames": 132,
+    "camera_frame_range_half_open": [
+      206,
+      338
+    ],
+    "camera_interval_s": [
+      4.681818,
+      7.681818
+    ],
+    "ir_direction_fit": 0.9719,
+    "ir_excerpt_fit": 0.9945,
+    "video_processing": "132 consecutive overhead camera frames, re-encoded as silent H.264 at 44 fps without overlays. The separate WAV and MP4 both start at zero.",
+    "synchronization": "Device times are relative to the force clock. IR velocity direction was matched to tangential force direction, audio energy to sliding speed and the visible nail marker to IR position. Offsets are estimates."
+  },
+  "ground_truth_check": {
+    "method": "For each 10 ms bin, first average each measured force component. Use median(hypot(Fx,Fy)/(-Fz)) over valid bins, rounded to six decimals.",
+    "checks": [
+      "Normal force 0.10–1.00 N",
+      "Speed 25–220 mm/s",
+      "Change in tangential force direction over +/-20 ms at most 45 degrees.",
+      "The source clock offsets are estimated."
+    ],
+    "valid_bins": 266,
+    "total_bins": 300,
+    "record": "tests/evidence/force-trace.csv",
+    "record_sha256": "e441bebf354af3c1b10062590daa403dd9a5a30d8878270a718984996d88b3f3",
+    "frames": [
+      {
+        "time_s": 4.931818,
+        "frame_index": 217,
+        "description": "Sliding, 0.25 s into the excerpt. Overhead camera view.",
+        "source_id": "sens3-m42-p2",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "04e63531870ba28d24f4d27cc8eada7e282fa067070628e6ec73be24b53f70e1"
+      },
+      {
+        "time_s": 6.181818,
+        "frame_index": 272,
+        "description": "Sliding, 1.50 s into the excerpt. Overhead camera view.",
+        "source_id": "sens3-m42-p2",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "aaf9792d909247285fb20efcaa14de1e3c8b13d2fa9da94610616a8eec726d5b"
+      },
+      {
+        "time_s": 7.431818,
+        "frame_index": 327,
+        "description": "Sliding, 2.75 s into the excerpt. Overhead camera view.",
+        "source_id": "sens3-m42-p2",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "3e78e412db0b9e2516177d2220e54a172b9b92adc3c04e2afa7775aba2c83a60"
+      }
+    ],
+    "max_median_shift_100ms": 0.000868,
+    "max_median_shift_1s_subclips": 0.002952,
+    "sensor_sample_rate_hz": 10000,
+    "force_columns_one_based": [
+      4,
+      5,
+      6
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "sens3-material-42",
+  "criterion": "Absolute error <= 0.05, inclusive. A scalar number is required."
+}

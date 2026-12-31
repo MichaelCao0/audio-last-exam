@@ -1,0 +1,126 @@
+{
+  "options": {
+    "A": "Oak Hammock Marsh, Manitoba, Canada",
+    "B": "Fourmile Creek Unit, New River ACEC, Oregon, USA",
+    "C": "Gårdskärskusten Nature Reserve, Uppsala County, Sweden",
+    "D": "Billudden Nature Reserve, Uppsala County, Sweden",
+    "E": "Storm Ranch Unit, New River ACEC, Oregon, USA",
+    "F": "Limön Nature Reserve, Gävleborg County, Sweden",
+    "G": "FortWhyte Alive, Winnipeg, Manitoba, Canada",
+    "H": "Delta Marsh, Manitoba, Canada"
+  },
+  "episodes": [
+    {
+      "clip": 1,
+      "label": "B",
+      "setting": "Fourmile Creek Unit, New River ACEC, Oregon, USA",
+      "site": "Fourmile Creek Unit, New River ACEC, Oregon, USA",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Fourmile%20Creek%20Unit%2C%20New%20River%20ACEC%2C%20Oregon%2C%20USA",
+      "source_id": "commons-165929346",
+      "source_description": "Video clip of winter wetlands at the Fourmile Creek Unit of the New River ACEC, Mar. 14, 2017, by Greg Shine, BLM. A short hike from the trailhead and parking area of the Fourmile Creek unit of the New River Area of Critical Environmental Concern (ACEC) on Lower Fourmile Road will take you through a wetland meadow leading to the confluence of Fourmile Creek and the New River. The grassy trail is relatively flat and may be flooded in the winter. Canoes or kayaks can be portaged along this trail to the river. Total trail length is approximately 0.2 miles. Running parallel to the Pacific Ocean for nine miles, the New River is separated from the ocean by only a thin foredune of sand. Many rare birds, animals, and plants depend on New River's estuary, forest, meadow, wetland, and shrub habitat for survival. Dedicated almost exclusively to Watchable Wildlife, the area remains secluded and primitive, providing nature enthusiasts with short, rustic, self-guided loop trails to view wildlife. There are four main access points to New River ACEC: Storm Ranch, Floras Lake, Lost Lake, and Fourmile Creek. For more information contact: BLM Coos Bay District Office 1300 Airport Lane North Bend, OR 97459 541-756-0100",
+      "coordinates_if_provided": [],
+      "location_evidence": "The US Bureau of Land Management identifies these winter wetlands as the Fourmile Creek Unit of the New River Area of Critical Environmental Concern in Oregon.",
+      "source_interval_s": [
+        0,
+        8
+      ],
+      "input_interval_s": [
+        0,
+        8
+      ],
+      "crop_xywh": [
+        1456,
+        0,
+        320,
+        180
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-1.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.0063444,
+        "gain_db": -3.090517
+      },
+      "archive_clip_id": "R07"
+    },
+    {
+      "clip": 2,
+      "label": "G",
+      "setting": "FortWhyte Alive, Winnipeg, Manitoba, Canada",
+      "site": "FortWhyte Alive, Winnipeg, Manitoba, Canada",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=FortWhyte%20Alive%2C%20Winnipeg%2C%20Manitoba%2C%20Canada",
+      "source_id": "commons-28921148",
+      "source_description": "Geese migration at FortWhyte, Winnipeg, Canada.",
+      "coordinates_if_provided": [],
+      "location_evidence": "The creator identifies FortWhyte in Winnipeg, Canada. The location is given at the park level because the specific lake is unknown.",
+      "source_interval_s": [
+        20,
+        28
+      ],
+      "input_interval_s": [
+        8,
+        16
+      ],
+      "crop_xywh": [
+        1344,
+        0,
+        352,
+        198
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-2.jpg",
+      "audio": {
+        "original_channels": 1,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 5.103089
+      },
+      "archive_clip_id": "R08"
+    },
+    {
+      "clip": 3,
+      "label": "D",
+      "setting": "Billudden Nature Reserve, Uppsala County, Sweden",
+      "site": "Billudden Nature Reserve, Uppsala County, Sweden",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Billudden%20Nature%20Reserve%2C%20Uppsala%20County%2C%20Sweden",
+      "source_id": "commons-171886190",
+      "source_description": "Billudden nature reserve in Älvkarleby, Uppsala län, Sweden. Established in 1979, the nature reserve covers an area of 1,904.52 hectares, of which only 217.21 hectares are land. The reserve which juts out into the sea like a peninsula, is located at the end of an esker.",
+      "coordinates_if_provided": [],
+      "location_evidence": "The title and description both identify Billudden Nature Reserve in Älvkarleby, Uppsala County, Sweden.",
+      "source_interval_s": [
+        0.8,
+        8.8
+      ],
+      "input_interval_s": [
+        16,
+        24
+      ],
+      "crop_xywh": [
+        96,
+        0,
+        1344,
+        756
+      ],
+      "source_size": [
+        3840,
+        2160
+      ],
+      "frame": "tests/evidence/clip-3.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": -0.0142108,
+        "gain_db": 4.338439
+      },
+      "archive_clip_id": "R09"
+    }
+  ],
+  "scope": "The uploaders identify the named sites. Map search links refer to places, not exact camera coordinates. The cropped sky and eight seconds of audio may fit several sites."
+}

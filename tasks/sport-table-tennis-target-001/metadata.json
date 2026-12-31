@@ -1,0 +1,98 @@
+{
+  "task_id": "sport-table-tennis-target-001",
+  "status": "pending_evaluation",
+  "review_id": "sport-table-tennis-target-001",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Table tennis bounce location",
+    "abilities": [
+      "1.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "bOi89_jjzxE",
+    "url": "https://www.youtube.com/watch?v=bOi89_jjzxE",
+    "title": "Forehand Topspin training & ASMR of every Real Table Tenis player.",
+    "uploader": "Mert Güler",
+    "original_sha256": "c2108bb5d5c485ec8cc824858a9f504be365e41623af83979ae40e92e9e58783"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "45af9673c83040e2d7590a17ed75921ee64696e745f7f4d50b42fc4af8f81967",
+      "bytes": 10604
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        5.923,
+        5.978
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.055,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 1,
+    "additional_tracks": [],
+    "segment_lengths_s": [
+      0.055
+    ]
+  },
+  "ground_truth_check": {
+    "method": "At about 6.27 s the V-shaped motion blur turns near (419, 233). The coordinates describe the original image rather than physical distances on the table.",
+    "frames": [
+      {
+        "time_s": 5.94,
+        "description": "Incoming ball approaches the far paddle",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "75bda498680dcc2626cee43cd7d729f9fb8c3ee50027823cc6f41e57d4f2ef42",
+        "source_id": "bOi89_jjzxE"
+      },
+      {
+        "time_s": 6.24,
+        "description": "White ball descends",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "6e9ce47fb1d02323e89aab97017be5c845187601e63b7e1bdb9ab255cdabc6e7",
+        "source_id": "bOi89_jjzxE"
+      },
+      {
+        "time_s": 6.27,
+        "description": "Turning point near (419, 233)",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "6e9ce47fb1d02323e89aab97017be5c845187601e63b7e1bdb9ab255cdabc6e7",
+        "source_id": "bOi89_jjzxE"
+      },
+      {
+        "time_s": 6.3,
+        "description": "Ball rises from the table",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "51f80604875a61ad65b592f78cc591f30191187ad0df651732a281ef62803fa3",
+        "source_id": "bOi89_jjzxE"
+      }
+    ],
+    "checks": [
+      "x from 394 to 444 inclusive",
+      "y from 208 to 258 inclusive"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give one location in the original frame. The tolerance is 25 pixels on each axis."
+}

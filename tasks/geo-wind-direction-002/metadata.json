@@ -1,0 +1,146 @@
+{
+  "task_id": "geo-wind-direction-002",
+  "review_id": "geo-wind-direction-002",
+  "local_review_id": "W02",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Wind and running direction",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "skill": "Matching the louder low-frequency recording to a running direction"
+  },
+  "source": {
+    "platform": "DeoVR",
+    "id": "deovr-2u8ncp",
+    "url": "https://deovr.com/2u8ncp",
+    "title": "Reef Island Bahrain Monday Morning 6 km Run 25 Aug 2025",
+    "uploader": "Superc0ld",
+    "activity_url": "https://www.strava.com/activities/15576523817",
+    "license": "No open license verified. Rights remain with the original creator.",
+    "source_excerpts": [
+      {
+        "interval_s": [
+          1170,
+          1182
+        ],
+        "sha256": "9dfe67897f4a7a2843dfb0df72268f137a0252ddbbfa690b33c9db5295e479b8"
+      },
+      {
+        "interval_s": [
+          425,
+          437
+        ],
+        "sha256": "984c403939cacb86c96e171cc347728196108e63e37cd747d6181782b7ca8eff"
+      }
+    ],
+    "hash_scope": "Locally retained panoramic excerpts of the original recording."
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f3f882921e6202b9dd89a63799a6b3cf93815c5317c7b461775baa6035441ed4",
+      "bytes": 2400044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "2bf8f216bc9f6b015f0372909826fc886d9f51a1e07265f101a5b863121bd9c3",
+      "bytes": 5944847
+    }
+  ],
+  "processing": {
+    "audio_duration_s": 12.5,
+    "video_duration_s": 12.5,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "source_intervals_s": [
+      [
+        1172,
+        1178
+      ],
+      [
+        426,
+        432
+      ]
+    ],
+    "input_intervals_s": [
+      [
+        0,
+        6
+      ],
+      [
+        6.5,
+        12.5
+      ]
+    ],
+    "interval_convention": "[start, end) in playback order",
+    "gap_s": 0.5,
+    "video": {
+      "projection": "flat",
+      "horizontal_fov_deg": 98,
+      "vertical_fov_deg": 66,
+      "pitch_deg": 5,
+      "yaw_deg": [
+        43,
+        -121
+      ],
+      "fps": 24,
+      "frame_count": 300,
+      "mask": "Fixed mosaic over selected regions. The tiles use a 40 by 23 grid averaged over each leg.",
+      "review_video_stream_sha256": "75a38832b1a9edf1e2f72591ff7a5beb61b4b5c62acdf47eb8701619829279fc"
+    },
+    "audio": {
+      "review_wav_sha256": "88d0c4e32047ffdcc4e270c4265305cca503e3c3a58517c96c733f7d2674e33f",
+      "band_hz": [
+        78,
+        205
+      ],
+      "fade_ms": 25,
+      "gain_db": 17.746,
+      "format": "The 24 kHz mono review WAV was resampled to 48 kHz and copied to both channels as 16-bit PCM. No stereo localization cues are present."
+    }
+  },
+  "ground_truth_check": {
+    "method": "No ambient wind label is available. Only the ordered headings and the louder clip are graded.",
+    "record": "tests/evidence/reference.json",
+    "record_sha256": "e560d7fee62db4877ecdb1b1c424ef6f50412511cc966d7c0bb68e38d9b66e1e",
+    "frames": [
+      {
+        "path": "tests/evidence/clip-1.jpg",
+        "sha256": "3070583d60d667887032c246f925c03041c95a2be8c7a6e8287548cb0655c7d1",
+        "bytes": 87613,
+        "source_id": "deovr-2u8ncp",
+        "time_s": 1175,
+        "input_time_s": 3,
+        "description": "The morning sun is ahead on the return to Reef Island."
+      },
+      {
+        "path": "tests/evidence/clip-2.jpg",
+        "sha256": "8c6a9bb4087827ac8ecba050f8b77e21f796e444453d80fbb292912fe0a115b7",
+        "bytes": 83557,
+        "source_id": "deovr-2u8ncp",
+        "time_s": 429,
+        "input_time_s": 9.5,
+        "description": "The runner casts a long shadow ahead on the opposite leg."
+      }
+    ]
+  },
+  "overlapping_tasks": []
+}

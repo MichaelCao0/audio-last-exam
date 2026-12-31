@@ -1,0 +1,102 @@
+{
+  "task_id": "forensics-note-sequence-002",
+  "status": "pending_evaluation",
+  "review_id": "forensics-note-sequence-002",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Imitation notes in a counting sequence",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Processing dense events",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sequence identification"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LT05",
+    "url": null,
+    "title": "Banknote count B",
+    "uploader": null,
+    "original_sha256": "6281f31e3534f80be7f966cce2626ddafbd15973c0e92ab3521996f53a2f8228"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "94356772c71947334dc80f2c8af12049bc015cebb9e2b9380f464004f737e859",
+      "bytes": 1305644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        6.8
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.8,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.8
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The author marked notes 5 and 9 as the imitation notes in this take. The source shows the practice-note printing during the count. The final movement of the entire stack is not another note.",
+    "frames": [
+      {
+        "time_s": 0.11,
+        "description": "Beginning of the count",
+        "source_id": "local-LT05",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "13c9cbce8b438cb08d4edb8fe804586a69242334cefc3c37e4d302a27aef33f6"
+      },
+      {
+        "time_s": 2.33,
+        "description": "First visible practice note",
+        "source_id": "local-LT05",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "bd61c44f6dd0826f69ecb31c85ee4efdaeb8ed75b8af4ef9d18e43f8faa2b34b"
+      },
+      {
+        "time_s": 4.51,
+        "description": "Second visible practice note",
+        "source_id": "local-LT05",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "713aa347bae57408575c02e73ffabb4dcfbe3fca75a49d9131e1f2a580555458"
+      },
+      {
+        "time_s": 6.05,
+        "description": "End of the count",
+        "source_id": "local-LT05",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "ba3be858a4784239968b74cf8ec595eb54358e6d44dedf694f644f332000c83d"
+      }
+    ],
+    "checks": [
+      "Return all matching positions as an array of integers in strictly increasing order."
+    ],
+    "record_sha256": "2e180080e3aa67c9d46c41490c7df4f5f25179da2b3995f7c0800bd793dde237"
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return all matching positions as an array of integers in strictly increasing order."
+}

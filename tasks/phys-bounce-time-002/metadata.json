@@ -1,0 +1,97 @@
+{
+  "task_id": "phys-bounce-time-002",
+  "status": "pending_evaluation",
+  "review_id": "phys-bounce-time-002",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "First rebound interval",
+    "abilities": [
+      "1.1",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Physical reasoning"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "5rYrQHqoCHI",
+    "url": "https://www.youtube.com/watch?v=5rYrQHqoCHI",
+    "title": "Different Bouncing Ball References",
+    "uploader": "Nikki Everett",
+    "original_sha256": "502b1202285cbc31177f8539b010da0d8359862f73cb014d3c74abb87ec4cd7f"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ff7a0f9835d57eb546faa99f0dd68cdfaf238957f2d8399f94186f2d43dab30e",
+      "bytes": 86444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        1.18,
+        1.63
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.45,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.45
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Locate the onsets of the two impacts in the original audio and subtract their times in seconds.",
+    "frames": [
+      {
+        "time_s": 1.34,
+        "description": "First contact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "1ec92d59564f70ae4b83fa7d03d8b0c5376233965a35378526c68cba5545f65b"
+      },
+      {
+        "time_s": 1.92,
+        "description": "Rebound",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "ec16d5649bd4ab4218456991cad389ecbff9a3105aa12395799340b1c0f6bdd3"
+      },
+      {
+        "time_s": 2.41,
+        "description": "Second contact",
+        "source_id": "5rYrQHqoCHI",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "186db32cc2f2ea52680c67761c41ad4d8d56b58571ea6925c500b61345744ea9"
+      }
+    ],
+    "checks": [
+      "1.07 s, accepting 0.99 through 1.15 s inclusive"
+    ],
+    "impact_times_s": [
+      1.34,
+      2.41
+    ],
+    "difference_s": 1.07
+  },
+  "overlapping_tasks": [
+    "phys-bounce-time-003"
+  ],
+  "criterion": "Give a single time in seconds within 0.08 s of the reference. Missing or multiple answers fail."
+}

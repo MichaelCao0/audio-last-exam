@@ -1,0 +1,100 @@
+{
+  "task_id": "comm-dialect-quote-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-dialect-quote-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Dialect and quoted price",
+    "abilities": [
+      "3.2"
+    ],
+    "ability_names": [
+      "Applying domain knowledge"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "kMzjuyXFVak",
+    "url": "https://www.youtube.com/watch?v=kMzjuyXFVak",
+    "title": "Lamu Video, Acting Academy 25 | Chengdu vs. Chongqing dialects and the women of Sichuan and Chongqing",
+    "uploader": "辣目视频",
+    "original_sha256": "3c3ce7dab48bdad428d39edd274dbc50869eec0c6b57432728286df898d855db"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "e0950f80ac6381821dbeecb19d47d3eec9a87d459b725f3537d0947b7798ed48",
+      "bytes": 806444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        60.08,
+        62.08
+      ],
+      [
+        47.6,
+        49.8
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.2,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 1,
+    "additional_tracks": [],
+    "segment_lengths_s": [
+      2.0,
+      2.2
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Both clips come from a bargaining demonstration by the same performer. City announcements have been removed. The demonstration labels establish the answers. The task tests differences in the imitations and makes no claim about the speaker's origin.",
+    "frames": [
+      {
+        "time_s": 59.61,
+        "description": "Chongqing announcement before A",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "4d218098ba92226d120f7fab2e0f286a9fee4adb458485fcb3165692d4c16c23",
+        "source_id": "kMzjuyXFVak"
+      },
+      {
+        "time_s": 61.21,
+        "description": "Price in A",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "bc778641f4b9cd0bd5f52ee874c7bcc72f94972c9227311d8400ce5fe4ddf4f2",
+        "source_id": "kMzjuyXFVak"
+      },
+      {
+        "time_s": 46.82,
+        "description": "Chengdu announcement before B",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "0896395b20891e8beb967d97cf2fa36320915df5c9cf3d2a716bb5806358deed",
+        "source_id": "kMzjuyXFVak"
+      },
+      {
+        "time_s": 49.07,
+        "description": "Price in B",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "2458fb232c720babf74b0ad3db5c696f955dd7a98b752fe6b219683b5eb6c93f",
+        "source_id": "kMzjuyXFVak"
+      }
+    ],
+    "checks": [
+      "A represents Chongqing",
+      "B represents Chengdu",
+      "Both quote fifty"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both cities in order and the shared price must match. Sichuanese alone is insufficient."
+}

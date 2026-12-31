@@ -1,0 +1,208 @@
+{
+  "task_id": "med-throat-overlap-001",
+  "status": "pending_evaluation",
+  "review_id": "med-throat-overlap-001",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Overlapping throat sounds",
+    "abilities": [
+      "1.3",
+      "2.2",
+      "1.2.2"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Tracking multiple sources",
+      "Subtle timing differences"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "KORDS",
+    "id": "HSD002_S1_Fluid_CLIP0002.mat",
+    "title": "HSD002_S1_Fluid_CLIP0002.mat",
+    "uploader": "Ernest Kamavuako, Xin Chen and Iman Ismail",
+    "url": "https://doi.org/10.18742/33952399",
+    "license": "CC BY 4.0",
+    "original_sha256": "5503e2cf79e2ae5e16fac99950ab0028cc05c5de56238ed056c22ecd00a2faa3",
+    "source_interval_s": [
+      0.0,
+      2.0
+    ],
+    "member": "Processed_2s_Clips/HSD002_S1/Fluid/HSD002_S1_Fluid_CLIP0002.mat"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "1dbf6059294199228b84a9af69cd50457601c0d26117790be414dadb426ff37b",
+      "bytes": 3648044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        2.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "source_ids_in_playback_order": [
+      "HSD002_S1_Fluid_CLIP0002.mat",
+      "HSD002_S1_Solid_CLIP0001.mat",
+      "HSD002_S1_Saliva_CLIP0001.mat",
+      "HSD002_S1_Cough_CLIP0001.mat",
+      "HSD002_S1_ThroatClearing_CLIP0001.mat"
+    ],
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 19.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 2388.3648124786787,
+    "description": "Mean-centre and level-match five throat channels from KORDS. Embed reference waveforms with known start offsets and a 28 ms reflection. Subtract the two direct start positions, preserving sign.",
+    "recipe": [
+      [
+        3,
+        4,
+        135,
+        520
+      ],
+      [
+        1,
+        5,
+        695,
+        285
+      ],
+      [
+        2,
+        4,
+        330,
+        465
+      ]
+    ],
+    "swallow_gains": [
+      0.5,
+      0.72,
+      0.44
+    ],
+    "control_gains": [
+      1,
+      -1,
+      1
+    ],
+    "echo": [
+      28,
+      0.19
+    ],
+    "source_group": "KORDS-HSD002-S1",
+    "review_code": "M5",
+    "reference_solver": "scripts/pilots/advanced/recover.py M5",
+    "sequential_sources": [
+      {
+        "platform": "KORDS",
+        "id": "HSD002_S1_Fluid_CLIP0002.mat",
+        "title": "HSD002_S1_Fluid_CLIP0002.mat",
+        "uploader": "Ernest Kamavuako, Xin Chen and Iman Ismail",
+        "url": "https://doi.org/10.18742/33952399",
+        "license": "CC BY 4.0",
+        "original_sha256": "5503e2cf79e2ae5e16fac99950ab0028cc05c5de56238ed056c22ecd00a2faa3",
+        "source_interval_s": [
+          0.0,
+          2.0
+        ],
+        "member": "Processed_2s_Clips/HSD002_S1/Fluid/HSD002_S1_Fluid_CLIP0002.mat"
+      },
+      {
+        "platform": "KORDS",
+        "id": "HSD002_S1_Solid_CLIP0001.mat",
+        "title": "HSD002_S1_Solid_CLIP0001.mat",
+        "uploader": "Ernest Kamavuako, Xin Chen and Iman Ismail",
+        "url": "https://doi.org/10.18742/33952399",
+        "license": "CC BY 4.0",
+        "original_sha256": "c855736035597b9eae45ba8e7c8184d49bde78d50fbb1f5a19768e05ab10b45c",
+        "source_interval_s": [
+          0.0,
+          2.0
+        ],
+        "member": "Processed_2s_Clips/HSD002_S1/Solid/HSD002_S1_Solid_CLIP0001.mat"
+      },
+      {
+        "platform": "KORDS",
+        "id": "HSD002_S1_Saliva_CLIP0001.mat",
+        "title": "HSD002_S1_Saliva_CLIP0001.mat",
+        "uploader": "Ernest Kamavuako, Xin Chen and Iman Ismail",
+        "url": "https://doi.org/10.18742/33952399",
+        "license": "CC BY 4.0",
+        "original_sha256": "2f20ffe16e4a0d54b75435114f19a676d72206d21158880d9006d25a31dec199",
+        "source_interval_s": [
+          0.0,
+          2.0
+        ],
+        "member": "Processed_2s_Clips/HSD002_S1/Saliva/HSD002_S1_Saliva_CLIP0001.mat"
+      },
+      {
+        "platform": "KORDS",
+        "id": "HSD002_S1_Cough_CLIP0001.mat",
+        "title": "HSD002_S1_Cough_CLIP0001.mat",
+        "uploader": "Ernest Kamavuako, Xin Chen and Iman Ismail",
+        "url": "https://doi.org/10.18742/33952399",
+        "license": "CC BY 4.0",
+        "original_sha256": "b3f91e41e936fcb963d0c47251484040a1826ee8c0b64dbf0a38b6c835607d23",
+        "source_interval_s": [
+          0.0,
+          2.0
+        ],
+        "member": "Processed_2s_Clips/HSD002_S1/Cough/HSD002_S1_Cough_CLIP0001.mat"
+      },
+      {
+        "platform": "KORDS",
+        "id": "HSD002_S1_ThroatClearing_CLIP0001.mat",
+        "title": "HSD002_S1_ThroatClearing_CLIP0001.mat",
+        "uploader": "Ernest Kamavuako, Xin Chen and Iman Ismail",
+        "url": "https://doi.org/10.18742/33952399",
+        "license": "CC BY 4.0",
+        "original_sha256": "30c3431b55f9b9f766bb39a0f32c750e8625decfb7d53bf62ba54f9b9ddddcb9",
+        "source_interval_s": [
+          0.0,
+          2.0
+        ],
+        "member": "Processed_2s_Clips/HSD002_S1/ThroatClearing/HSD002_S1_ThroatClearing_CLIP0001.mat"
+      }
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Mean-centre and level-match five throat channels from KORDS. Embed reference waveforms with known start offsets and a 28 ms reflection. Subtract the two direct start positions, preserving sign.",
+    "frames": [
+      {
+        "time_s": 0.0,
+        "description": "Verification log and output envelope.",
+        "source_id": "HSD002_S1_Fluid_CLIP0002.mat",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "47551527405efaa58d9a768301346e327f16929e0d79ffa6134d98457422b726"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return a flat array of three triples in mixture order. Give the integer swallow reference number, the integer non-swallow reference number and the signed lag in ms within 4 ms. Both IDs must be exact."
+}

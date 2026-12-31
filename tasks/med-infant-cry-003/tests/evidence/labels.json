@@ -1,0 +1,72 @@
+{
+  "dataset": "EnesBabyCries1",
+  "url": "https://osf.io/ru7na/",
+  "publication": "https://doi.org/10.1038/s44271-023-00022-z",
+  "table": "data.zip/dataset_44605_full.csv",
+  "data_archive_sha256": "8e28c04ee79ea8b5d2930c961f3dd6e9e38099c91099fb700f5cc53b18a48553",
+  "recordings": "audio_EnesBabyCries1A_bouts.zip",
+  "recordings_archive_sha256": "cdf75cb534cc46e813a978ed435ff3db6e23708bbabf471d2b2c5b635ca4863b",
+  "mapping": {
+    "F": "A",
+    "S": "B",
+    "I": "C"
+  },
+  "episodes": [
+    {
+      "role": "reference",
+      "input_interval_s": [
+        0,
+        10
+      ],
+      "source_id": "enes1a-713dc43bb590",
+      "file_seq_S": "PJ14_W_1_F_F_21012019_2349.wav",
+      "baby": "PJ14",
+      "age_month": 0.5,
+      "cause_parents": "F",
+      "cause_stop": "F",
+      "label": "A"
+    },
+    {
+      "role": "query1",
+      "input_interval_s": [
+        10,
+        20
+      ],
+      "source_id": "enes1a-57b44318b3ef",
+      "file_seq_S": "PJ14_W_1_S_S_23012019_0748.wav",
+      "baby": "PJ14",
+      "age_month": 0.5,
+      "cause_parents": "S",
+      "cause_stop": "S",
+      "label": "B"
+    },
+    {
+      "role": "query2",
+      "input_interval_s": [
+        20,
+        30
+      ],
+      "source_id": "enes1a-68e6c65acb49",
+      "file_seq_S": "PJ14_W_1_F_F_22012019_1548.wav",
+      "baby": "PJ14",
+      "age_month": 0.5,
+      "cause_parents": "F",
+      "cause_stop": "F",
+      "label": "A"
+    },
+    {
+      "role": "query3",
+      "input_interval_s": [
+        30,
+        40
+      ],
+      "source_id": "enes1a-8a5bf79c4222",
+      "file_seq_S": "PJ14_W_1_S_S_23012019_0648.wav",
+      "baby": "PJ14",
+      "age_month": 0.5,
+      "cause_parents": "S",
+      "cause_stop": "S",
+      "label": "B"
+    }
+  ]
+}

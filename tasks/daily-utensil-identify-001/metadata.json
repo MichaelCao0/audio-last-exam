@@ -1,0 +1,90 @@
+{
+  "task_id": "daily-utensil-identify-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-utensil-identify-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Identifying a tapping tool",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "zW-wRmqA4SA",
+    "url": "https://www.youtube.com/watch?v=zW-wRmqA4SA",
+    "title": "ASMR beating eggs",
+    "uploader": "Asmr Chef",
+    "original_sha256": "6fa5e3fd3ceb2e22ae8860fe476df3fc0f64aa651f9858453e47c9cd9cbcc410"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f5257643b855f0a6fd920338ad4acbecfbe54429ade7dd740a91f66316e8a214",
+      "bytes": 1881644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        84.8,
+        94.6
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 9.8,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      9.8
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Slow down the source when the utensil is raised. The tines are visible around 89.97 s.",
+    "frames": [
+      {
+        "time_s": 86.0,
+        "description": "Tapping the rim of the bowl",
+        "source_id": "zW-wRmqA4SA",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "4ae3bf1f14449e473fc28a113e57f6c04d086942b83aa1ce7874fac86fcd2ff6"
+      },
+      {
+        "time_s": 89.97,
+        "description": "Tines visible",
+        "source_id": "zW-wRmqA4SA",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "3eaaa50e2cb285d18cbbe8dc356fdf874b1c421b541dbeaf19d936dc1e1d9562"
+      },
+      {
+        "time_s": 92.7,
+        "description": "Stirring continues",
+        "source_id": "zW-wRmqA4SA",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "2a25d65286460b756776290ce8f5c0ef62d62cfa6860c1206aab061198aaf715"
+      }
+    ],
+    "checks": [
+      "Fork, including a table fork or metal fork"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Identify a fork specifically. Cutlery or a metal tool alone is too broad."
+}

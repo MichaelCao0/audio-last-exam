@@ -1,0 +1,435 @@
+{
+  "task_id": "daily-alarm-count-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-alarm-count-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Peak simultaneous alarm count",
+    "abilities": [
+      "2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "uKEzK9DNZiQ",
+    "url": "https://www.youtube.com/watch?v=uKEzK9DNZiQ",
+    "title": "Westclox 15396 Classic Twin Bell Wind Up Alarm Clock",
+    "uploader": "4AlarmClocks.Com",
+    "original_sha256": "7e316d0d61e9c0ca609d6c49da9fbfd5dff3e142ffc92176afc35d642d204498"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "644c4520dad568c582d916f71dd5cc68d3b97accb38eda217dd3676cd72f3cae",
+      "bytes": 3515564
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 18.31,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      18.31
+    ],
+    "additional_tracks": [
+      {
+        "source_id": "uKEzK9DNZiQ",
+        "title": "Westclox 15396 Classic Twin Bell Wind Up Alarm Clock",
+        "uploader": "4AlarmClocks.Com",
+        "original_sha256": "7e316d0d61e9c0ca609d6c49da9fbfd5dff3e142ffc92176afc35d642d204498",
+        "url": "https://www.youtube.com/watch?v=uKEzK9DNZiQ",
+        "source_interval_s": [
+          42.89,
+          47.01
+        ],
+        "offset_s": 0.0,
+        "gain_before_master": 1.1548290041469822,
+        "label": "Alarm A"
+      },
+      {
+        "source_id": "RyurlY7danU",
+        "title": "Free Old alarm clock ringing",
+        "uploader": "Rhystic Sound",
+        "original_sha256": "f6fe88a8bbcbd6a76d998530a1f2f0cc0d94c3c970030c09b36dec47f2b8a60a",
+        "url": "https://www.youtube.com/watch?v=RyurlY7danU",
+        "source_interval_s": [
+          6.14,
+          10.67
+        ],
+        "offset_s": 0.4,
+        "gain_before_master": 0.3218233877416634,
+        "label": "Alarm G"
+      },
+      {
+        "source_id": "xRBQypKw8Cw",
+        "title": "Slava mechanical alarm clock ringing",
+        "uploader": "djan hasan",
+        "original_sha256": "08983743b0ff4c12c8d90eeb3e1cb2aed4f00cca906ff0a111dae6fe4cfa78a1",
+        "url": "https://www.youtube.com/watch?v=xRBQypKw8Cw",
+        "source_interval_s": [
+          33.88,
+          38.46
+        ],
+        "offset_s": 4.5,
+        "gain_before_master": 2.0180976913707602,
+        "label": "Alarm D"
+      },
+      {
+        "source_id": "CfDmpB1JmuE",
+        "title": "Twin Hammer Bell Alarm bell Ringing",
+        "uploader": "greg ske",
+        "original_sha256": "85e0eebff5cef2e990a5df8c65a7899bf4884bd0e232ad268f74a06f53f4731b",
+        "url": "https://www.youtube.com/watch?v=CfDmpB1JmuE",
+        "source_interval_s": [
+          13.05,
+          17.29
+        ],
+        "offset_s": 5.1,
+        "gain_before_master": 0.5368967579596166,
+        "label": "Alarm F"
+      },
+      {
+        "source_id": "gFOjUKtvGUs",
+        "title": "⏰2️⃣ Mechanical Alarm Clock Ringing Noise ASMR Sound Effect [Copyright-Free]",
+        "uploader": "Sound Collection Finder ",
+        "original_sha256": "4bf12e023444bb75ef0509474a0217aea28c8a83c91abf9211c2f4c5135f6e51",
+        "url": "https://www.youtube.com/watch?v=gFOjUKtvGUs",
+        "source_interval_s": [
+          15.43,
+          18.96
+        ],
+        "offset_s": 7.1,
+        "gain_before_master": 0.8805162945172648,
+        "label": "Alarm C"
+      },
+      {
+        "source_id": "X6uPOa7I3Ws",
+        "title": "Ikea winding alarm clock",
+        "uploader": "adraghavan",
+        "original_sha256": "cb528156cb6b51849ae4b78660b8cca16ca5bf733ee1f320e762e0d9d96d07bd",
+        "url": "https://www.youtube.com/watch?v=X6uPOa7I3Ws",
+        "source_interval_s": [
+          157.07,
+          158.85
+        ],
+        "offset_s": 8.0,
+        "gain_before_master": 0.1821902585899696,
+        "label": "Alarm B"
+      },
+      {
+        "source_id": "q_UsUMNAaFU",
+        "title": "Vintage Linden Brown Wind Up Travel Folding Alarm Clock w/ Glow Hands - Video",
+        "uploader": "gcpellerin",
+        "original_sha256": "f8eea9a8bdbb73d8a686041ba3a8abd3e6f16fce24f5ea425b4bcf3903b6b252",
+        "url": "https://www.youtube.com/watch?v=q_UsUMNAaFU",
+        "source_interval_s": [
+          33.3,
+          36.64
+        ],
+        "offset_s": 8.6,
+        "gain_before_master": 1.1302854507575242,
+        "label": "Alarm E"
+      },
+      {
+        "source_id": "xRBQypKw8Cw",
+        "title": "Slava mechanical alarm clock ringing",
+        "uploader": "djan hasan",
+        "original_sha256": "08983743b0ff4c12c8d90eeb3e1cb2aed4f00cca906ff0a111dae6fe4cfa78a1",
+        "url": "https://www.youtube.com/watch?v=xRBQypKw8Cw",
+        "source_interval_s": [
+          34.67,
+          39.09
+        ],
+        "offset_s": 11.1,
+        "gain_before_master": 1.8367967551665827,
+        "label": "Alarm D"
+      },
+      {
+        "source_id": "uKEzK9DNZiQ",
+        "title": "Westclox 15396 Classic Twin Bell Wind Up Alarm Clock",
+        "uploader": "4AlarmClocks.Com",
+        "original_sha256": "7e316d0d61e9c0ca609d6c49da9fbfd5dff3e142ffc92176afc35d642d204498",
+        "url": "https://www.youtube.com/watch?v=uKEzK9DNZiQ",
+        "source_interval_s": [
+          39.89,
+          43.65
+        ],
+        "offset_s": 12.3,
+        "gain_before_master": 1.1435342878190458,
+        "label": "Alarm A"
+      },
+      {
+        "source_id": "q_UsUMNAaFU",
+        "title": "Vintage Linden Brown Wind Up Travel Folding Alarm Clock w/ Glow Hands - Video",
+        "uploader": "gcpellerin",
+        "original_sha256": "f8eea9a8bdbb73d8a686041ba3a8abd3e6f16fce24f5ea425b4bcf3903b6b252",
+        "url": "https://www.youtube.com/watch?v=q_UsUMNAaFU",
+        "source_interval_s": [
+          32.93,
+          37.34
+        ],
+        "offset_s": 13.1,
+        "gain_before_master": 1.2604035866952505,
+        "label": "Alarm E"
+      },
+      {
+        "source_id": "RyurlY7danU",
+        "title": "Free Old alarm clock ringing",
+        "uploader": "Rhystic Sound",
+        "original_sha256": "f6fe88a8bbcbd6a76d998530a1f2f0cc0d94c3c970030c09b36dec47f2b8a60a",
+        "url": "https://www.youtube.com/watch?v=RyurlY7danU",
+        "source_interval_s": [
+          9.11,
+          13.82
+        ],
+        "offset_s": 13.6,
+        "gain_before_master": 0.45336879008217096,
+        "label": "Alarm G"
+      },
+      {
+        "source_id": "gFOjUKtvGUs",
+        "title": "⏰2️⃣ Mechanical Alarm Clock Ringing Noise ASMR Sound Effect [Copyright-Free]",
+        "uploader": "Sound Collection Finder ",
+        "original_sha256": "4bf12e023444bb75ef0509474a0217aea28c8a83c91abf9211c2f4c5135f6e51",
+        "url": "https://www.youtube.com/watch?v=gFOjUKtvGUs",
+        "source_interval_s": [
+          19.86,
+          22.8
+        ],
+        "offset_s": 14.0,
+        "gain_before_master": 0.5509299366210083,
+        "label": "Alarm C"
+      }
+    ],
+    "master_gain": 1.1338652026962894,
+    "equalize_segments_rms": false,
+    "mono_mix": true,
+    "silent_base_s": 18.31
+  },
+  "ground_truth_check": {
+    "method": "Continuous ringing from seven separate videos was scheduled into 12 randomly timed intervals. Repeated rings from the same clock never overlap. Include each start and exclude each end, then count active alarms between successive boundaries. From 14.00 to 15.52 s alarms A, C, D, E and G ring together. See the timeline for all events.",
+    "frames": [
+      {
+        "time_s": 43.3,
+        "description": "Alarm A in source",
+        "source_id": "uKEzK9DNZiQ",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "675c400e08f990a87bc7cbc86141740728d1a1b51306b4adcdecc13b65dada9b"
+      },
+      {
+        "time_s": 6.55,
+        "description": "Alarm G in source",
+        "source_id": "RyurlY7danU",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "c34957736309cf9e74f92abb19940365aabb41e37f6c682ad4b4a9a82c7c5c7e"
+      },
+      {
+        "time_s": 34.29,
+        "description": "Alarm D in source",
+        "source_id": "xRBQypKw8Cw",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "8d86021789434f802a656e5d76cba8a99718319b76f6d7d156a89027fbad1ac5"
+      },
+      {
+        "time_s": 13.46,
+        "description": "Alarm F in source",
+        "source_id": "CfDmpB1JmuE",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "47ba9b2f2300916fa5ac14a6d01a45cf9dc1a449cf43bb039014d72425f94758"
+      },
+      {
+        "time_s": 15.84,
+        "description": "Alarm C in source",
+        "source_id": "gFOjUKtvGUs",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "99f3863464464885244939bd38ed7a19eaf9bd229cf786fc75dd887f38254ed8"
+      },
+      {
+        "time_s": 157.48,
+        "description": "Alarm B in source",
+        "source_id": "X6uPOa7I3Ws",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "0b54ee8a52a9b3783cd57021869cfecea06b25e6675e5e3dc1f0bf0b2be80b49"
+      },
+      {
+        "time_s": 33.71,
+        "description": "Alarm E in source",
+        "source_id": "q_UsUMNAaFU",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "554f796533bca033a666ebbf0406868a045fee7a6e3004df93bfec2d3f038b96"
+      }
+    ],
+    "checks": [
+      "Maximum number ringing simultaneously"
+    ],
+    "timeline_columns": [
+      "Time (s)",
+      "Event",
+      "Alarms ringing",
+      "Count"
+    ],
+    "timeline": [
+      [
+        0.0,
+        "Start · A",
+        "A",
+        1
+      ],
+      [
+        0.4,
+        "Start · G",
+        "A G",
+        2
+      ],
+      [
+        4.12,
+        "End · A",
+        "G",
+        1
+      ],
+      [
+        4.5,
+        "Start · D",
+        "D G",
+        2
+      ],
+      [
+        4.93,
+        "End · G",
+        "D",
+        1
+      ],
+      [
+        5.1,
+        "Start · F",
+        "D F",
+        2
+      ],
+      [
+        7.1,
+        "Start · C",
+        "C D F",
+        3
+      ],
+      [
+        8.0,
+        "Start · B",
+        "B C D F",
+        4
+      ],
+      [
+        8.6,
+        "Start · E",
+        "B C D E F",
+        5
+      ],
+      [
+        9.08,
+        "End · D",
+        "B C E F",
+        4
+      ],
+      [
+        9.34,
+        "End · F",
+        "B C E",
+        3
+      ],
+      [
+        9.78,
+        "End · B",
+        "C E",
+        2
+      ],
+      [
+        10.63,
+        "End · C",
+        "E",
+        1
+      ],
+      [
+        11.1,
+        "Start · D",
+        "D E",
+        2
+      ],
+      [
+        11.94,
+        "End · E",
+        "D",
+        1
+      ],
+      [
+        12.3,
+        "Start · A",
+        "A D",
+        2
+      ],
+      [
+        13.1,
+        "Start · E",
+        "A D E",
+        3
+      ],
+      [
+        13.6,
+        "Start · G",
+        "A D E G",
+        4
+      ],
+      [
+        14.0,
+        "Start · C",
+        "A C D E G",
+        5
+      ],
+      [
+        15.52,
+        "End · D",
+        "A C E G",
+        4
+      ],
+      [
+        16.06,
+        "End · A",
+        "C E G",
+        3
+      ],
+      [
+        16.94,
+        "End · C",
+        "E G",
+        2
+      ],
+      [
+        17.51,
+        "End · E",
+        "G",
+        1
+      ],
+      [
+        18.31,
+        "End · G",
+        "None",
+        0
+      ]
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the exact peak simultaneous count. Neither the total ring count nor the number of distinct clocks is scored."
+}

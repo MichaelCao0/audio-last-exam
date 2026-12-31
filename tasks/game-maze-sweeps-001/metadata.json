@@ -1,0 +1,141 @@
+{
+  "task_id": "game-maze-sweeps-001",
+  "status": "pending_evaluation",
+  "review_id": "game-maze-sweeps-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Ball trajectories",
+    "abilities": [
+      "1.2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Physical reasoning"
+    ],
+    "skill": "Infer when the center of a rolling ball passes the rim of a hole from the timing of the drop and landing."
+  },
+  "source": {
+    "title": "SoundAction 251 - Ball maze.mp4",
+    "url": "https://doi.org/10.5281/zenodo.25398502",
+    "original_url": "https://zenodo.org/records/25398502/files/sound-actions-video.zip",
+    "author": "Alexander Refsum Jensenius and Jinyue Guo, fourMs Lab, University of Oslo",
+    "collection": "365 Sound Actions",
+    "member": "MP4/SoundAction 251 - Ball maze.mp4",
+    "public_id": "https://www.youtube.com/watch?v=rCZzgojfYio",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "original_sha256": "7980ce60cfac292d18292a90a96514eca42df3bc5abaf1c1d208c0ad25e37952",
+    "id": "source-7980ce60cfac292d",
+    "uploader": "Alexander Refsum Jensenius and Jinyue Guo, fourMs Lab, University of Oslo",
+    "platform": "Zenodo"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 1878506,
+      "sha256": "dd6fab223f5192423aabd643c22718bb338fd388ad4ea0ec8ca93ae432625bf4"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 2573877,
+      "sha256": "fdc49b8ad14a529a794aa6e5762549c6e61bc6a149a2a57f9f4cdc970873e093"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.966015625,
+        10.749348958333334
+      ]
+    ],
+    "interval_convention": "[start,end) on the source recording",
+    "video_duration_s": 9.783333333333333,
+    "still_times_s": [],
+    "audio_duration_s": 9.783479166666666,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "details": "Continuous source frames [0, 587) at 60 fps. Audio from the same source clock, decoded to stereo 48 kHz signed 16-bit PCM. Video stream starts at 0.966016 s in the original. Opaque rectangles in output pixels (x, y, w, h, first source frame, exclusive last) [(418, 174, 412, 278, 218, 571)]. Silent H.264, square pixels. Resized to 960:540."
+  },
+  "ground_truth_check": {
+    "frames": [
+      {
+        "path": "tests/evidence/proof1.jpg",
+        "bytes": 23918,
+        "sha256": "0a62af2a54d0e0e175c2e1a7b5fcb69e6a7fa3578712e0b00dc7b0f20b15e58a",
+        "time_s": 9.932682291666667,
+        "description": "The ball sinks halfway through the hole",
+        "source_id": "source-7980ce60cfac292d"
+      }
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/observations.json",
+        "bytes": 146,
+        "sha256": "51ac2918ee72ada7a97fb46eada9436afd43ddc653a41e8e4a717b0a90be10bd"
+      },
+      {
+        "path": "tests/evidence/audit.py",
+        "bytes": 335,
+        "sha256": "6ee79672a4c6ce84e9bc9caa620288f5a9cf6704aeef9e41d881af9121f8fc00"
+      },
+      {
+        "path": "tests/evidence/reference.mp4",
+        "bytes": 3359902,
+        "sha256": "de3d1af5d9353e863463d2feba319635ef575c51d15ae6184511ad0b5a5df9c3"
+      }
+    ],
+    "record": "tests/evidence/observations.json",
+    "record_sha256": "51ac2918ee72ada7a97fb46eada9436afd43ddc653a41e8e4a717b0a90be10bd",
+    "method": "Find the frame in the unmasked reference video where the center of the ball is level with the rim. The center panel in proof1.jpg marks that frame. Run python3 tests/evidence/audit.py to convert the zero-based frame index to milliseconds from the start of the clip. The source timestamp includes the original video offset. Only the masked video and the recording are supplied to the model.",
+    "checks": [
+      "original media digest",
+      "input cuts and stream layout",
+      "visual annotation replay",
+      "exact answer shape"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Pass if the single numeric timestamp is within 50 ms of the annotated halfway point, inclusive. Measure from the start of the clip.",
+  "primary_dimension": "Decoding",
+  "sources": [
+    {
+      "title": "SoundAction 251 - Ball maze.mp4",
+      "url": "https://doi.org/10.5281/zenodo.25398502",
+      "original_url": "https://zenodo.org/records/25398502/files/sound-actions-video.zip",
+      "author": "Alexander Refsum Jensenius and Jinyue Guo, fourMs Lab, University of Oslo",
+      "collection": "365 Sound Actions",
+      "member": "MP4/SoundAction 251 - Ball maze.mp4",
+      "public_id": "https://www.youtube.com/watch?v=rCZzgojfYio",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "original_sha256": "7980ce60cfac292d18292a90a96514eca42df3bc5abaf1c1d208c0ad25e37952",
+      "id": "source-7980ce60cfac292d",
+      "uploader": "Alexander Refsum Jensenius and Jinyue Guo, fourMs Lab, University of Oslo",
+      "platform": "Zenodo"
+    }
+  ],
+  "rights": {
+    "author": "Alexander Refsum Jensenius and Jinyue Guo, fourMs Lab, University of Oslo",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://doi.org/10.5281/zenodo.25398502",
+    "changes": "Continuous source frames [0, 587) at 60 fps. Audio from the same source clock, decoded to stereo 48 kHz signed 16-bit PCM. Video stream starts at 0.966016 s in the original. Opaque rectangles in output pixels (x, y, w, h, first source frame, exclusive last) [(418, 174, 412, 278, 218, 571)]. Silent H.264, square pixels. Resized to 960:540. A separate answer video retains the full audio interval, encoded to AAC for human review."
+  },
+  "audio_interval_s": [
+    0.966015625,
+    10.749348958333334
+  ],
+  "visual_provenance": {
+    "source_id": "source-7980ce60cfac292d",
+    "interval_s": [
+      0.966015625,
+      10.749348958333334
+    ],
+    "silent": true,
+    "mask_applied_before_encoding": true,
+    "full_duration": true
+  }
+}

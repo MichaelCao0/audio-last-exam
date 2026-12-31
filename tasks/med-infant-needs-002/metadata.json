@@ -1,0 +1,266 @@
+{
+  "task_id": "med-infant-needs-002",
+  "review_id": "med-infant-needs-002",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Audiovisual infant cry classification",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Inferring a recorded need from facial movements and crying"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "source": {
+    "id": "infant-episodes-bcg002",
+    "platform": "YouTube",
+    "items": [
+      {
+        "id": "7NLp9xswCJI",
+        "platform": "YouTube",
+        "title": "Crying for being held",
+        "uploader": "LouisWen",
+        "url": "https://www.youtube.com/watch?v=7NLp9xswCJI",
+        "original_sha256": "b46224fb9dc24514dcae7fcc50b873be546b2155b0a42e3b2fb93605d9ba5b48",
+        "license": "Redistribution permission not verified",
+        "source_interval_s": [
+          3.92,
+          7.12
+        ]
+      },
+      {
+        "id": "H587HBMMyks",
+        "platform": "YouTube",
+        "title": "Baby Crying to Sleep",
+        "uploader": "Manikandan R",
+        "url": "https://www.youtube.com/watch?v=H587HBMMyks",
+        "original_sha256": "635880a1698f4327172f4d8f0773bbb747eb9ea65f24e287046d470bb65db55a",
+        "license": "Redistribution permission not verified",
+        "source_interval_s": [
+          72.04,
+          75.24
+        ]
+      },
+      {
+        "id": "ugHjU43cJ8Y",
+        "platform": "YouTube",
+        "title": "Love bug crying for bottle.",
+        "uploader": "TheLoveBugg2009",
+        "url": "https://www.youtube.com/watch?v=ugHjU43cJ8Y",
+        "original_sha256": "d29ff0b9c6acb34e62c83afe89bd52fd7ac1afcca6b53fc3859ac50def079c51",
+        "license": "Redistribution permission not verified",
+        "source_interval_s": [
+          2.88,
+          6.08
+        ]
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 748624,
+      "sha256": "5d86aa802ffaca7186ebeb261ec7276e20ac5a2b0bfc16b047ad8a32c31a7d2f"
+    },
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 2027564,
+      "sha256": "a0ff092eebc128e9698716231c018ae45c82b4c4bcad326ba552230fc2145ba5"
+    }
+  ],
+  "processing": {
+    "source_ids_in_playback_order": [
+      "7NLp9xswCJI",
+      "H587HBMMyks",
+      "ugHjU43cJ8Y"
+    ],
+    "video_source_ids_in_playback_order": [
+      "7NLp9xswCJI",
+      "H587HBMMyks",
+      "ugHjU43cJ8Y"
+    ],
+    "source_intervals_s": [
+      [
+        3.92,
+        7.12
+      ],
+      [
+        72.04,
+        75.24
+      ],
+      [
+        2.88,
+        6.08
+      ]
+    ],
+    "video_source_intervals_s": [
+      [
+        3.92,
+        7.12
+      ],
+      [
+        72.04,
+        75.24
+      ],
+      [
+        2.88,
+        6.08
+      ]
+    ],
+    "input_intervals_s": [
+      [
+        0,
+        3.2
+      ],
+      [
+        3.68,
+        6.88
+      ],
+      [
+        7.36,
+        10.56
+      ]
+    ],
+    "segment_lengths_s": [
+      3.2,
+      3.2,
+      3.2
+    ],
+    "gap_s": 0.48,
+    "audio_duration_s": 10.56,
+    "video_duration_s": 10.56,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "frame_rate": 25,
+    "native_sync": true,
+    "original_sync_positions": [
+      1,
+      2,
+      3
+    ],
+    "video_crops": [
+      [
+        103,
+        26,
+        96,
+        "none"
+      ],
+      [
+        46,
+        0,
+        716,
+        "cw"
+      ],
+      [
+        246,
+        51,
+        294,
+        "none"
+      ]
+    ],
+    "steps": "Random permutation of nine natural events. Copy each original 80-frame face excerpt and corresponding 153600 PCM sample frames. Insert 12 black frames and 23040 zero sample frames between clips. No voice replacement. The original pilot used mono audio resampled to dual mono at 48 kHz."
+  },
+  "ground_truth_check": {
+    "method": "Caregiver report or observable response in the source recording.",
+    "record": "tests/evidence/record.json",
+    "record_sha256": "0e84401f6a834ead3ca5c508ac67f00827a14e54a736c328defc2aa8193a28b6",
+    "frames": [
+      {
+        "source_id": "7NLp9xswCJI",
+        "time_s": 8.4,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-1-1.jpg",
+        "sha256": "1d6fce2f45a0e361dc0f04232d9d62b57684231902388c8ed866b9368b7a6dc3",
+        "clip": 1
+      },
+      {
+        "source_id": "7NLp9xswCJI",
+        "time_s": 15.7,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-1-2.jpg",
+        "sha256": "a7c219063744a89d7c89d3498ef82840b9bc78aca4cc29f1960dc81a78a9d500",
+        "clip": 1
+      },
+      {
+        "source_id": "7NLp9xswCJI",
+        "time_s": 22.75,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-1-3.jpg",
+        "sha256": "5e891cf4a0d55e3ba74651ed38d8bd4bc28f64251ac9e1647dccc53bd820b9c4",
+        "clip": 1
+      },
+      {
+        "source_id": "H587HBMMyks",
+        "time_s": 83,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-2-1.jpg",
+        "sha256": "b3b95805b13a7bab8f7e31e4c4fed27eecfe6ca87d366273d05213162980bcff",
+        "clip": 2
+      },
+      {
+        "source_id": "H587HBMMyks",
+        "time_s": 98.5,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-2-2.jpg",
+        "sha256": "e27d498409ddc0044dcafb12ae9fe776738883b666bd9b45394ff1c117db0e42",
+        "clip": 2
+      },
+      {
+        "source_id": "H587HBMMyks",
+        "time_s": 113.75,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-2-3.jpg",
+        "sha256": "5509e26ebf0bd1bbb666d470802c1c65f387186342b623650eaed43eb2eeea97",
+        "clip": 2
+      },
+      {
+        "source_id": "ugHjU43cJ8Y",
+        "time_s": 7.6,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-3-1.jpg",
+        "sha256": "79d12d7fb653029d2311b13b446638ede71aba9164eff02bf5988a5c4502206e",
+        "clip": 3
+      },
+      {
+        "source_id": "ugHjU43cJ8Y",
+        "time_s": 11.2,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-3-2.jpg",
+        "sha256": "796ac933afbff232a2acb6fa880f06fa1f61542d6a355611782c0b7baa4d1145",
+        "clip": 3
+      },
+      {
+        "source_id": "ugHjU43cJ8Y",
+        "time_s": 14.55,
+        "description": "Withheld context. See record.json for the label basis.",
+        "path": "tests/evidence/clip-3-3.jpg",
+        "sha256": "b30f3bb805bd5be11f308cb39c51261ad810aeb7a2114d91d7b3a7938faeb866",
+        "clip": 3
+      }
+    ],
+    "checks": [
+      "All three labels correct in the original order. No extra fields."
+    ]
+  },
+  "overlapping_tasks": [],
+  "pilot_tasks": [
+    "med-infant-need-002",
+    "med-infant-need-008",
+    "med-infant-need-007"
+  ],
+  "split_group": "infant-av-pilot-20261229",
+  "criterion": "All three labels correct in the original order. No extra fields."
+}

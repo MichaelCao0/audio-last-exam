@@ -1,0 +1,146 @@
+{
+  "task_id": "music-score-deviation-001",
+  "status": "pending_evaluation",
+  "review_id": "music-score-deviation-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Score deviations",
+    "abilities": [
+      "1.3",
+      "2.1",
+      "2.2",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Sequence reconstruction"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "j0FynYzQvcM",
+    "url": "https://www.youtube.com/watch?v=j0FynYzQvcM",
+    "title": "Violin Tuner || With real violin sound || A 440 hz",
+    "uploader": "Xavi Morató",
+    "original_sha256": "57dc2829d135d840b1973a558fdacbe86cad5a0aa1718bff3d24cf68d41490dc"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "928cb15a6cf01149014feb9157691a735b1e453e5546f8bc886d6027473e7570",
+      "bytes": 768044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        3,
+        7
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 0.6532380524320903,
+    "additional_tracks": [
+      {
+        "source_id": "ksw2dD-lW6M",
+        "title": "Every Note | Piano",
+        "uploader": "Music in Space",
+        "original_sha256": "b06d67bccc2d0b761b239cd94cbe62c738bf71eaca6424cdeaea05201b2a3653",
+        "url": "https://www.youtube.com/watch?v=ksw2dD-lW6M",
+        "source_interval_s": [
+          80.075,
+          80.875
+        ],
+        "offset_s": 0.07,
+        "gain_before_master": 1.1755443233457503,
+        "label": "40 / C4"
+      },
+      {
+        "source_id": "ksw2dD-lW6M",
+        "title": "Every Note | Piano",
+        "uploader": "Music in Space",
+        "original_sha256": "b06d67bccc2d0b761b239cd94cbe62c738bf71eaca6424cdeaea05201b2a3653",
+        "url": "https://www.youtube.com/watch?v=ksw2dD-lW6M",
+        "source_interval_s": [
+          84.076,
+          84.876
+        ],
+        "offset_s": 1.07,
+        "gain_before_master": 1.5300041772687847,
+        "label": "42 / D4"
+      },
+      {
+        "source_id": "ksw2dD-lW6M",
+        "title": "Every Note | Piano",
+        "uploader": "Music in Space",
+        "original_sha256": "b06d67bccc2d0b761b239cd94cbe62c738bf71eaca6424cdeaea05201b2a3653",
+        "url": "https://www.youtube.com/watch?v=ksw2dD-lW6M",
+        "source_interval_s": [
+          88.076,
+          88.876
+        ],
+        "offset_s": 2.07,
+        "gain_before_master": 1.0703395635557003,
+        "label": "44 / E4"
+      }
+    ],
+    "segment_lengths_s": [
+      4
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Use the four beats in the prompt as the score. Individual piano samples from a key-by-key video are layered over a real violin tuning recording. The sampled sequence is C4, D4, E4 and a rest. Review needed. The third sample is labeled E4 and has a peak near 330 Hz, while the supplied answer key expects F4. The original scoring key is retained.",
+    "frames": [
+      {
+        "time_s": 4.0,
+        "description": "Violin A string",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "a315e95549ee879d577c489cf7f4a67e187d013d4d44706408c7d3cc5f087300",
+        "source_id": "j0FynYzQvcM"
+      },
+      {
+        "time_s": 80.45,
+        "description": "Beat 1, C4",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "39215521d8ff2a206674ad3c962cbd441a90182c30cc7a54f23bf1eaa195b543",
+        "source_id": "ksw2dD-lW6M"
+      },
+      {
+        "time_s": 84.45,
+        "description": "Beat 2, D4",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "491971d131d01543152e029804fa834126846438710f26258ff80988917ec266",
+        "source_id": "ksw2dD-lW6M"
+      },
+      {
+        "time_s": 88.45,
+        "description": "Beat 3, E4",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "b5971826b63b7e342abc8a88c08cbd5e4cbb1b6f56dfb32059d525e8f9d77229",
+        "source_id": "ksw2dD-lW6M"
+      }
+    ],
+    "checks": [
+      "Beat 3 marked incorrect",
+      "Key lists F4",
+      "Beat 4 omitted"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The incorrect beat number, actual pitch and omitted beat number must all match the key. Beats are numbered from 1."
+}

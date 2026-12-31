@@ -1,0 +1,81 @@
+{
+  "task_id": "phys-bounce-time-001",
+  "status": "pending_evaluation",
+  "review_id": "phys-bounce-time-001",
+  "classification": {
+    "domain": "phys",
+    "chapter": 1,
+    "l1": "Physical Science",
+    "l2": "Bounce prediction",
+    "abilities": [
+      "1.1",
+      "2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Processing dense events",
+      "Physical reasoning"
+    ],
+    "skill": "Quantitative estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "A6I3JI4vJv0",
+    "url": "https://www.youtube.com/watch?v=A6I3JI4vJv0",
+    "title": "Animation Reference: Bouncing ball - ping pong",
+    "uploader": "katluk",
+    "original_sha256": "720bdd1f9233da9075dbb86ab6e345740baba804c3dc0be878661c6e05e155e7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "df58977451d8cbdc310879746aa85b0bba39b568436e200990436a61a8b88ebd",
+      "bytes": 57644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.26,
+        0.56
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 0.3,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The first two contacts occur at about 0.43 and 0.73 s in the source. Subtracting the clip start of 0.26 s gives 0.47 s.",
+    "frames": [
+      {
+        "time_s": 0.43,
+        "description": "First contact",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "f9bc941b2fcc13b41956de938a2779f01dd90d1c9cf1d46afcd0a2ca78ae0b8a"
+      },
+      {
+        "time_s": 0.57,
+        "description": "Rebound",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "6d1ffc348c46f656bd2e8e529519613e7ada6216a138ed72c7d4e1efe3e0cf3c"
+      },
+      {
+        "time_s": 0.73,
+        "description": "Second contact",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "9193052a60119ac98ad41697b5809661fe07475715c4bb0fbc2ea018ead37ac7"
+      }
+    ]
+  },
+  "overlapping_tasks": [
+    "phys-bounce-count-001"
+  ],
+  "criterion": "Use the recording start as time zero. The absolute error must be at most 0.04 s, inclusive."
+}

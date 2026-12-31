@@ -1,0 +1,90 @@
+{
+  "task_id": "game-dice-material-face-002",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-material-face-002",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Values of the remaining dice",
+    "abilities": [
+      "1.2.3",
+      "2.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Tracking multiple sources"
+    ],
+    "skill": "Motion and outcomes"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "R04",
+    "url": null,
+    "title": "Mixed-material dice · Take 4",
+    "uploader": null,
+    "original_sha256": "510f47599948fd721a430031865fc4ff6d69ff247e27254c8e8ca7196010cda2"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "06c43ffc33c81b584df5c291864a7c3cd047f626101cfbc06d4e66696ad639ff",
+      "bytes": 2093100
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.0,
+        10.901333
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 10.9013333,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      10.9013333
+    ],
+    "additional_tracks": []
+  },
+  "ground_truth_check": {
+    "method": "The recording is identical to game-dice-material-face-001. Test the tasks separately. The final close-up shows 3 at the back, 3 on the right and 6 on the left.",
+    "frames": [
+      {
+        "time_s": 7.63,
+        "description": "Cup lifted",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "81149f7910634a41f6db6d89766e9f67a9aa6cdc25ed6b30ecd3b4510d320316"
+      },
+      {
+        "time_s": 9.83,
+        "description": "White dice come into focus",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "616d98fab5ecf0f1bc7f665c1dbccd235d46a32384f4fc424f2ef9722a2e425f"
+      },
+      {
+        "time_s": 10.36,
+        "description": "6 on the left, 3 at the back and 3 on the right",
+        "source_id": "R04",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "de9608fc04911f0aa2824fcc69036049004c5220e326eebc4bd9aab768c3a23b"
+      }
+    ],
+    "checks": [
+      "Two 3s and one 6 in any order"
+    ]
+  },
+  "overlapping_tasks": [
+    "game-dice-face-015",
+    "game-dice-material-face-001"
+  ],
+  "criterion": "Give every remaining value with its correct multiplicity. Order is irrelevant. Omissions, extras and a sum alone fail."
+}

@@ -1,0 +1,126 @@
+{
+  "options": {
+    "A": "Wallabi Beach (southern end), Wallabi Point, New South Wales, Australia",
+    "B": "Freshwater Beach, Sydney, Australia",
+    "C": "Banna Strand, County Kerry, Ireland",
+    "D": "Old Bar Beach, Old Bar, New South Wales, Australia",
+    "E": "Aughacasla Beach, County Kerry, Ireland",
+    "F": "Inch Beach, County Kerry, Ireland",
+    "G": "Curl Curl Beach, Sydney, Australia",
+    "H": "Manly Beach, Sydney, Australia"
+  },
+  "episodes": [
+    {
+      "clip": 1,
+      "label": "H",
+      "setting": "Manly Beach, Sydney, Australia",
+      "site": "Manly Beach, Sydney, Australia",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Manly%20Beach%2C%20Sydney%2C%20Australia",
+      "source_id": "commons-4526813",
+      "source_description": "Video of Manly Beach at sunset",
+      "coordinates_if_provided": [],
+      "location_evidence": "The creator identifies the scene as a sunset at Manly Beach. The source video is also categorized under Manly Beach in Sydney.",
+      "source_interval_s": [
+        38,
+        46
+      ],
+      "input_interval_s": [
+        0,
+        8
+      ],
+      "crop_xywh": [
+        190,
+        0,
+        256,
+        144
+      ],
+      "source_size": [
+        640,
+        384
+      ],
+      "frame": "tests/evidence/clip-1.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 1.170786
+      },
+      "archive_clip_id": "R04"
+    },
+    {
+      "clip": 2,
+      "label": "E",
+      "setting": "Aughacasla Beach, County Kerry, Ireland",
+      "site": "Aughacasla Beach, County Kerry, Ireland",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Aughacasla%20Beach%2C%20County%20Kerry%2C%20Ireland",
+      "source_id": "commons-178835387",
+      "source_description": "Waves on a calm Tralee Bay, at Aughacasla Beach, near Castlegregory.",
+      "coordinates_if_provided": [],
+      "location_evidence": "The creator describes a view across Tralee Bay from Aughacasla Beach near Castlegregory, County Kerry.",
+      "source_interval_s": [
+        4,
+        12
+      ],
+      "input_interval_s": [
+        8,
+        16
+      ],
+      "crop_xywh": [
+        1216,
+        0,
+        608,
+        342
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-2.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.8988449,
+        "gain_db": 1.255029
+      },
+      "archive_clip_id": "R05"
+    },
+    {
+      "clip": 3,
+      "label": "A",
+      "setting": "Wallabi Beach (southern end), Wallabi Point, New South Wales, Australia",
+      "site": "Wallabi Beach (southern end), Wallabi Point, New South Wales, Australia",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Wallabi%20Beach%20%28southern%20end%29%2C%20Wallabi%20Point%2C%20New%20South%20Wales%2C%20Australia",
+      "source_id": "commons-190662799",
+      "source_description": "Video of surf conditions and recreational surfing at Southern Wallabi Beach, near Saltwater National Park, New South Wales, showing wave activity and swimmers in coastal waters.",
+      "coordinates_if_provided": [],
+      "location_evidence": "The creator identifies the surf footage as Southern Wallabi Beach near Saltwater National Park in New South Wales. The label refers to the southern end of the beach.",
+      "source_interval_s": [
+        2,
+        10
+      ],
+      "input_interval_s": [
+        16,
+        24
+      ],
+      "crop_xywh": [
+        28,
+        0,
+        1024,
+        576
+      ],
+      "source_size": [
+        1080,
+        1920
+      ],
+      "frame": "tests/evidence/clip-3.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.093588,
+        "gain_db": 0.673063
+      },
+      "archive_clip_id": "R06"
+    }
+  ],
+  "scope": "The uploaders identify the named sites. Map search links refer to places, not exact camera coordinates. The cropped sky and eight seconds of audio may fit several sites."
+}

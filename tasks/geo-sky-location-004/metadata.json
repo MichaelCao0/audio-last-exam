@@ -1,0 +1,176 @@
+{
+  "task_id": "geo-sky-location-004",
+  "status": "pending_evaluation",
+  "review_id": "geo-sky-location-004",
+  "classification": {
+    "chapter": 5,
+    "domain": "geo",
+    "l1": "Architecture and Earth Science",
+    "l2": "Outdoor recording location",
+    "skill": "Inferring the recording setting from sky and sound",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  "source": {
+    "id": "commons-105267911",
+    "platform": "Wikimedia Commons",
+    "title": "Lightning and rain in Tuntorp.webm",
+    "url": "https://commons.wikimedia.org/wiki/File:Lightning_and_rain_in_Tuntorp.webm",
+    "uploader": "W.carter",
+    "original_sha256": "621720e5e1f5192588d5fae9f0575db0f4f754c5a748378d57935e1b4afe42e1",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "W.carter",
+    "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record."
+  },
+  "sources": [
+    {
+      "id": "commons-105267911",
+      "platform": "Wikimedia Commons",
+      "title": "Lightning and rain in Tuntorp.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Lightning_and_rain_in_Tuntorp.webm",
+      "uploader": "W.carter",
+      "original_sha256": "621720e5e1f5192588d5fae9f0575db0f4f754c5a748378d57935e1b4afe42e1",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "W.carter",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record."
+    },
+    {
+      "id": "commons-75836042",
+      "platform": "Wikimedia Commons",
+      "title": "Flock of birds near Padilla Bay 2.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Flock_of_birds_near_Padilla_Bay_2.webm",
+      "uploader": "Cody Logan",
+      "original_sha256": "80efcc4e11af9bba96e1a9467b66728a7d5ff05eaa2600d8fe9fd74da00b359d",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Cody Logan",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record."
+    },
+    {
+      "id": "commons-121919960",
+      "platform": "Wikimedia Commons",
+      "title": "2022-06-03 LJUBLJANA Doma zanimivi oblaki.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:2022-06-03_LJUBLJANA_Doma_zanimivi_oblaki.webm",
+      "uploader": "NaIzletuSi ™",
+      "original_sha256": "7af78dd0a6a66a51ffae506cf70940de8150a9e64a4b020bae89850a5748112a",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "NaIzletuSi ™",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record."
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "55772dfad0d7b7bf24c5fbf4dc6b13c4eb56b0830376f9d9213eb417e9c26de7",
+      "bytes": 4608044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "e16fcf042651a9159dddc80f2bfe4c0347f4d27c925aaf9398233304985a4f28",
+      "bytes": 1593253
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        21,
+        29
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        13,
+        21
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "input_start_s": [
+      0,
+      8,
+      16
+    ],
+    "segment_lengths_s": [
+      8,
+      8,
+      8
+    ],
+    "video_duration_s": 24,
+    "video_fps": 24,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "audio_duration_s": 24,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "description": "Contiguous synchronized excerpts. Each frame is cropped from its own original video. Sound is decoded directly from that original over the matching time range. Stereo channels remain in order. Mono is duplicated. Fixed gain per excerpt to -23 dBFS RMS with -3 dBFS peak cap and 10 ms endpoint fades. No inference of stereo direction is required.",
+    "segment_audio": [
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.7574389,
+        "gain_db": 12.030857
+      },
+      {
+        "original_channels": 1,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 20.893248
+      },
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.2766583,
+        "gain_db": 16.886829
+      }
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Location from the uploader and the uncropped scene. The evidence record identifies each source, interval and crop. Only the setting in the option is graded.",
+    "record": "tests/evidence/locations.json",
+    "record_sha256": "310af8343a06b5e1dbe80cbfaeb170b229e3661fd8053a192f1dcd68f1cafd9d",
+    "frames": [
+      {
+        "path": "tests/evidence/clip-1.jpg",
+        "sha256": "5646ee87002f2ca9c0b39b9ef13f8013120fc2a60008cefe81a201f06dd768fa",
+        "bytes": 75974,
+        "time_s": 25,
+        "source_id": "commons-105267911",
+        "description": "Clip 1: Lightning and rain in Tuntorp.webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-2.jpg",
+        "sha256": "4eea163fb77009bac8effd8fde995f10d3275b34ee3363984430fdb53daf3927",
+        "bytes": 89105,
+        "time_s": 16,
+        "source_id": "commons-75836042",
+        "description": "Clip 2: Flock of birds near Padilla Bay 2.webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-3.jpg",
+        "sha256": "8a0363e5e784c5310089e495885010055b9fe945dc10c946e58be64dc0fd9c9d",
+        "bytes": 37869,
+        "time_s": 17,
+        "source_id": "commons-121919960",
+        "description": "Clip 3: 2022-06-03 LJUBLJANA Doma zanimivi oblaki.webm. A green outline, if present, shows the sky crop."
+      }
+    ]
+  },
+  "overlapping_tasks": []
+}

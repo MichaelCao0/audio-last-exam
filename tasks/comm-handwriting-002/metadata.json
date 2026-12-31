@@ -1,0 +1,94 @@
+{
+  "task_id": "comm-handwriting-002",
+  "status": "pending_evaluation",
+  "review_id": "comm-handwriting-002",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Reconstructing handwritten text",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "LD3Ts0sHI5Y",
+    "url": "https://www.youtube.com/watch?v=LD3Ts0sHI5Y",
+    "title": "[ASMR] Writing Sounds of Sailor 21K Gold Fine nib on Apica Notebook and Pilot Iroshizuku Inaho Ink",
+    "uploader": "PenSachi Company",
+    "original_sha256": "79726fea53aebd91616e1bb8a8c054ea80b52ca00fd11c3a592c4bc9b699de2b"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f2921d2829b6be6fe476a859dca10b3de7bd7f17f1de5fbd500230affc6d14e5",
+      "bytes": 1722284
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        42.16,
+        51.13
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.97,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      8.97
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Check the writing on the last line of the source. Pause and enlarge the slanted text if needed.",
+    "frames": [
+      {
+        "time_s": 42.26,
+        "description": "Pen moves to a new line",
+        "source_id": "LD3Ts0sHI5Y",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "76fb2ae87f909390a034d025c3045ed37eaa2d995c73af50fa3a589099fb1a3b"
+      },
+      {
+        "time_s": 45.02,
+        "description": "Writing the word Kill",
+        "source_id": "LD3Ts0sHI5Y",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "283b85f61018689fb834e653e6b1da697e1afc7970b32cfd100aa33139a53f11"
+      },
+      {
+        "time_s": 51.1,
+        "description": "Complete book title",
+        "source_id": "LD3Ts0sHI5Y",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "0689aebbc169f9dc9e73202e5cb5b6423345ecec2fcfd8e53433e9574d13511b"
+      }
+    ],
+    "checks": [
+      "To Kill a Mockingbird"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "All four words and their order must match. Ignore case, surrounding spaces and final punctuation."
+}

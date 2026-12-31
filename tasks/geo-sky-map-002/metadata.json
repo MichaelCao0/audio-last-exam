@@ -1,0 +1,188 @@
+{
+  "task_id": "geo-sky-map-002",
+  "status": "pending_evaluation",
+  "review_id": "geo-sky-map-002",
+  "classification": {
+    "chapter": 5,
+    "domain": "geo",
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  "source": {
+    "id": "commons-4526813",
+    "platform": "Wikimedia Commons",
+    "title": "ManlyBeachSunset.ogv",
+    "url": "https://commons.wikimedia.org/wiki/File:ManlyBeachSunset.ogv",
+    "uploader": "Privatemusings",
+    "original_sha256": "ab1da9fa06f6a4f8678f368f0e009553b2024b70b0187737b8cc3617d692de43",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Privatemusings",
+    "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+    "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/ManlyBeachSunset.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_file_version": "original",
+    "commons_master_sha1": "a89d6cc19e76fb9dfe6fd01a8ff6ab2471994c6f"
+  },
+  "sources": [
+    {
+      "id": "commons-4526813",
+      "platform": "Wikimedia Commons",
+      "title": "ManlyBeachSunset.ogv",
+      "url": "https://commons.wikimedia.org/wiki/File:ManlyBeachSunset.ogv",
+      "uploader": "Privatemusings",
+      "original_sha256": "ab1da9fa06f6a4f8678f368f0e009553b2024b70b0187737b8cc3617d692de43",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Privatemusings",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/ManlyBeachSunset.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "a89d6cc19e76fb9dfe6fd01a8ff6ab2471994c6f"
+    },
+    {
+      "id": "commons-178835387",
+      "platform": "Wikimedia Commons",
+      "title": "Waves-1013354, Dingle Peninsula, Co. Kerry, Ireland.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Waves-1013354,_Dingle_Peninsula,_Co._Kerry,_Ireland.webm",
+      "uploader": "Maoileann",
+      "original_sha256": "e5ea8d156902829a441ee864df0ff72898d83d24cad622f3eae386e7c77b339b",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Maoileann",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Waves-1013354%2C_Dingle_Peninsula%2C_Co._Kerry%2C_Ireland.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "7868a5d7854e6c1f246eadb8b82d5436a0c2207a"
+    },
+    {
+      "id": "commons-190662799",
+      "platform": "Wikimedia Commons",
+      "title": "Southern Wallabi Beach surf conditions and recreational surfing, Saltwater National Park, New South Wales.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Southern_Wallabi_Beach_surf_conditions_and_recreational_surfing,_Saltwater_National_Park,_New_South_Wales.webm",
+      "uploader": "JaredMcKenzie",
+      "original_sha256": "dc9c3b986b4b81c48a941d3c92e4bdb6f90c9288660f3ee079963690aa16a093",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "JaredMcKenzie",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Southern_Wallabi_Beach_surf_conditions_and_recreational_surfing%2C_Saltwater_National_Park%2C_New_South_Wales.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "e1960970aaa649c3ce6a7c30ff39086db40f65e1"
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "536c48a2573704b89854aa9435fe3affe8502db059d59cc3ac5c42df4963f21b",
+      "bytes": 4608044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "0c22538400b6fee80d68a48fe4ec154aa98697dda2ec5a397f10982323402ec6",
+      "bytes": 1575525
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        38,
+        46
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        2,
+        10
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "input_start_s": [
+      0,
+      8,
+      16
+    ],
+    "segment_lengths_s": [
+      8,
+      8,
+      8
+    ],
+    "video_duration_s": 24,
+    "video_fps": 24,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "audio_duration_s": 24,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "description": "Contiguous synchronized excerpts. Each frame is cropped from its own original video. Sound is decoded directly from that original over the matching time range. Stereo channels remain in order. Mono is duplicated. Fixed gain per excerpt to -23 dBFS RMS with -3 dBFS peak cap and 10 ms endpoint fades. No inference of stereo direction is required.",
+    "segment_audio": [
+      {
+        "original_channels": 2,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 1.170786
+      },
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.8988449,
+        "gain_db": 1.255029
+      },
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.093588,
+        "gain_db": 0.673063
+      }
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Location from the uploader and the uncropped scene. The evidence record identifies each source, interval and crop. Grade the named site at the stated granularity.",
+    "record": "tests/evidence/locations.json",
+    "record_sha256": "e531ba33646211bfe0153854c92cc2665da2a2a7caa8434e1d054db4e3cf03b0",
+    "frames": [
+      {
+        "path": "tests/evidence/clip-1.jpg",
+        "sha256": "37d96ba49cf2230781a9e762257b8dbee7b808a59d60bf65a56764ad893a1702",
+        "bytes": 55566,
+        "time_s": 42,
+        "source_id": "commons-4526813",
+        "description": "Clip 1: ManlyBeachSunset.ogv. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-2.jpg",
+        "sha256": "301bd327f832c7861878b063082cb3b73ffecba402e079d5512464b7ee633d18",
+        "bytes": 58575,
+        "time_s": 8,
+        "source_id": "commons-178835387",
+        "description": "Clip 2: Waves-1013354, Dingle Peninsula, Co. Kerry, Ireland.webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-3.jpg",
+        "sha256": "a84bd8ccbe6700f989a29859f34cf676cedebdf3f52207a492e3db59caa58e32",
+        "bytes": 222873,
+        "time_s": 6,
+        "source_id": "commons-190662799",
+        "description": "Clip 3: Southern Wallabi Beach surf conditions and recreational surfing, Saltwater National Park, New South Wales.webm. A green outline, if present, shows the sky crop."
+      }
+    ]
+  },
+  "overlapping_tasks": []
+}

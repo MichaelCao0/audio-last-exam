@@ -1,0 +1,58 @@
+{
+  "answer": [
+    "Wernicke's aphasia",
+    "Broca's aphasia"
+  ],
+  "normalization": "phrase",
+  "labels": {
+    "0": [
+      "韦尼克失语",
+      "韦尼克失语症",
+      "韦尼克型失语",
+      "韦尼克型失语症",
+      "韦尼克氏失语症",
+      "韦尼克氏失语",
+      "韦尔尼克失语症",
+      "威尔尼克失语症",
+      "威尔尼克失语",
+      "韦尼凯失语症",
+      "感觉性失语",
+      "感觉性失语症",
+      "感受性失语",
+      "感受性失语症",
+      "Wernicke",
+      "Wernicke型失语",
+      "Wernicke失语症",
+      "Wernicke失语",
+      "Wernicke aphasia",
+      "Wernicke’s aphasia",
+      "Wernicke's",
+      "Wernicke’s",
+      "receptive aphasia"
+    ],
+    "1": [
+      "布罗卡失语",
+      "布罗卡失语症",
+      "布洛卡失语",
+      "布洛卡失语症",
+      "布罗卡氏失语症",
+      "布罗卡型失语症",
+      "布罗卡型失语",
+      "布洛卡氏失语症",
+      "布洛卡型失语症",
+      "运动性失语",
+      "运动性失语症",
+      "表达性失语",
+      "表达性失语症",
+      "Broca",
+      "Broca失语",
+      "Broca失语症",
+      "Broca型失语",
+      "Broca aphasia",
+      "Broca’s aphasia",
+      "Broca's",
+      "Broca’s",
+      "expressive aphasia"
+    ]
+  }
+}

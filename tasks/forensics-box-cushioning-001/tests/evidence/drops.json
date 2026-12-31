@@ -1,0 +1,153 @@
+{
+  "labels": {
+    "L": "near left",
+    "R": "far right"
+  },
+  "input_clips": [
+    {
+      "trial": 1,
+      "source_id": "local-box-drop-01",
+      "source_drop": 1,
+      "source_interval_s": [
+        1.201,
+        2.201
+      ],
+      "source_impact_s": 1.601,
+      "input_interval_s": [
+        0.0,
+        1.5
+      ],
+      "input_audio_sample_frames": [
+        0,
+        72000
+      ],
+      "content_interval_s": [
+        0.25,
+        1.25
+      ],
+      "input_impact_s": 0.65,
+      "pcm_sha256": "981bed7f6b88c6437be7fa4cd5547a5691d7a5036b00c3fc96a01802a6202515",
+      "cut_sha256": "800d19987e83b9a128fa915f887cc0789eff541ed9e98a2c133fa2e8c4e5d479",
+      "padded_box": "R",
+      "after_drop": "trial-1.jpg",
+      "reveal": "opening-1.jpg",
+      "input_video_frames": [
+        0,
+        90
+      ],
+      "content_video_frames": [
+        15,
+        75
+      ]
+    },
+    {
+      "trial": 2,
+      "source_id": "local-box-drop-04",
+      "source_drop": 1,
+      "source_interval_s": [
+        1.053,
+        2.053
+      ],
+      "source_impact_s": 1.453,
+      "input_interval_s": [
+        1.5,
+        3.0
+      ],
+      "input_audio_sample_frames": [
+        72000,
+        144000
+      ],
+      "content_interval_s": [
+        1.75,
+        2.75
+      ],
+      "input_impact_s": 2.15,
+      "pcm_sha256": "ec0f63a819ed1ad0a172aa8c88e138d6298b2108c429cea3784f640076e02a18",
+      "cut_sha256": "3e1587aa69647a37c971b5fdab454e760cbceca31726e0f52637af60b70a96a1",
+      "padded_box": "L",
+      "after_drop": "trial-2.jpg",
+      "reveal": "opening-4.jpg",
+      "input_video_frames": [
+        90,
+        180
+      ],
+      "content_video_frames": [
+        105,
+        165
+      ]
+    },
+    {
+      "trial": 3,
+      "source_id": "local-box-drop-02",
+      "source_drop": 1,
+      "source_interval_s": [
+        1.701,
+        2.701
+      ],
+      "source_impact_s": 2.101,
+      "input_interval_s": [
+        3.0,
+        4.5
+      ],
+      "input_audio_sample_frames": [
+        144000,
+        216000
+      ],
+      "content_interval_s": [
+        3.25,
+        4.25
+      ],
+      "input_impact_s": 3.65,
+      "pcm_sha256": "5216da36196b1233d04f853290f563a6d923303aeb1b90053975b03bdbe8c3bb",
+      "cut_sha256": "ac9399c136c0f31a079d9375c63356f652f4c73c9c7ae2193fb650054939e4ef",
+      "padded_box": "R",
+      "after_drop": "trial-3.jpg",
+      "reveal": "opening-2.jpg",
+      "input_video_frames": [
+        180,
+        270
+      ],
+      "content_video_frames": [
+        195,
+        255
+      ]
+    },
+    {
+      "trial": 4,
+      "source_id": "local-box-drop-03",
+      "source_drop": 1,
+      "source_interval_s": [
+        1.104,
+        2.104
+      ],
+      "source_impact_s": 1.504,
+      "input_interval_s": [
+        4.5,
+        6.0
+      ],
+      "input_audio_sample_frames": [
+        216000,
+        288000
+      ],
+      "content_interval_s": [
+        4.75,
+        5.75
+      ],
+      "input_impact_s": 5.15,
+      "pcm_sha256": "38539aa979a00a83447d67e9baf0c68708126a9c4b64af4b067215aa76b9aa35",
+      "cut_sha256": "43d7d3ad17572f63a51f63ac6a787e30afb5736bfa31227be3a20918b7640cbe",
+      "padded_box": "L",
+      "after_drop": "trial-4.jpg",
+      "reveal": "opening-3.jpg",
+      "input_video_frames": [
+        270,
+        360
+      ],
+      "content_video_frames": [
+        285,
+        345
+      ]
+    }
+  ],
+  "interval_convention": "All intervals are half-open. Video frame indices are zero-based at 60 fps. Slot hashes cover the entire stereo PCM16 slot including silence."
+}

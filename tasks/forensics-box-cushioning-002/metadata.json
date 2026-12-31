@@ -1,0 +1,217 @@
+{
+  "task_id": "forensics-box-cushioning-002",
+  "review_id": "forensics-box-cushioning-002",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Identifying protective packaging from box impacts",
+    "abilities": [
+      "1.2.1",
+      "1.2.3",
+      "2.2",
+      "3.1"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle acoustic differences",
+      "Tracking multiple sources",
+      "Physical reasoning"
+    ],
+    "skill": "Sources and properties"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "source": {
+    "platform": "author-recording",
+    "id": "local-box-cushioning-002",
+    "items": [
+      {
+        "id": "local-box-drop-02",
+        "title": "Two boxes dropped on a table, recording 2",
+        "url": null,
+        "uploader": null,
+        "original_sha256": "dd313bbf5c35029515bbe53752ed276782b3f4cb9825d5aaf01ac5dee445ab1a"
+      },
+      {
+        "id": "local-box-drop-04",
+        "title": "Two boxes dropped on a table, recording 4",
+        "url": null,
+        "uploader": null,
+        "original_sha256": "8409713310b90ad0fdbc070802c5489134ab8d556f3f44cac88a923ecf514fe6"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "19ae3aa62798d99c662f8a2dffaa106d36642a8e5b982064b413933c0f6e22a7",
+      "bytes": 1152044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "45a1da6c4bc06b0a5122b4b4722875aa23222180db7aab4d17b279182d32496d",
+      "bytes": 4048996
+    }
+  ],
+  "processing": {
+    "channels": 2,
+    "sample_rate_hz": 48000,
+    "bit_depth": 16,
+    "audio_duration_s": 6.0,
+    "video_duration_s": 6.0,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "source_ids_in_playback_order": [
+      "local-box-drop-04",
+      "local-box-drop-04",
+      "local-box-drop-02",
+      "local-box-drop-02"
+    ],
+    "source_intervals_s": [
+      [
+        3.163,
+        4.163
+      ],
+      [
+        4.899,
+        5.899
+      ],
+      [
+        4.258,
+        5.258
+      ],
+      [
+        6.574,
+        7.574
+      ]
+    ],
+    "input_onsets_s": [
+      0.65,
+      2.15,
+      3.65,
+      5.15
+    ],
+    "input_intervals_s": [
+      [
+        0.0,
+        1.5
+      ],
+      [
+        1.5,
+        3.0
+      ],
+      [
+        3.0,
+        4.5
+      ],
+      [
+        4.5,
+        6.0
+      ]
+    ],
+    "segment_lengths_s": [
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "lr_correlation_by_trial": [
+      0.603599,
+      0.743152,
+      0.709591,
+      0.723243
+    ],
+    "interval_convention": "[start, end) in seconds",
+    "method": "Use one second of the original stereo AAC decode around each paired impact, with a common 0.98 gain and a 24-bit PCM intermediate. Apply a 5 ms sine-squared ramp at each cut edge, round to 16-bit PCM and pad each side with 250 ms of silence. Preserve channel order, timing and relative levels. No normalization per trial. Use the same one-second intervals for video. Apply the recording's display rotation and scale the full frame to 720 by 1280. At each 60 Hz output timestamp, select the nearest source frame by presentation time within the cut. Pad each side with 15 black frames to match the 250 ms of silence. The silent video and stereo WAV start together at zero.",
+    "frame_rate": 60,
+    "video_width": 720,
+    "video_height": 1280,
+    "video_source_ids_in_playback_order": [
+      "local-box-drop-04",
+      "local-box-drop-04",
+      "local-box-drop-02",
+      "local-box-drop-02"
+    ],
+    "video_source_intervals_s": [
+      [
+        3.163,
+        4.163
+      ],
+      [
+        4.899,
+        5.899
+      ],
+      [
+        4.258,
+        5.258
+      ],
+      [
+        6.574,
+        7.574
+      ]
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Track both boxes from the drop through the uninterrupted opening sequence. No box changes sides. The visible bubble wrap identifies the cushioned cup. The input shows the drops with both boxes closed. Only the verifier receives the opening frames.",
+    "frames": [
+      {
+        "source_id": "local-box-drop-04",
+        "time_s": 3.743,
+        "description": "Trial 1. Both boxes after contact, before either is opened. The nearer box is at lower left.",
+        "path": "tests/evidence/trial-1.jpg",
+        "sha256": "aa4a3e42298893deb30f27d29bb08e8bee75a3e604de413a697913f71995c9d4",
+        "bytes": 43829
+      },
+      {
+        "source_id": "local-box-drop-04",
+        "time_s": 5.479,
+        "description": "Trial 2. Both boxes after contact, before either is opened. The nearer box is at lower left.",
+        "path": "tests/evidence/trial-2.jpg",
+        "sha256": "0d40427f8b9901d95db205a3dd2ba06010ee931221d07dbcc0c56c243dbb2845",
+        "bytes": 39474
+      },
+      {
+        "source_id": "local-box-drop-02",
+        "time_s": 4.838,
+        "description": "Trial 3. Both boxes after contact, before either is opened. The nearer box is at lower left.",
+        "path": "tests/evidence/trial-3.jpg",
+        "sha256": "88c29d4fa7ac9188404764814f6eb08fadfad182bcb3404a1ad4ca0f92d8828b",
+        "bytes": 38209
+      },
+      {
+        "source_id": "local-box-drop-02",
+        "time_s": 7.154,
+        "description": "Trial 4. Both boxes after contact, before either is opened. The nearer box is at lower left.",
+        "path": "tests/evidence/trial-4.jpg",
+        "sha256": "fc951110613bc0031ef53751f1137a49e6fb9b024166a11b5f9568bd2b82c91c",
+        "bytes": 33654
+      },
+      {
+        "source_id": "local-box-drop-02",
+        "time_s": 14.65,
+        "description": "The open boxes show bubble wrap around the cup in the farther box on the right. The other cup is bare.",
+        "path": "tests/evidence/opening-2.jpg",
+        "sha256": "3633b89e41133126114bcdae6ced736916bf7b5f846d7d2a4f08e32b0ed6be2c",
+        "bytes": 109730
+      },
+      {
+        "source_id": "local-box-drop-04",
+        "time_s": 14.6,
+        "description": "The open boxes show bubble wrap around the cup in the nearer box on the left. The other cup is bare.",
+        "path": "tests/evidence/opening-4.jpg",
+        "sha256": "bce71232884f34f6ccddb2a12cffa4adc37e45cf8a7a5472e4249cbe03c50f9a",
+        "bytes": 120427
+      }
+    ],
+    "record": "tests/evidence/drops.json",
+    "record_sha256": "e9ecadf44f42b6d6b03c36747ab08617db5e44f1715fc3debc9aa8347cbfd423"
+  },
+  "overlapping_tasks": [
+    "forensics-box-cushioning-001"
+  ],
+  "limitations": "The reference identifies the cup wrapped in bubble wrap. The recordings do not establish a drop rating or compliance with a packaging safety standard. The two impacts may overlap. Channel orientation is uncalibrated. The forms share recordings 2 and 4 but no audiovisual intervals. Keep them in the same data split. The opening verifies the label. The motion and sound of the closed boxes may still be ambiguous.",
+  "criterion": "One point for the exact four-position sequence, zero otherwise.",
+  "split_group": "local-box-cushioning"
+}

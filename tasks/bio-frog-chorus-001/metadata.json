@@ -1,0 +1,308 @@
+{
+  "task_id": "bio-frog-chorus-001",
+  "status": "pending_evaluation",
+  "review_id": "bio-frog-chorus-001",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Animal vocalization",
+    "abilities": [
+      "1.3",
+      "2.1",
+      "2.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Faint sounds under masking",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions"
+    ],
+    "skill": "Tracking one caller in an overlapping chorus from a synchronized visual reference"
+  },
+  "source": {
+    "title": "Frogs Pelophylax ridibundus with two vocal sacs calling (video).webm",
+    "url": "https://commons.wikimedia.org/wiki/File:Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_(video).webm",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_%28video%29.webm",
+    "author": "Vassia Atanassova - Spiritia",
+    "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_sha256": "c4ad5bd829303ab83093bd681d0ef31d2a48fb3ba5a4a0a1d018f8432ca19f9d",
+    "id": "commons-c4ad5bd829303ab8",
+    "uploader": "Vassia Atanassova - Spiritia",
+    "platform": "Wikimedia Commons"
+  },
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 3648078,
+      "sha256": "20ad44052740a636874b17a87336e0bf29c660b2bb4291c3a2afc48283e98c5a"
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "bytes": 16137250,
+      "sha256": "3a351a3bc154d99cbea81cca5f5c4b9bbc8f791217df85404af44a018faa714f"
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.28,
+        19.28
+      ]
+    ],
+    "interval_convention": "[start,end) on the source recording",
+    "video_duration_s": 19,
+    "still_times_s": [],
+    "audio_duration_s": 19.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "details": "The released MP4 and WAV each span 19.000 s. The 25 fps silent H.264 video is a continuous 1280 x 720 crop at (470,250) from source frames 7 through 481 inclusive, starting at source PTS 0.283 s. Frames 0 through 249 of the clip show both frogs. At 10.000 s a fixed opaque 544 x 464 rectangle at (736,112) in the crop covers the target frog and its reflection for all 225 remaining frames. The rest of the scene continues live, including the foreground frog. The occlusion is applied to decoded pixels before encoding and remains constant independent of calls. The unaltered stereo recording from 0.280 to 19.280 s is decoded to 48 kHz PCM. The source frame sample is 3 ms later than the sound start. Unmasked evidence frames are scaled to 896 x 504 from the same crop. Adapted media retain CC BY-SA 4.0."
+  },
+  "ground_truth_check": {
+    "frames": [
+      {
+        "path": "tests/evidence/proof1.jpg",
+        "bytes": 127824,
+        "sha256": "136997ed0d488163aa950ec6f23dae4f2cb0a5c6b48a27eb520099dd314eba4f",
+        "time_s": 10.403,
+        "description": "Original frame 260. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof2.jpg",
+        "bytes": 128687,
+        "sha256": "b71162cee21c90ac4ebfb12b9c493b0dbe7af7c3ee7b648c5d28ca5f815a5c14",
+        "time_s": 10.923,
+        "description": "Original frame 273. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof3.jpg",
+        "bytes": 132337,
+        "sha256": "cb15ddc268719fcd3e6fa6726e3eb05073a1efbe8e68ffc94cdced7b2577f274",
+        "time_s": 11.483,
+        "description": "Original frame 287. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof4.jpg",
+        "bytes": 133898,
+        "sha256": "68101c87edbe1c7eb484b49b87d0f30b241bf6922e842c2b7c351bdaa7b20a45",
+        "time_s": 11.763,
+        "description": "Original frame 294. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof5.jpg",
+        "bytes": 132562,
+        "sha256": "ede04cb3c3078412f7e0a54241d54148c7197aaf8bd9abfe9dc4c68e264f5de9",
+        "time_s": 12.083,
+        "description": "Original frame 302. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof6.jpg",
+        "bytes": 133089,
+        "sha256": "5e69205c36b0a7d5df299669738cb3a8f9c6167ccefaa560695002cf39c944ea",
+        "time_s": 12.403,
+        "description": "Original frame 310. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof7.jpg",
+        "bytes": 133302,
+        "sha256": "50b825d501b54e89f4e69bb4204d07d573c4a5932f4aab5cbe53cfd40787265d",
+        "time_s": 12.763,
+        "description": "Original frame 319. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof8.jpg",
+        "bytes": 126337,
+        "sha256": "a2d534c7c83e74ddadba0d47d2f2a63c829357070abd4e6cc6b5a3f77337ba19",
+        "time_s": 13.123,
+        "description": "Original frame 328. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof9.jpg",
+        "bytes": 128010,
+        "sha256": "903bf15e7e6eb1cf8d17f7000f948a88b95c86f84f7d96cb40ea1d3fb026f2fa",
+        "time_s": 14.163,
+        "description": "Original frame 354. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof10.jpg",
+        "bytes": 125379,
+        "sha256": "9b167dc48a7aa330e4b37149653d6874d160882bf7c1f81c773f1f3c3e770500",
+        "time_s": 14.523,
+        "description": "Original frame 363. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof11.jpg",
+        "bytes": 122434,
+        "sha256": "09934e3d6f34322b8b1736a4deeffe07418b7cccff2fbdb3db39962c38a75884",
+        "time_s": 14.723,
+        "description": "Original frame 368. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof12.jpg",
+        "bytes": 122027,
+        "sha256": "f5f3a25883c7b3a9a408f6d10555d0d74be84e5bcd5c3d19dcb3e76a43478808",
+        "time_s": 15.123,
+        "description": "Original frame 378. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof13.jpg",
+        "bytes": 120611,
+        "sha256": "22ef2500abd1a8a2ce0cd35515db918812a32779a34682ab6cfe1fffbaa8e106",
+        "time_s": 15.323,
+        "description": "Original frame 383. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof14.jpg",
+        "bytes": 122823,
+        "sha256": "35d1c51b5a75d3c4012f31714b023e43910d7a7ebce50cda3c130bd7f34f0434",
+        "time_s": 15.643,
+        "description": "Original frame 391. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof15.jpg",
+        "bytes": 113148,
+        "sha256": "197201882804cee33cde53f12a79961dd750a5547dd25ee62214da0adcaa232c",
+        "time_s": 16.203,
+        "description": "Original frame 405. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof16.jpg",
+        "bytes": 133197,
+        "sha256": "b385018fada6897d023a0b7d0dd237751bac15fa28e45b5f223a3552d5631d13",
+        "time_s": 17.043,
+        "description": "Original frame 426. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof17.jpg",
+        "bytes": 120730,
+        "sha256": "df3cf91b5338d0e9e1e284f1201d2cbfa986fbc3306618a5ccf65a074eadaac9",
+        "time_s": 17.523,
+        "description": "Original frame 438. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof18.jpg",
+        "bytes": 130398,
+        "sha256": "b2049ac93eb123cefe071235eeb6a4392c98c422fb0a8f2ef6398d514c7e0655",
+        "time_s": 17.803,
+        "description": "Original frame 445. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof19.jpg",
+        "bytes": 121917,
+        "sha256": "f6b31b2291a528d6a3737a602a6b740a87af9359460fb3fa65bbc9014df70841",
+        "time_s": 18.083,
+        "description": "Original frame 452. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof20.jpg",
+        "bytes": 128444,
+        "sha256": "3b91ef7893c3ef71c22b5f5a7cf9be2cac9bfdd9ec49f0665b53ab6102878cb0",
+        "time_s": 18.483,
+        "description": "Original frame 462. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof21.jpg",
+        "bytes": 128836,
+        "sha256": "1d1a72fdeed91bd1d87c08d5fbdced55b4dd25c17bdf90a89175a1ad9aee97ea",
+        "time_s": 18.803,
+        "description": "Original frame 470. Inflated paired sacs on the upper yellow-green frog.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      },
+      {
+        "path": "tests/evidence/proof22.jpg",
+        "bytes": 131880,
+        "sha256": "acae498b9541e1ed2fa4cb5982a3a8dd568041098b7eb865ff18f4f32ee1330d",
+        "time_s": 19.163,
+        "description": "Original frame 479. Between swells on the upper frog. The nearer frog may be calling.",
+        "source_id": "commons-c4ad5bd829303ab8"
+      }
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/observations.json",
+        "bytes": 3560,
+        "sha256": "edd669aa8a5640d19915a3ab654cdedc9ecdccca5461450f3578865a07361676"
+      },
+      {
+        "path": "tests/evidence/audit.py",
+        "bytes": 768,
+        "sha256": "34d4a89321a3e91b4aa086efe0857054f26e278d6e5f2413e2b0e5b6b3f71f10"
+      },
+      {
+        "path": "tests/evidence/reference.mp4",
+        "bytes": 11705759,
+        "sha256": "789fd2f36f42c455ee0a18d7d420a199b683907a75b79682dfb7972b6d423668"
+      }
+    ],
+    "record": "tests/evidence/observations.json",
+    "record_sha256": "edd669aa8a5640d19915a3ab654cdedc9ecdccca5461450f3578865a07361676",
+    "method": "Review original video frames in time order. Recompute with python3 tests/evidence/audit.py from the task directory. The script reads visual observations only. The separate reference.mp4 is for review and is never copied into the agent environment.",
+    "checks": [
+      "original media digest",
+      "input cuts and stream layout",
+      "visual annotation replay",
+      "exact answer shape"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return all 9 integers in the requested order. Every entry must match exactly.",
+  "primary_dimension": "Capacity",
+  "sources": [
+    {
+      "title": "Frogs Pelophylax ridibundus with two vocal sacs calling (video).webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_(video).webm",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_%28video%29.webm",
+      "author": "Vassia Atanassova - Spiritia",
+      "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "original_sha256": "c4ad5bd829303ab83093bd681d0ef31d2a48fb3ba5a4a0a1d018f8432ca19f9d",
+      "id": "commons-c4ad5bd829303ab8",
+      "uploader": "Vassia Atanassova - Spiritia",
+      "platform": "Wikimedia Commons"
+    }
+  ],
+  "rights": {
+    "author": "Vassia Atanassova - Spiritia",
+    "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_(video).webm",
+    "changes": "The released MP4 and WAV each span 19.000 s. The 25 fps silent H.264 video is a continuous 1280 x 720 crop at (470,250) from source frames 7 through 481 inclusive, starting at source PTS 0.283 s. Frames 0 through 249 of the clip show both frogs. At 10.000 s a fixed opaque 544 x 464 rectangle at (736,112) in the crop covers the target frog and its reflection for all 225 remaining frames. The rest of the scene continues live, including the foreground frog. The occlusion is applied to decoded pixels before encoding and remains constant independent of calls. The unaltered stereo recording from 0.280 to 19.280 s is decoded to 48 kHz PCM. The source frame sample is 3 ms later than the sound start. Unmasked evidence frames are scaled to 896 x 504 from the same crop. Adapted media retain CC BY-SA 4.0. A cropped answer video retains the full audio interval, encoded to AAC for human review."
+  },
+  "audio_interval_s": [
+    0.28,
+    19.28
+  ],
+  "visual_provenance": {
+    "source_id": "commons-c4ad5bd829303ab8",
+    "interval_s": [
+      0.283,
+      19.283
+    ],
+    "silent": true,
+    "mask_start_s": 10,
+    "mask_applied_before_encoding": true,
+    "full_duration": true
+  }
+}

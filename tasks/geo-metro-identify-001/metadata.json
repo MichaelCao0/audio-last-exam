@@ -1,0 +1,92 @@
+{
+  "task_id": "geo-metro-identify-001",
+  "status": "pending_evaluation",
+  "review_id": "geo-metro-identify-001",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Rail line and train model",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "rf31bArHywU",
+    "url": "https://www.youtube.com/watch?v=rf31bArHywU",
+    "title": "Yamanote Line E235 cab view from Yoyogi to Shinjuku (11)",
+    "uploader": "さくのん",
+    "original_sha256": "f685afa406e2e38c89dca57b0265e20cb1a172485d8208ccc2f044796a8487e7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "718e7aaf776d0a32d5c4166fec2ee208142c4c993671bcd43c0fa74a40980044",
+      "bytes": 2342444
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        9.2,
+        21.4
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 12.2,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      12.2
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The original title identifies a Yamanote Line E235. The clip excludes later station announcements.",
+    "frames": [
+      {
+        "time_s": 9.5,
+        "description": "Forward view at departure",
+        "source_id": "rf31bArHywU",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "2405cee365210d0e3864e672b4c8072788059b27826ace3334917573d984db9d"
+      },
+      {
+        "time_s": 18.5,
+        "description": "Train accelerating",
+        "source_id": "rf31bArHywU",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "d134fd9e9246dd2e7ea64209e2da7f8e3b4155b821376e275c6b098915179868"
+      },
+      {
+        "time_s": 69.8,
+        "description": "Near the platform",
+        "source_id": "rf31bArHywU",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "e5ae3054f9eb2b689127adfb9ec3f4942f01ab1f9d429fb04e6fe41f5d3ccb7c"
+      }
+    ],
+    "checks": [
+      "Tokyo",
+      "Yamanote Line",
+      "E235 series"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "All three fields must match."
+}

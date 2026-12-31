@@ -1,0 +1,235 @@
+{
+  "task_id": "bio-mosquito-flight-001",
+  "review_id": "bio-mosquito-flight-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Mosquito flight tones",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "Zenodo",
+    "id": "AAA003277",
+    "url": "https://doi.org/10.5281/zenodo.24118590",
+    "title": "MosquiTUNER / AUGUSTIN / AAA003277.wav",
+    "uploader": "Julie Augustin et al.",
+    "original_sha256": "e7f72b73ba549605089a7ddd0ddda988ca6ffdde60ef85b19eaba1b886d67a03",
+    "license": "CC BY 4.0",
+    "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA003277.wav",
+    "recording": "Test0423",
+    "individual_id": "M000000354",
+    "species": "Aedes koreicus",
+    "source_sample_rate_hz": 44100
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "3dbd5cc2e0c911894031ca72349a9353f10795e222a49837c0d6087e83c5e3b8",
+      "bytes": 883244
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.17600907029478458,
+        0.3960090702947846
+      ]
+    ],
+    "interval_convention": "[start, end) in each published file",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 4.6,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 1.0,
+    "first_track": {
+      "platform": "Zenodo",
+      "id": "AAA003277",
+      "url": "https://doi.org/10.5281/zenodo.24118590",
+      "title": "MosquiTUNER / AUGUSTIN / AAA003277.wav",
+      "uploader": "Julie Augustin et al.",
+      "original_sha256": "e7f72b73ba549605089a7ddd0ddda988ca6ffdde60ef85b19eaba1b886d67a03",
+      "license": "CC BY 4.0",
+      "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA003277.wav",
+      "recording": "Test0423",
+      "individual_id": "M000000354",
+      "species": "Aedes koreicus",
+      "source_sample_rate_hz": 44100,
+      "source_frames": [
+        7762,
+        17464
+      ],
+      "source_interval_s": [
+        0.17600907029478458,
+        0.3960090702947846
+      ],
+      "offset_s": 0.2,
+      "gain_before_master": 0.8524838251780658
+    },
+    "additional_tracks": [
+      {
+        "platform": "Zenodo",
+        "id": "AAA001348",
+        "url": "https://doi.org/10.5281/zenodo.24118590",
+        "title": "MosquiTUNER / AUGUSTIN / AAA001348.wav",
+        "uploader": "Julie Augustin et al.",
+        "original_sha256": "219bc87c4bcd2c2f7a070a9fc72298fd253dc13984827e46ade5a7432a3a4925",
+        "license": "CC BY 4.0",
+        "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA001348.wav",
+        "recording": "Test0197",
+        "individual_id": "M000000145",
+        "species": "Aedes albopictus",
+        "source_sample_rate_hz": 44100,
+        "source_frames": [
+          6439,
+          16141
+        ],
+        "source_interval_s": [
+          0.14600907029478458,
+          0.3660090702947846
+        ],
+        "offset_s": 1.0,
+        "gain_before_master": 1.0468769560757971,
+        "source_id": "AAA001348"
+      },
+      {
+        "platform": "Zenodo",
+        "id": "AAA001673",
+        "url": "https://doi.org/10.5281/zenodo.24118590",
+        "title": "MosquiTUNER / AUGUSTIN / AAA001673.wav",
+        "uploader": "Julie Augustin et al.",
+        "original_sha256": "4f39631e3090d9bf19802eaef42ea36a00e46e356fac2021d13f5c6b58d7b627",
+        "license": "CC BY 4.0",
+        "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA001673.wav",
+        "recording": "Test0244",
+        "individual_id": "M000000187",
+        "species": "Culex pipiens",
+        "source_sample_rate_hz": 44100,
+        "source_frames": [
+          2822,
+          12524
+        ],
+        "source_interval_s": [
+          0.06399092970521542,
+          0.28399092970521544
+        ],
+        "offset_s": 1.8,
+        "gain_before_master": 0.9142417982593721,
+        "source_id": "AAA001673"
+      },
+      {
+        "platform": "Zenodo",
+        "id": "AAA001057",
+        "url": "https://doi.org/10.5281/zenodo.24118590",
+        "title": "MosquiTUNER / AUGUSTIN / AAA001057.wav",
+        "uploader": "Julie Augustin et al.",
+        "original_sha256": "0f22d177521213920dfdfce487a7d3d4b24e3c31869c0fa3b18d197410a563cc",
+        "license": "CC BY 4.0",
+        "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA001057.wav",
+        "recording": "Test0162",
+        "individual_id": "M000000111",
+        "species": "Aedes albopictus",
+        "source_sample_rate_hz": 44100,
+        "source_frames": [
+          8467,
+          18169
+        ],
+        "source_interval_s": [
+          0.1919954648526077,
+          0.4119954648526077
+        ],
+        "offset_s": 2.6,
+        "gain_before_master": 0.3894351616145945,
+        "source_id": "AAA001057"
+      },
+      {
+        "platform": "Zenodo",
+        "id": "AAA003517",
+        "url": "https://doi.org/10.5281/zenodo.24118590",
+        "title": "MosquiTUNER / AUGUSTIN / AAA003517.wav",
+        "uploader": "Julie Augustin et al.",
+        "original_sha256": "883c6e2df9d1df177b8dd83854d14f63b958a5f054b6dca56bdc4691881662f1",
+        "license": "CC BY 4.0",
+        "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA003517.wav",
+        "recording": "Test0454",
+        "individual_id": "M000000383",
+        "species": "Culex pipiens",
+        "source_sample_rate_hz": 44100,
+        "source_frames": [
+          4498,
+          14200
+        ],
+        "source_interval_s": [
+          0.10199546485260771,
+          0.3219954648526077
+        ],
+        "offset_s": 3.4,
+        "gain_before_master": 0.30681706264034053,
+        "source_id": "AAA003517"
+      },
+      {
+        "platform": "Zenodo",
+        "id": "AAA002963",
+        "url": "https://doi.org/10.5281/zenodo.24118590",
+        "title": "MosquiTUNER / AUGUSTIN / AAA002963.wav",
+        "uploader": "Julie Augustin et al.",
+        "original_sha256": "3ba7d6daa40575169abee21154c05cffa5009c62d65a09ffa020fcf41c292707",
+        "license": "CC BY 4.0",
+        "archive_member": "Dataset_mosquito_sound/Acoustic/AUGUSTIN/AAA002963.wav",
+        "recording": "Test0391",
+        "individual_id": "M000000323",
+        "species": "Culex pipiens",
+        "source_sample_rate_hz": 44100,
+        "source_frames": [
+          10849,
+          20551
+        ],
+        "source_interval_s": [
+          0.24600907029478458,
+          0.46600907029478456
+        ],
+        "offset_s": 4.2,
+        "gain_before_master": 1.4000052959032225,
+        "source_id": "AAA002963"
+      }
+    ],
+    "segment_lengths_s": [
+      0.22,
+      0.22,
+      0.22,
+      0.22,
+      0.22,
+      0.22
+    ],
+    "operations": "Resample contiguous mono crops to 48 kHz, apply 5 ms fades at both edges, adjust each to -21 dBFS RMS, duplicate mono and insert silence. No time or pitch changes."
+  },
+  "ground_truth_check": {
+    "method": "After recording, the researchers determined sex morphologically. Read Sex from each publisher row in playback order. Individual_ID does not encode sex.",
+    "record": "tests/evidence/source_records.json",
+    "record_sha256": "9e7aa439b0b773966359293b3f073bbba11391587cf463d22c0cd859de8656e1",
+    "frames": [],
+    "checks": [
+      "F",
+      "F",
+      "M",
+      "M",
+      "F",
+      "F"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "One ordered six-letter string. Each position must agree with the published sex of the corresponding individual."
+}

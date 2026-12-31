@@ -1,0 +1,100 @@
+{
+  "task": "comm-scroll-divider-001",
+  "source": {
+    "title": "SoundAction 231 - Mouse scrolling.mp4",
+    "url": "https://zenodo.org/records/25398502",
+    "original_url": "https://zenodo.org/records/25398502/files/sound-actions-video.zip#MP4/SoundAction%20231%20-%20Mouse%20scrolling.mp4",
+    "author": "Alexander Refsum Jensenius (recording), Jinyue Guo (collection annotations), University of Oslo",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "collection": "365 Sound Actions",
+    "collection_url": "https://zenodo.org/records/25398502",
+    "member": "MP4/SoundAction 231 - Mouse scrolling.mp4",
+    "original_sha256": "75e4289b96f75e68009a2f654264d4cafef82173e33c013d4765f19af08c998b",
+    "id": "source-75e4289b96f75e68",
+    "uploader": "Alexander Refsum Jensenius (recording), Jinyue Guo (collection annotations), University of Oslo"
+  },
+  "rights": {
+    "author": "Alexander Refsum Jensenius (recording), Jinyue Guo (collection annotations), University of Oslo",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://zenodo.org/records/25398502",
+    "changes": "Keep source frames 60–249 at 60 fps (video begins at 15099/15360 s, audio at zero). Crop to x=310,y=0,w=1300,h=1080. Scale to 390 × 324. Cover x=0–365, y=0–231 from source frame 126. Proofs use the same scale without the mask. Video has no audio. WAV is continuous source audio at 48 kHz, 16-bit stereo PCM, with no edits within the interval. Adapted media retain CC BY 4.0. A separate answer video retains the full audio interval, encoded to AAC for human review."
+  },
+  "audio_interval_s": [
+    1.9830078125,
+    5.149674479166667
+  ],
+  "video_interval_s": [
+    1.9830078125,
+    5.149674479166667
+  ],
+  "frames": [
+    {
+      "path": "tests/evidence/proof1.jpg",
+      "bytes": 22270,
+      "sha256": "54fb106ceee88c9261134f0c3831a3e8c4e7fdda0e7f77a03fccf3fb1329408e",
+      "timestamp_sec": 3.316341,
+      "note": "Source frame 140. At center x=195 the divider is near y=69.0 in this 390 × 324 frame."
+    },
+    {
+      "path": "tests/evidence/proof2.jpg",
+      "bytes": 22151,
+      "sha256": "7917dd27d9acb8d169039ac9b95f9a13928149bb97ba683b697aaad1c5ac57c4",
+      "timestamp_sec": 3.333008,
+      "note": "Source frame 141. At center x=195 the divider is near y=32.4 in this 390 × 324 frame."
+    },
+    {
+      "path": "tests/evidence/proof3.jpg",
+      "bytes": 20649,
+      "sha256": "6d4f4d8e88b3b82b04b8267bffad8645859bc64374bb48f4e4a17f1af86bdd95",
+      "timestamp_sec": 3.983008,
+      "note": "Source frame 180. At center x=195 the divider is near y=81.6 in this 390 × 324 frame."
+    },
+    {
+      "path": "tests/evidence/proof4.jpg",
+      "bytes": 21754,
+      "sha256": "261d1f07ab3ff93aa775e3fc2a4a97de38d720beb2257f6e583f67868aa358ca",
+      "timestamp_sec": 3.999674,
+      "note": "Source frame 181. At center x=195 the divider is near y=46.2 in this 390 × 324 frame."
+    },
+    {
+      "path": "tests/evidence/proof5.jpg",
+      "bytes": 23191,
+      "sha256": "5c0fc750a108852399070673b728744a8dbcae41428378f0f79e34aa2d4bb8e1",
+      "timestamp_sec": 4.683008,
+      "note": "Source frame 222. At center x=195 the divider is near y=60.0 in this 390 × 324 frame."
+    },
+    {
+      "path": "tests/evidence/proof6.jpg",
+      "bytes": 23897,
+      "sha256": "4cee4e51a885aa06e70db2b534e4227d2b8344088dc5a812f3aa13a0ee5edb41",
+      "timestamp_sec": 4.699674,
+      "note": "Source frame 223. At center x=195 the divider is near y=22.8 in this 390 × 324 frame."
+    }
+  ],
+  "files": [
+    {
+      "path": "tests/evidence/observations.json",
+      "bytes": 1350,
+      "sha256": "f407d8332b7b394a572f74e28f5cfefb536c3f58faf80394d7678ce91e8d7d93"
+    },
+    {
+      "path": "tests/evidence/audit.py",
+      "bytes": 572,
+      "sha256": "ee1a1eb9273e823e88ef662a6ae106d3222fac720a1ef989fa65fd2e5c3a92c6"
+    },
+    {
+      "path": "tests/evidence/reference.mp4",
+      "bytes": 352765,
+      "sha256": "c955fef564ca1b2110b5f6f6b3b6f889208701d91d2d3582257235dff766ffbc"
+    }
+  ],
+  "record": "tests/evidence/observations.json",
+  "record_sha256": "f407d8332b7b394a572f74e28f5cfefb536c3f58faf80394d7678ce91e8d7d93",
+  "method": "Review original video frames in time order. Recompute with python3 tests/evidence/audit.py from the task directory. The script reads visual observations only. The separate reference.mp4 is for review and is never copied into the agent environment.",
+  "checks": [
+    "original media digest",
+    "input cuts and stream layout",
+    "visual annotation replay",
+    "exact answer shape"
+  ]
+}

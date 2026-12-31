@@ -1,0 +1,188 @@
+{
+  "task_id": "geo-sky-map-003",
+  "status": "pending_evaluation",
+  "review_id": "geo-sky-map-003",
+  "classification": {
+    "chapter": 5,
+    "domain": "geo",
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  "source": {
+    "id": "commons-165929346",
+    "platform": "Wikimedia Commons",
+    "title": "Fourmile Creek (33454542072).webm",
+    "url": "https://commons.wikimedia.org/wiki/File:Fourmile_Creek_(33454542072).webm",
+    "uploader": "Greg Shine / Bureau of Land Management, Oregon & Washington",
+    "original_sha256": "a92026588c0d712bc71bad5bc89aeb34960bf11326265d7558bc0b19a9a1865d",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-BLM",
+    "attribution": "Greg Shine / Bureau of Land Management, Oregon & Washington",
+    "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+    "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fourmile_Creek_%2833454542072%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_file_version": "original",
+    "commons_master_sha1": "080b42cfca6be38e0649158f3f5269c43a19dc76"
+  },
+  "sources": [
+    {
+      "id": "commons-165929346",
+      "platform": "Wikimedia Commons",
+      "title": "Fourmile Creek (33454542072).webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Fourmile_Creek_(33454542072).webm",
+      "uploader": "Greg Shine / Bureau of Land Management, Oregon & Washington",
+      "original_sha256": "a92026588c0d712bc71bad5bc89aeb34960bf11326265d7558bc0b19a9a1865d",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-BLM",
+      "attribution": "Greg Shine / Bureau of Land Management, Oregon & Washington",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fourmile_Creek_%2833454542072%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "080b42cfca6be38e0649158f3f5269c43a19dc76"
+    },
+    {
+      "id": "commons-28921148",
+      "platform": "Wikimedia Commons",
+      "title": "Geese migration at FortWhyte.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Geese_migration_at_FortWhyte.webm",
+      "uploader": "Teles",
+      "original_sha256": "0d541c23d34d6482420f86beb8dc06315881751dfc733296aff0381fb0713336",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Teles",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Geese_migration_at_FortWhyte.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "efd41fb947dce1acc3df9ee250ee9126bbc931ca"
+    },
+    {
+      "id": "commons-171886190",
+      "platform": "Wikimedia Commons",
+      "title": "Naturschutzgebiet Billudden lub 2025-07-14 mov02.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Billudden_lub_2025-07-14_mov02.webm",
+      "uploader": "Lukas Beck",
+      "original_sha256": "7aad9d4475058604baf1bc470efb7ce675dc465a5362463ddc65a7acf1cb2ac8",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Lukas Beck",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Naturschutzgebiet_Billudden_lub_2025-07-14_mov02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "eb2c6f2c9d895d92c4d048490141eaf5c0129040"
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "dd3f4c354f0fe3de0dfe9044bde68d095120278fe867c41213c74f17cc6d18aa",
+      "bytes": 4608044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "5de2a3e44eee6b987a0d4c6b10757ff2d8a03cfd8f6c6613785f0aea0ee21766",
+      "bytes": 1116032
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        8
+      ],
+      [
+        20,
+        28
+      ],
+      [
+        0.8,
+        8.8
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "input_start_s": [
+      0,
+      8,
+      16
+    ],
+    "segment_lengths_s": [
+      8,
+      8,
+      8
+    ],
+    "video_duration_s": 24,
+    "video_fps": 24,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "audio_duration_s": 24,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "description": "Contiguous synchronized excerpts. Each frame is cropped from its own original video. Sound is decoded directly from that original over the matching time range. Stereo channels remain in order. Mono is duplicated. Fixed gain per excerpt to -23 dBFS RMS with -3 dBFS peak cap and 10 ms endpoint fades. No inference of stereo direction is required.",
+    "segment_audio": [
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.0063444,
+        "gain_db": -3.090517
+      },
+      {
+        "original_channels": 1,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 5.103089
+      },
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": -0.0142108,
+        "gain_db": 4.338439
+      }
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Location from the uploader and the uncropped scene. The evidence record identifies each source, interval and crop. Grade the named site at the stated granularity.",
+    "record": "tests/evidence/locations.json",
+    "record_sha256": "21613206b448ffee3f40d55cb18af050641d9b027b6feda8c5ecaf1c4e6de32c",
+    "frames": [
+      {
+        "path": "tests/evidence/clip-1.jpg",
+        "sha256": "8482d21cc61738e59b96859b4b539edfafcdb69ccd81a5331ab06fd2c81b58e4",
+        "bytes": 158498,
+        "time_s": 4,
+        "source_id": "commons-165929346",
+        "description": "Clip 1: Fourmile Creek (33454542072).webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-2.jpg",
+        "sha256": "673cbce233d755a94c0ff19e0e5e8ded0e7259c65abf1192cec88f79eec358f2",
+        "bytes": 75834,
+        "time_s": 24,
+        "source_id": "commons-28921148",
+        "description": "Clip 2: Geese migration at FortWhyte.webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-3.jpg",
+        "sha256": "d5d4de6c763bebf5634b8885de1712c80774613901a00d9677a603990ab2467c",
+        "bytes": 128098,
+        "time_s": 4.8,
+        "source_id": "commons-171886190",
+        "description": "Clip 3: Naturschutzgebiet Billudden lub 2025-07-14 mov02.webm. A green outline, if present, shows the sky crop."
+      }
+    ]
+  },
+  "overlapping_tasks": []
+}

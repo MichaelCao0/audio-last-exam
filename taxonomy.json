@@ -1,0 +1,217 @@
+{
+  "version": 3,
+  "reference": "https://github.com/vision-last-exam/vision-last-exam",
+  "naming": "{domain}-{task}-{nnn}",
+  "assignment": "Assign each task to one primary domain based on what the question asks the listener to infer. A task may have multiple ability tags. Counts refer to individual tasks in the collection.",
+  "domains": [
+    {
+      "chapter": 1,
+      "prefix": "phys",
+      "name": "Physical Science",
+      "scope": "Collisions, fluid flow, resonance and motion",
+      "count": 21,
+      "regular": 1,
+      "exploratory": 20
+    },
+    {
+      "chapter": 2,
+      "prefix": "med",
+      "name": "Health and Medicine",
+      "scope": "Audio cues that support medical care and everyday health monitoring, including heart and lung sounds, heart rate, sleep, swallowing, speech and infant cries",
+      "count": 14,
+      "regular": 3,
+      "exploratory": 11
+    },
+    {
+      "chapter": 3,
+      "prefix": "bio",
+      "name": "Biology, Agriculture and Food",
+      "scope": "Species, animal behavior, ingredients and food preparation",
+      "count": 15,
+      "regular": 5,
+      "exploratory": 10
+    },
+    {
+      "chapter": 4,
+      "prefix": "ind",
+      "name": "Industrial Manufacturing",
+      "scope": "Machine operation, maintenance, assembly, production processes and defect detection",
+      "count": 18,
+      "regular": 4,
+      "exploratory": 14
+    },
+    {
+      "chapter": 5,
+      "prefix": "geo",
+      "name": "Architecture and Earth Science",
+      "scope": "Architectural acoustics, elevators, urban rail systems, natural phenomena and geographic settings",
+      "count": 14,
+      "regular": 0,
+      "exploratory": 14
+    },
+    {
+      "chapter": 6,
+      "prefix": "sport",
+      "name": "Competitive Sports",
+      "scope": "Sports, player attribution, trajectories and outcomes",
+      "count": 11,
+      "regular": 1,
+      "exploratory": 10
+    },
+    {
+      "chapter": 7,
+      "prefix": "game",
+      "name": "Games, Magic and Puzzles",
+      "scope": "Dice, coin games, tabletop games, mechanical puzzles and skill challenges",
+      "count": 20,
+      "regular": 1,
+      "exploratory": 19
+    },
+    {
+      "chapter": 8,
+      "prefix": "music",
+      "name": "Music and Acoustics",
+      "scope": "Pitch, notation, instruments, rhythm and stereo imaging",
+      "count": 6,
+      "regular": 2,
+      "exploratory": 4
+    },
+    {
+      "chapter": 9,
+      "prefix": "comm",
+      "name": "Language and Human–Computer Interaction",
+      "scope": "Speech, writing, input devices and user actions",
+      "count": 10,
+      "regular": 1,
+      "exploratory": 9
+    },
+    {
+      "chapter": 10,
+      "prefix": "forensics",
+      "name": "Safety, Forensics and Authentication",
+      "scope": "Hazard prediction, missing audio, edit detection, authenticity and event reconstruction",
+      "count": 13,
+      "regular": 1,
+      "exploratory": 12
+    },
+    {
+      "chapter": 11,
+      "prefix": "daily",
+      "name": "Everyday Life and Behavior",
+      "scope": "Household objects, chores, indoor activities and cooperation",
+      "count": 21,
+      "regular": 3,
+      "exploratory": 18
+    }
+  ],
+  "ability_groups": [
+    {
+      "id": 1,
+      "name": "Sensitivity",
+      "count": 136
+    },
+    {
+      "id": 2,
+      "name": "Capacity",
+      "count": 106
+    },
+    {
+      "id": 3,
+      "name": "Decoding",
+      "count": 144
+    }
+  ],
+  "abilities": [
+    {
+      "code": "1.1",
+      "name": "Brief transients",
+      "group": 1,
+      "count": 18,
+      "scope": "Detect very short events such as a ball strike, impact with the ground or the onset of a piano note."
+    },
+    {
+      "code": "1.2.1",
+      "name": "Subtle spatial differences",
+      "group": 1,
+      "count": 16,
+      "scope": "Distinguish small differences in sound direction, relative distance or reflection paths."
+    },
+    {
+      "code": "1.2.2",
+      "name": "Subtle timing differences",
+      "group": 1,
+      "count": 29,
+      "scope": "Distinguish slight changes in the order, spacing, onset, offset or rhythm of closely spaced sounds."
+    },
+    {
+      "code": "1.2.3",
+      "name": "Subtle acoustic differences",
+      "group": 1,
+      "count": 94,
+      "scope": "Detect small changes in pitch, timbre, intensity, resonance or decay."
+    },
+    {
+      "code": "1.3",
+      "name": "Faint sounds under masking",
+      "group": 1,
+      "count": 14,
+      "scope": "Detect a quiet target sound against louder background noise or interference."
+    },
+    {
+      "code": "1.4",
+      "name": "Signals beyond human hearing",
+      "group": 1,
+      "count": 0,
+      "scope": "Identify signals outside the frequency range typically audible to humans."
+    },
+    {
+      "code": "2.1",
+      "name": "Linking cues over time",
+      "group": 2,
+      "count": 75,
+      "scope": "Connect clues from different parts of a recording to infer event order or changes of state."
+    },
+    {
+      "code": "2.2",
+      "name": "Tracking multiple sources",
+      "group": 2,
+      "count": 36,
+      "scope": "Follow individual sources as they alternate or overlap and attribute each sound to a person or object."
+    },
+    {
+      "code": "2.3",
+      "name": "Processing dense events",
+      "group": 2,
+      "count": 23,
+      "scope": "Identify, order or count target events among many sounds occurring in rapid succession."
+    },
+    {
+      "code": "3.1",
+      "name": "Physical reasoning",
+      "group": 3,
+      "count": 75,
+      "scope": "Use patterns of motion, vibration or flow to infer the state of an object, process parameters or future outcomes."
+    },
+    {
+      "code": "3.2",
+      "name": "Applying domain knowledge",
+      "group": 3,
+      "count": 74,
+      "scope": "Use specialized knowledge to infer what produced a sound, why it occurred or what it represents."
+    },
+    {
+      "code": "3.3",
+      "name": "Reconstructing actions",
+      "group": 3,
+      "count": 25,
+      "scope": "Reconstruct actions, steps, participant roles or the course of an event from a sequence of sounds."
+    },
+    {
+      "code": "3.4",
+      "name": "Reconstructing spaces",
+      "group": 3,
+      "count": 27,
+      "scope": "Infer the acoustic setting, object layout, relative positions or a path through space from sound."
+    }
+  ]
+}

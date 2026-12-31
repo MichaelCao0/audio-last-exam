@@ -1,0 +1,137 @@
+{
+  "task_id": "sport-tt-corner-002",
+  "status": "pending_evaluation",
+  "review_id": "sport-tt-corner-002",
+  "classification": {
+    "domain": "sport",
+    "chapter": 6,
+    "l1": "Competitive Sports",
+    "l2": "Identifying a corner from an onboard recording",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "user-provided",
+    "id": "local-LT09",
+    "url": null,
+    "title": "Isle of Man TT onboard lap",
+    "uploader": null,
+    "original_sha256": "5d56394a8be9da0261490b0e84b3ca9915dcbe9eeca720f3f2096d1685872adc"
+  },
+  "modality": "Audio with still images",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "ad13fb2f9db6256b6811bb960be1c1c1da41dd18e5820b18946f3deac7cd9731",
+      "bytes": 8832044
+    },
+    {
+      "path": "environment/assets/image1.jpg",
+      "sha256": "0c279e45f7158ec1439c1be67aca06fb6db2f6f45927d1fd9559cbd75e3ebf5a",
+      "bytes": 1608548
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        38,
+        84
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 46.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      46.0
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "target_interval_s": [
+      32,
+      39
+    ],
+    "diagram": {
+      "description": "Full clockwise circuit from the TT Grandstand. Line geometry is drawn from OpenStreetMap relation 188240. Location labels and markers for miles 1 through 37 are approximate. The numbers are not turn numbers.",
+      "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+      "data_date": "2026-12-25",
+      "references": [
+        "https://www.openstreetmap.org/relation/188240",
+        "https://download.geofabrik.de/europe/isle-of-man/",
+        "https://www.openstreetmap.org/copyright",
+        "https://iom-tt-races-2022.s3.eu-west-1.amazonaws.com/tt-2026-supplementary-regulations-160326_0e9e9815.pdf#page=20",
+        "https://www.iomttmarshals.com/course",
+        "https://www.iomttmarshals.com/course/sector-1",
+        "https://en.wikipedia.org/wiki/List_of_named_corners_of_the_Snaefell_Mountain_Course#Named_corners",
+        "https://iomguru.com/tt/course-map/"
+      ]
+    }
+  },
+  "ground_truth_check": {
+    "method": "Trace the continuous original from the grandstand. The tight right at Quarterbridge near 52 s is followed by acceleration and the left-right combination by the bridge and church at 70–77 s. The course guide identifies this second braking area as Braddan Bridge at about mile 1.70. The target is at 32–39 s in the excerpt.",
+    "frames": [
+      {
+        "time_s": 11.5,
+        "description": "Grandstand at the start",
+        "source_id": "local-LT09",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "78d42b9d8a026c47c7916f107ff6ff1e39175401fd7082d02df82056cdf9edee"
+      },
+      {
+        "time_s": 52.0,
+        "description": "Previous right at Quarterbridge",
+        "source_id": "local-LT09",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "a3d85b7fb11c5d013b46bdb7956747b4e2461dcbf1eba7afe091b3863ade7d31"
+      },
+      {
+        "time_s": 71.2,
+        "description": "Left on the approach to the bridge",
+        "source_id": "local-LT09",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "bb9f78bf69aed3d34aaab0f9daf8b885ba1330209c292be807e91eaac4a26d52"
+      },
+      {
+        "time_s": 74.7,
+        "description": "Right beside the church",
+        "source_id": "local-LT09",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "b0f855c31be734542e5cdb2a7d3a7ac7e47cdf362b204331f68861b1ae92e68a"
+      }
+    ],
+    "checks": [
+      "Return one location name from the map as a string."
+    ],
+    "record_sha256": "8dec8d353e84ce4f85e4b9239405988bed6c699a7d23dd5065d8db36b02619f5",
+    "references": [
+      "https://iom-tt-races-2022.s3.eu-west-1.amazonaws.com/tt-2026-supplementary-regulations-160326_0e9e9815.pdf#page=20",
+      "https://www.iomtt.com/~/media/Files/2008/TT%20Raceguide%2019%2027.ashx#page=4",
+      "https://en.wikipedia.org/wiki/List_of_named_corners_of_the_Snaefell_Mountain_Course#Named_corners",
+      "https://www.openstreetmap.org/relation/188240",
+      "https://download.geofabrik.de/europe/isle-of-man/",
+      "https://www.openstreetmap.org/copyright",
+      "https://www.iomttmarshals.com/course",
+      "https://www.iomttmarshals.com/course/sector-1",
+      "https://iomguru.com/tt/course-map/"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Return one location name from the map as a string."
+}

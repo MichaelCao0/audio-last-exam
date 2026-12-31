@@ -1,0 +1,15 @@
+{
+  "answer": [
+    44,
+    97
+  ],
+  "order": [
+    "clip_A_kg",
+    "clip_B_kg"
+  ],
+  "axis_tolerances": {
+    "0": 2.5,
+    "1": 2.5
+  },
+  "scoring": "Both weights must be within 2.5 kg of the respective references in playback order, including the endpoints. No partial credit."
+}

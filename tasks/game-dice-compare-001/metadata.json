@@ -1,0 +1,87 @@
+{
+  "task_id": "game-dice-compare-001",
+  "status": "pending_evaluation",
+  "review_id": "game-dice-compare-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Counting multiple groups",
+    "abilities": [
+      "1.2.2",
+      "2.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Processing dense events"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "DcoHkXgoDeM",
+    "url": "https://www.youtube.com/watch?v=DcoHkXgoDeM",
+    "title": "#asmrsounds #rolling #dice #most #satisfying #colorful",
+    "uploader": "ASMR Creatives",
+    "original_sha256": "a7a3a73685c6c3b9c4f33f02b869f0ed8ffff165dc5214d53248a63d0a0bc4fa"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "a1265cea40efff23cadcec8d2fb45cb396e26f230c266250c3adc6953e94dd2a",
+      "bytes": 460844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        11.22,
+        12.42
+      ],
+      [
+        14.18,
+        15.38
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 2.4,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "Six green dice can be counted at 12.5 s. At 15.1 s the purple dice form a group of three above and two below.",
+    "frames": [
+      {
+        "time_s": 11.5,
+        "description": "A poured out",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "84b5fba284e0b1ee46b36b39a3f70907565ea4811d0a2439fd39e4b103fa4344"
+      },
+      {
+        "time_s": 12.5,
+        "description": "A at rest",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "c15b763a8a2c04bea9c9eb1d5620334cc22d75f36c71c94739b877e1da601f1c"
+      },
+      {
+        "time_s": 14.54,
+        "description": "B poured out",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "ed32aa5e649da936443b0225a357071827a6983adefea2118f62d0ce12e05fbf"
+      },
+      {
+        "time_s": 15.13,
+        "description": "B at rest",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "4992a47b03310cd6413e5de17fc855bb04cdab7fbfb2bc98e7271753ac5c3762"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Both counts and their order must be exact. Saying which cup held more is insufficient."
+}

@@ -1,0 +1,27 @@
+{
+  "answer": [
+    "Hello",
+    "!",
+    "heart"
+  ],
+  "labels": {
+    "1": [
+      "！",
+      "exclamation mark",
+      "exclamation point",
+      "exclamation"
+    ],
+    "2": [
+      "heart shape",
+      "♥",
+      "♡",
+      "❤",
+      "❤️",
+      "heart symbol",
+      "a heart",
+      "heart-shaped outline",
+      "heart outline",
+      "love heart"
+    ]
+  }
+}

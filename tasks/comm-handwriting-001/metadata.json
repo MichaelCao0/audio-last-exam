@@ -1,0 +1,81 @@
+{
+  "task_id": "comm-handwriting-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-handwriting-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Handwritten character recognition",
+    "abilities": [
+      "1.2.2",
+      "1.2.3",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Subtle acoustic differences",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "4ttxqFcjo8Y",
+    "url": "https://www.youtube.com/watch?v=4ttxqFcjo8Y",
+    "title": "ASMR | Writing kanji in pencil for sleep and relaxation",
+    "uploader": "Japanese Calligrapher Takumi",
+    "original_sha256": "101dfbebec08fe23ea75aaabd475a84472ff2fc4810347fef0513ba4a5e214b8"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "8bbe47d1208ce76555314248d68537a5a168e15d4d70c9e5c9b23faabe7cfd73",
+      "bytes": 5769644
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        6.85,
+        36.9
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 30.05,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0
+  },
+  "ground_truth_check": {
+    "method": "The first square starts blank and gradually fills with the character 愛, which has a heart component in the middle. The simplified form 爱 differs from the one in the source.",
+    "frames": [
+      {
+        "time_s": 7.4,
+        "description": "Before writing",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "71b80dada47f2d503cf2bf1db77ea2105097a711b25d6cebe022ec2435637035"
+      },
+      {
+        "time_s": 23.99,
+        "description": "Middle strokes",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "b7f573923ead96f50f6cefa96c97bdf3c5595d3a3aafdb83934c6933a8acee26"
+      },
+      {
+        "time_s": 36.5,
+        "description": "Completed character",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "7b1173e3c66e4f4fe5cae38460f2e9e66a28b173512fd1154b5a5be3ce2fa61e"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Submit exactly the character on the page. Simplified and traditional forms are not interchangeable."
+}

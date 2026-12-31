@@ -1,0 +1,80 @@
+{
+  "task_id": "daily-loading-crew-006",
+  "status": "pending_evaluation",
+  "review_id": "daily-loading-crew-006",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Counting loaders in a short clip",
+    "abilities": [
+      "1.2.2",
+      "2.1",
+      "2.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing actions"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "D4HC5-GS4sE",
+    "url": "https://www.youtube.com/watch?v=D4HC5-GS4sE",
+    "title": "Incredible Speed! Fastest Way to Load a Brick Truck by Hand",
+    "uploader": "rural crafts ",
+    "original_sha256": "1d9999eb9f6649b6b6e02d519945dba8c226c4fde795256100fe238b438117ae"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "2462e38b437d5361b2cde8ea71dbdbf744bbac9dee47f29c95d9e3eaf89b1378",
+      "bytes": 1324844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0.3,
+        7.2
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 6.9,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      6.9
+    ],
+    "additional_tracks": [],
+    "master_gain": null,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Two people pass bricks quickly. Handoff and placement impacts are close together. Bystanders may also speak, so use the footage to verify the count.",
+    "frames": [
+      {
+        "time_s": 3.2,
+        "description": "Two people passing bricks",
+        "source_id": "D4HC5-GS4sE",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "0418bb72c879790540299d8b35a82fc121a528e57602d34b367de0ba4f5bd226"
+      }
+    ],
+    "checks": [
+      "2 people"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Give the exact count and exclude bystanders."
+}

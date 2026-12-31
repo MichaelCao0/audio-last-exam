@@ -1,0 +1,180 @@
+{
+  "task_id": "med-monitor-rate-001",
+  "status": "pending_evaluation",
+  "review_id": "med-monitor-rate-001",
+  "classification": {
+    "domain": "med",
+    "chapter": 2,
+    "l1": "Health and Medicine",
+    "l2": "Reconstructing simulated monitor readings",
+    "abilities": [
+      "2.2",
+      "2.3",
+      "3.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Tracking multiple sources",
+      "Processing dense events",
+      "Physical reasoning",
+      "Applying domain knowledge"
+    ],
+    "skill": "Numerical estimation"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "kvo53rg9uEw",
+    "url": "https://www.youtube.com/watch?v=kvo53rg9uEw",
+    "title": "Philips Intellivue MP30 Patient Monitor Alarm Sounds (with ZOLL E Series Defib Intervention)",
+    "uploader": "Medical Stuff",
+    "original_sha256": "cb9898069f12b99d0b8e92693858d353aca58697bd60da0312b7795ec54bcbe6"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "4229569612fa822689de7f8ef535c8bdcf396bfdfb3173537e3801bdb286e24d",
+      "bytes": 5932844
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        77,
+        87
+      ],
+      [
+        31,
+        41
+      ],
+      [
+        161,
+        171
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 30.9,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      10.45,
+      10.45,
+      10
+    ],
+    "additional_tracks": [],
+    "master_gain": 4.810235023498535,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "description": "Segments from one file were joined in the order specified in the prompt, with 0.45 s of silence between them. Gain was adjusted uniformly across the full recording at the original speed. The audio is 48 kHz, 16-bit stereo PCM.",
+    "sequential_sources": [
+      {
+        "platform": "youtube",
+        "id": "kvo53rg9uEw",
+        "url": "https://www.youtube.com/watch?v=kvo53rg9uEw",
+        "title": "Philips Intellivue MP30 Patient Monitor Alarm Sounds (with ZOLL E Series Defib Intervention)",
+        "uploader": "Medical Stuff",
+        "original_sha256": "cb9898069f12b99d0b8e92693858d353aca58697bd60da0312b7795ec54bcbe6",
+        "source_interval_s": [
+          77,
+          87
+        ],
+        "gain_before_master": 1.0
+      },
+      {
+        "platform": "youtube",
+        "id": "kvo53rg9uEw",
+        "url": "https://www.youtube.com/watch?v=kvo53rg9uEw",
+        "title": "Philips Intellivue MP30 Patient Monitor Alarm Sounds (with ZOLL E Series Defib Intervention)",
+        "uploader": "Medical Stuff",
+        "original_sha256": "cb9898069f12b99d0b8e92693858d353aca58697bd60da0312b7795ec54bcbe6",
+        "source_interval_s": [
+          31,
+          41
+        ],
+        "gain_before_master": 1.0
+      },
+      {
+        "platform": "youtube",
+        "id": "kvo53rg9uEw",
+        "url": "https://www.youtube.com/watch?v=kvo53rg9uEw",
+        "title": "Philips Intellivue MP30 Patient Monitor Alarm Sounds (with ZOLL E Series Defib Intervention)",
+        "uploader": "Medical Stuff",
+        "original_sha256": "cb9898069f12b99d0b8e92693858d353aca58697bd60da0312b7795ec54bcbe6",
+        "source_interval_s": [
+          161,
+          171
+        ],
+        "gain_before_master": 1.0
+      }
+    ],
+    "silence_after_s": [
+      0.45,
+      0.45,
+      0
+    ],
+    "segment_lengths_include_following_silence": true,
+    "source_ids_in_playback_order": [
+      "kvo53rg9uEw",
+      "kvo53rg9uEw",
+      "kvo53rg9uEw"
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Read the green HR values. Beat tones in A are about 0.43 s apart and those in C about 0.32 s apart. B usually has 1 s intervals but only four tones per 5 s, or 48 bpm. Using only the median interval in B would give 60. The creator identifies the rhythm source as a simulator.",
+    "frames": [
+      {
+        "time_s": 77.15,
+        "description": "A, initial reading",
+        "source_id": "kvo53rg9uEw",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "5e9c7209bbe37cc4b82a3650f4d187a443060322c78e243603beee871cea79f7"
+      },
+      {
+        "time_s": 84.25,
+        "description": "A, stable reading",
+        "source_id": "kvo53rg9uEw",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "184c63470306507a777f57117563a012228794999fcc195e971ea9ec72006c1b"
+      },
+      {
+        "time_s": 32.18,
+        "description": "B, reading",
+        "source_id": "kvo53rg9uEw",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "5ed4d62c7f0edcf13a74cdfcb0ade07a89fbe2d6f50a932d0b43b5a9de42f723"
+      },
+      {
+        "time_s": 38.24,
+        "description": "B, intermittent missing beat",
+        "source_id": "kvo53rg9uEw",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "bf75afbb10455c5cf9e7f86f81e91b119023be65786e2d2692af21be5cbdb7cb"
+      },
+      {
+        "time_s": 162.27,
+        "description": "C, reading",
+        "source_id": "kvo53rg9uEw",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "c7edb81670003d40ce56ed17226706fe37a0a96f9ab8af1716ab6f79d153613d"
+      },
+      {
+        "time_s": 169.23,
+        "description": "C, stable reading",
+        "source_id": "kvo53rg9uEw",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "5a7407222183ca8ac75b50bc2f515b26517fa00fe6f52600fd819d5706ff1e4e"
+      }
+    ],
+    "checks": [
+      "A (bpm)",
+      "B (bpm)",
+      "C (bpm)"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Each reading in playback order must be within 2 bpm of the stable display value."
+}

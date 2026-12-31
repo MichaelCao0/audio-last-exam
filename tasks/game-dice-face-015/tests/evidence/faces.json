@@ -1,0 +1,22 @@
+{
+  "source_id": "R04",
+  "initial": [
+    [
+      4,
+      5,
+      5
+    ],
+    3
+  ],
+  "final": [
+    [
+      3,
+      3,
+      6
+    ],
+    5
+  ],
+  "initial_evidence": "tests/evidence/frame-01.jpg",
+  "final_evidence": "tests/evidence/frame-04.jpg",
+  "ordering": "white dice, then blue die"
+}

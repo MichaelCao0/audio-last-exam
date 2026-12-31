@@ -1,0 +1,62 @@
+{
+  "reference": "The task author supplied the body weights for participants 1 and 2. The clips show movement only. No scale reading or independent measurement is available.",
+  "interval_convention": "Half-open intervals. Time is in seconds. Frame indices and stereo sample indices start at zero.",
+  "input_clips": [
+    {
+      "clip": "A",
+      "source_id": "local-walk-p1-t3",
+      "participant": 1,
+      "take": 3,
+      "activity": "walking down the stairs",
+      "reference_kg": 97,
+      "source_interval_s": [
+        0.1,
+        6.3
+      ],
+      "input_interval_s": [
+        0.0,
+        6.2
+      ],
+      "input_video_frames": [
+        0,
+        186
+      ],
+      "input_audio_sample_frames": [
+        0,
+        297600
+      ],
+      "pcm_sha256": "a04443cf2e92fd4d23228d979967e49967e3677038623a09f12f49ed75ffeb40"
+    },
+    {
+      "clip": "B",
+      "source_id": "local-walk-p2-t1",
+      "participant": 2,
+      "take": 1,
+      "activity": "walking on a level floor",
+      "reference_kg": 44,
+      "source_interval_s": [
+        0.1,
+        8.4
+      ],
+      "input_interval_s": [
+        6.2,
+        14.5
+      ],
+      "input_video_frames": [
+        186,
+        435
+      ],
+      "input_audio_sample_frames": [
+        297600,
+        696000
+      ],
+      "pcm_sha256": "4779bbff43b3671e74c94ea5949163eb51059a4fe6d69a8d54118d23d234a67e"
+    }
+  ],
+  "pairing": {
+    "seed": 3492838796,
+    "method": "Python random.Random. Sample all takes of participant 1, then all takes of participant 2, each from [1, 2, 3] without replacement. Pair by position. Draw randrange(1, 7) and reverse the pair if the corresponding bit is set, starting with the least significant bit."
+  },
+  "split_group": "local-walking-weight-pair",
+  "limitations": "The same two participants appear in all three tasks. Footwear, gait, surface and microphone distance affect the sounds. Keep these tasks in the same data split."
+}

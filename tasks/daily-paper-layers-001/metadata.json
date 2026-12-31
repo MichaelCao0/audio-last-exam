@@ -1,0 +1,137 @@
+{
+  "task_id": "daily-paper-layers-001",
+  "status": "pending_evaluation",
+  "review_id": "daily-paper-layers-001",
+  "classification": {
+    "domain": "daily",
+    "chapter": 11,
+    "l1": "Everyday Life and Behavior",
+    "l2": "Sheets cut together",
+    "abilities": [
+      "1.1",
+      "1.2.3",
+      "3.1"
+    ],
+    "ability_names": [
+      "Brief transients",
+      "Subtle acoustic differences",
+      "Physical reasoning"
+    ],
+    "skill": "Exact counting"
+  },
+  "source": {
+    "platform": "author-recording",
+    "id": "local-LP01",
+    "url": null,
+    "title": "Video 1 · LP01",
+    "uploader": null,
+    "original_sha256": "a5c114c07c52968b7cf979c64420ded78ca5b7b09af00896e1280b93c5c878c7"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "c1e42bc36452a2fc43b6ec0cd26f8bf3cca50e4d215cbb0336f965bb6cd4d152",
+      "bytes": 1013804
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        12.68,
+        13.72
+      ],
+      [
+        15.03,
+        15.97
+      ],
+      [
+        21.18,
+        22.26
+      ],
+      [
+        23.38,
+        24.85
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 5.28,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      1.29,
+      1.19,
+      1.33,
+      1.47
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "silence_after_s": [
+      0.25,
+      0.25,
+      0.25,
+      0
+    ],
+    "segment_lengths_include_following_silence": true
+  },
+  "ground_truth_check": {
+    "method": "Video 1 starts by showing the sheets individually. The full stack has five sheets before one is removed. Four cuts through this stack are retained, omitting the count and long pauses.",
+    "frames": [
+      {
+        "time_s": 1.3,
+        "description": "Counting starts",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "4460ba7828c39cc3c5f2bc88e0965f81aeefef6b21e4f31605f5b17751d1f854"
+      },
+      {
+        "time_s": 4.45,
+        "description": "Sheets spread individually",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "ea972b00913164fa23da8411367a5ee29a09986d5eaa5ce8a9495188d063a2f2"
+      },
+      {
+        "time_s": 6.8,
+        "description": "Stack closed after counting",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "91bb2f7b7cb2e7510a4c9455790f5a310b77829273ed2a7d0a2c8a2c6fc24480"
+      },
+      {
+        "time_s": 13.05,
+        "description": "First cut",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "760762a49edaadf461c1c62cfd8c066720d91872dc185ac092ada8cf3a47be7c"
+      },
+      {
+        "time_s": 21.85,
+        "description": "Another cut",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "3bc81c0166b641f971d3c754ec716fe7fc22e1dd6e622d509e2467da28a245d0"
+      },
+      {
+        "time_s": 24.53,
+        "description": "Before removing a sheet",
+        "source_id": "local-LP01",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "28a5570901909d968bff497c205b4fa67fd60ff78df1bcd8e40c76bed5c60c3d"
+      }
+    ],
+    "checks": [
+      "5 sheets"
+    ]
+  },
+  "overlapping_tasks": [
+    "daily-paper-mix-001"
+  ],
+  "criterion": "Give the exact sheet count. Ignore the number of scissor movements and pieces cut off."
+}

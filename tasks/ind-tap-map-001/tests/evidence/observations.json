@@ -1,0 +1,1183 @@
+{
+  "variant": "d540cefbf0",
+  "events": [
+    {
+      "slot": 1,
+      "role": "inside reference",
+      "source_onset_s": 311.827,
+      "source_interval_s": [
+        311.811,
+        311.923
+      ],
+      "input_onset_s": 0.4,
+      "input_interval_s": [
+        0.384,
+        0.496
+      ],
+      "gain": 4.567262621762695,
+      "spectral_centroid_hz": 793,
+      "position": null,
+      "camera_onset_s": 311.827,
+      "camera_frame": 9355
+    },
+    {
+      "slot": 2,
+      "role": "outside reference",
+      "source_onset_s": 349.884,
+      "source_interval_s": [
+        349.868,
+        349.98
+      ],
+      "input_onset_s": 1.4,
+      "input_interval_s": [
+        1.384,
+        1.496
+      ],
+      "gain": 0.8244551073598664,
+      "spectral_centroid_hz": 2391,
+      "position": null,
+      "camera_onset_s": 349.884,
+      "camera_frame": 10497
+    },
+    {
+      "slot": 3,
+      "role": "probe",
+      "source_onset_s": 297.099,
+      "source_interval_s": [
+        297.083,
+        297.195
+      ],
+      "input_onset_s": 2.4,
+      "input_interval_s": [
+        2.384,
+        2.496
+      ],
+      "gain": 2.0619487006514388,
+      "spectral_centroid_hz": 1054,
+      "position": [
+        6,
+        6
+      ],
+      "camera_onset_s": 297.099,
+      "camera_frame": 8913,
+      "inside": true
+    },
+    {
+      "slot": 4,
+      "role": "probe",
+      "source_onset_s": 311.974,
+      "source_interval_s": [
+        311.958,
+        312.07
+      ],
+      "input_onset_s": 3.4,
+      "input_interval_s": [
+        3.384,
+        3.496
+      ],
+      "gain": 3.568030943662065,
+      "spectral_centroid_hz": 843,
+      "position": [
+        4,
+        2
+      ],
+      "camera_onset_s": 311.974,
+      "camera_frame": 9359,
+      "inside": true
+    },
+    {
+      "slot": 5,
+      "role": "probe",
+      "source_onset_s": 338.033,
+      "source_interval_s": [
+        338.017,
+        338.129
+      ],
+      "input_onset_s": 4.4,
+      "input_interval_s": [
+        4.384,
+        4.496
+      ],
+      "gain": 2.8225230205138634,
+      "spectral_centroid_hz": 801,
+      "position": [
+        5,
+        5
+      ],
+      "camera_onset_s": 338.033,
+      "camera_frame": 10141,
+      "inside": true
+    },
+    {
+      "slot": 6,
+      "role": "probe",
+      "source_onset_s": 340.563,
+      "source_interval_s": [
+        340.547,
+        340.659
+      ],
+      "input_onset_s": 5.4,
+      "input_interval_s": [
+        5.384,
+        5.496
+      ],
+      "gain": 1.8500793615664692,
+      "spectral_centroid_hz": 940,
+      "position": [
+        4,
+        4
+      ],
+      "camera_onset_s": 340.563,
+      "camera_frame": 10217,
+      "inside": true
+    },
+    {
+      "slot": 7,
+      "role": "probe",
+      "source_onset_s": 316.017,
+      "source_interval_s": [
+        316.001,
+        316.113
+      ],
+      "input_onset_s": 6.4,
+      "input_interval_s": [
+        6.384,
+        6.496
+      ],
+      "gain": 0.8778171038797618,
+      "spectral_centroid_hz": 2220,
+      "position": [
+        2,
+        2
+      ],
+      "camera_onset_s": 316.017,
+      "camera_frame": 9481,
+      "inside": false
+    },
+    {
+      "slot": 8,
+      "role": "probe",
+      "source_onset_s": 340.419,
+      "source_interval_s": [
+        340.403,
+        340.515
+      ],
+      "input_onset_s": 7.4,
+      "input_interval_s": [
+        7.384,
+        7.496
+      ],
+      "gain": 1.7264834884481095,
+      "spectral_centroid_hz": 713,
+      "position": [
+        3,
+        6
+      ],
+      "camera_onset_s": 340.419,
+      "camera_frame": 10213,
+      "inside": true
+    },
+    {
+      "slot": 9,
+      "role": "probe",
+      "source_onset_s": 294.347,
+      "source_interval_s": [
+        294.331,
+        294.443
+      ],
+      "input_onset_s": 8.4,
+      "input_interval_s": [
+        8.384,
+        8.496
+      ],
+      "gain": 2.515240414437214,
+      "spectral_centroid_hz": 1060,
+      "position": [
+        1,
+        4
+      ],
+      "camera_onset_s": 294.347,
+      "camera_frame": 8830,
+      "inside": true
+    },
+    {
+      "slot": 10,
+      "role": "probe",
+      "source_onset_s": 315.823,
+      "source_interval_s": [
+        315.807,
+        315.919
+      ],
+      "input_onset_s": 9.4,
+      "input_interval_s": [
+        9.384,
+        9.496
+      ],
+      "gain": 1.0652595175482689,
+      "spectral_centroid_hz": 2356,
+      "position": [
+        7,
+        3
+      ],
+      "camera_onset_s": 315.823,
+      "camera_frame": 9475,
+      "inside": false
+    },
+    {
+      "slot": 11,
+      "role": "probe",
+      "source_onset_s": 259.933,
+      "source_interval_s": [
+        259.917,
+        260.029
+      ],
+      "input_onset_s": 10.4,
+      "input_interval_s": [
+        10.384,
+        10.496
+      ],
+      "gain": 3.8430590756497147,
+      "spectral_centroid_hz": 1094,
+      "position": [
+        7,
+        6
+      ],
+      "camera_onset_s": 259.933,
+      "camera_frame": 7798,
+      "inside": true
+    },
+    {
+      "slot": 12,
+      "role": "probe",
+      "source_onset_s": 349.23,
+      "source_interval_s": [
+        349.214,
+        349.326
+      ],
+      "input_onset_s": 11.4,
+      "input_interval_s": [
+        11.384,
+        11.496
+      ],
+      "gain": 1.8105920212122153,
+      "spectral_centroid_hz": 1011,
+      "position": [
+        5,
+        4
+      ],
+      "camera_onset_s": 349.23,
+      "camera_frame": 10477,
+      "inside": true
+    },
+    {
+      "slot": 13,
+      "role": "probe",
+      "source_onset_s": 318.583,
+      "source_interval_s": [
+        318.567,
+        318.679
+      ],
+      "input_onset_s": 12.4,
+      "input_interval_s": [
+        12.384,
+        12.496
+      ],
+      "gain": 0.7432865849077374,
+      "spectral_centroid_hz": 2257,
+      "position": [
+        6,
+        4
+      ],
+      "camera_onset_s": 318.583,
+      "camera_frame": 9557,
+      "inside": false
+    },
+    {
+      "slot": 14,
+      "role": "probe",
+      "source_onset_s": 312.13,
+      "source_interval_s": [
+        312.114,
+        312.226
+      ],
+      "input_onset_s": 13.4,
+      "input_interval_s": [
+        13.384,
+        13.496
+      ],
+      "gain": 3.2159791380328224,
+      "spectral_centroid_hz": 718,
+      "position": [
+        6,
+        3
+      ],
+      "camera_onset_s": 312.13,
+      "camera_frame": 9364,
+      "inside": true
+    },
+    {
+      "slot": 15,
+      "role": "probe",
+      "source_onset_s": 261.206,
+      "source_interval_s": [
+        261.19,
+        261.302
+      ],
+      "input_onset_s": 14.4,
+      "input_interval_s": [
+        14.384,
+        14.496
+      ],
+      "gain": 1.0185739571430776,
+      "spectral_centroid_hz": 2476,
+      "position": [
+        2,
+        7
+      ],
+      "camera_onset_s": 261.206,
+      "camera_frame": 7836,
+      "inside": false
+    },
+    {
+      "slot": 16,
+      "role": "probe",
+      "source_onset_s": 349.593,
+      "source_interval_s": [
+        349.577,
+        349.689
+      ],
+      "input_onset_s": 15.4,
+      "input_interval_s": [
+        15.384,
+        15.496
+      ],
+      "gain": 1.9951852190144215,
+      "spectral_centroid_hz": 793,
+      "position": [
+        2,
+        5
+      ],
+      "camera_onset_s": 349.593,
+      "camera_frame": 10488,
+      "inside": true
+    },
+    {
+      "slot": 17,
+      "role": "probe",
+      "source_onset_s": 262.194,
+      "source_interval_s": [
+        262.178,
+        262.29
+      ],
+      "input_onset_s": 16.4,
+      "input_interval_s": [
+        16.384,
+        16.496
+      ],
+      "gain": 1.4346444165819567,
+      "spectral_centroid_hz": 961,
+      "position": [
+        3,
+        3
+      ],
+      "camera_onset_s": 262.194,
+      "camera_frame": 7866,
+      "inside": true
+    },
+    {
+      "slot": 18,
+      "role": "probe",
+      "source_onset_s": 296.0,
+      "source_interval_s": [
+        295.984,
+        296.096
+      ],
+      "input_onset_s": 17.4,
+      "input_interval_s": [
+        17.384,
+        17.496
+      ],
+      "gain": 2.607106008954673,
+      "spectral_centroid_hz": 638,
+      "position": [
+        4,
+        3
+      ],
+      "camera_onset_s": 296.0,
+      "camera_frame": 8880,
+      "inside": true
+    },
+    {
+      "slot": 19,
+      "role": "probe",
+      "source_onset_s": 332.702,
+      "source_interval_s": [
+        332.686,
+        332.798
+      ],
+      "input_onset_s": 18.4,
+      "input_interval_s": [
+        18.384,
+        18.496
+      ],
+      "gain": 0.8901586657784433,
+      "spectral_centroid_hz": 2529,
+      "position": [
+        1,
+        2
+      ],
+      "camera_onset_s": 332.702,
+      "camera_frame": 9981,
+      "inside": false
+    },
+    {
+      "slot": 20,
+      "role": "probe",
+      "source_onset_s": 258.81,
+      "source_interval_s": [
+        258.794,
+        258.906
+      ],
+      "input_onset_s": 19.4,
+      "input_interval_s": [
+        19.384,
+        19.496
+      ],
+      "gain": 1.2627312788592888,
+      "spectral_centroid_hz": 2524,
+      "position": [
+        5,
+        6
+      ],
+      "camera_onset_s": 258.81,
+      "camera_frame": 7764,
+      "inside": false
+    },
+    {
+      "slot": 21,
+      "role": "probe",
+      "source_onset_s": 319.635,
+      "source_interval_s": [
+        319.619,
+        319.731
+      ],
+      "input_onset_s": 20.4,
+      "input_interval_s": [
+        20.384,
+        20.496
+      ],
+      "gain": 0.7068489945614106,
+      "spectral_centroid_hz": 2312,
+      "position": [
+        5,
+        7
+      ],
+      "camera_onset_s": 319.635,
+      "camera_frame": 9589,
+      "inside": false
+    },
+    {
+      "slot": 22,
+      "role": "probe",
+      "source_onset_s": 249.528,
+      "source_interval_s": [
+        249.512,
+        249.624
+      ],
+      "input_onset_s": 21.4,
+      "input_interval_s": [
+        21.384,
+        21.496
+      ],
+      "gain": 1.2898907005270042,
+      "spectral_centroid_hz": 2620,
+      "position": [
+        7,
+        5
+      ],
+      "camera_onset_s": 249.528,
+      "camera_frame": 7486,
+      "inside": false
+    },
+    {
+      "slot": 23,
+      "role": "probe",
+      "source_onset_s": 249.853,
+      "source_interval_s": [
+        249.837,
+        249.949
+      ],
+      "input_onset_s": 22.4,
+      "input_interval_s": [
+        22.384,
+        22.496
+      ],
+      "gain": 1.1880327967041608,
+      "spectral_centroid_hz": 2666,
+      "position": [
+        7,
+        7
+      ],
+      "camera_onset_s": 249.853,
+      "camera_frame": 7496,
+      "inside": false
+    },
+    {
+      "slot": 24,
+      "role": "probe",
+      "source_onset_s": 292.986,
+      "source_interval_s": [
+        292.97,
+        293.082
+      ],
+      "input_onset_s": 23.4,
+      "input_interval_s": [
+        23.384,
+        23.496
+      ],
+      "gain": 1.3410552637626518,
+      "spectral_centroid_hz": 905,
+      "position": [
+        7,
+        2
+      ],
+      "camera_onset_s": 292.986,
+      "camera_frame": 8790,
+      "inside": true
+    },
+    {
+      "slot": 25,
+      "role": "probe",
+      "source_onset_s": 295.012,
+      "source_interval_s": [
+        294.996,
+        295.108
+      ],
+      "input_onset_s": 24.4,
+      "input_interval_s": [
+        24.384,
+        24.496
+      ],
+      "gain": 2.1996928193649374,
+      "spectral_centroid_hz": 706,
+      "position": [
+        5,
+        3
+      ],
+      "camera_onset_s": 295.012,
+      "camera_frame": 8850,
+      "inside": true
+    },
+    {
+      "slot": 26,
+      "role": "probe",
+      "source_onset_s": 311.31,
+      "source_interval_s": [
+        311.294,
+        311.406
+      ],
+      "input_onset_s": 25.4,
+      "input_interval_s": [
+        25.384,
+        25.496
+      ],
+      "gain": 0.7394952812438188,
+      "spectral_centroid_hz": 2255,
+      "position": [
+        2,
+        1
+      ],
+      "camera_onset_s": 311.31,
+      "camera_frame": 9339,
+      "inside": false
+    },
+    {
+      "slot": 27,
+      "role": "probe",
+      "source_onset_s": 312.793,
+      "source_interval_s": [
+        312.777,
+        312.889
+      ],
+      "input_onset_s": 26.4,
+      "input_interval_s": [
+        26.384,
+        26.496
+      ],
+      "gain": 0.7111166034803494,
+      "spectral_centroid_hz": 2390,
+      "position": [
+        6,
+        7
+      ],
+      "camera_onset_s": 312.793,
+      "camera_frame": 9384,
+      "inside": false
+    },
+    {
+      "slot": 28,
+      "role": "probe",
+      "source_onset_s": 316.937,
+      "source_interval_s": [
+        316.921,
+        317.033
+      ],
+      "input_onset_s": 27.4,
+      "input_interval_s": [
+        27.384,
+        27.496
+      ],
+      "gain": 1.7757608640365512,
+      "spectral_centroid_hz": 2396,
+      "position": [
+        1,
+        7
+      ],
+      "camera_onset_s": 316.937,
+      "camera_frame": 9508,
+      "inside": false
+    },
+    {
+      "slot": 29,
+      "role": "probe",
+      "source_onset_s": 347.203,
+      "source_interval_s": [
+        347.187,
+        347.299
+      ],
+      "input_onset_s": 28.4,
+      "input_interval_s": [
+        28.384,
+        28.496
+      ],
+      "gain": 0.8807226483808523,
+      "spectral_centroid_hz": 2251,
+      "position": [
+        1,
+        6
+      ],
+      "camera_onset_s": 347.203,
+      "camera_frame": 10416,
+      "inside": false
+    },
+    {
+      "slot": 30,
+      "role": "probe",
+      "source_onset_s": 334.102,
+      "source_interval_s": [
+        334.086,
+        334.198
+      ],
+      "input_onset_s": 29.4,
+      "input_interval_s": [
+        29.384,
+        29.496
+      ],
+      "gain": 3.4044598564667736,
+      "spectral_centroid_hz": 883,
+      "position": [
+        4,
+        6
+      ],
+      "camera_onset_s": 334.102,
+      "camera_frame": 10023,
+      "inside": true
+    },
+    {
+      "slot": 31,
+      "role": "probe",
+      "source_onset_s": 311.48,
+      "source_interval_s": [
+        311.464,
+        311.576
+      ],
+      "input_onset_s": 30.4,
+      "input_interval_s": [
+        30.384,
+        30.496
+      ],
+      "gain": 1.1708554926932002,
+      "spectral_centroid_hz": 2281,
+      "position": [
+        7,
+        1
+      ],
+      "camera_onset_s": 311.48,
+      "camera_frame": 9344,
+      "inside": false
+    },
+    {
+      "slot": 32,
+      "role": "probe",
+      "source_onset_s": 297.644,
+      "source_interval_s": [
+        297.628,
+        297.74
+      ],
+      "input_onset_s": 31.4,
+      "input_interval_s": [
+        31.384,
+        31.496
+      ],
+      "gain": 2.3123658132066542,
+      "spectral_centroid_hz": 946,
+      "position": [
+        3,
+        4
+      ],
+      "camera_onset_s": 297.644,
+      "camera_frame": 8929,
+      "inside": true
+    },
+    {
+      "slot": 33,
+      "role": "probe",
+      "source_onset_s": 343.286,
+      "source_interval_s": [
+        343.27,
+        343.382
+      ],
+      "input_onset_s": 32.4,
+      "input_interval_s": [
+        32.384,
+        32.496
+      ],
+      "gain": 1.0499451211466897,
+      "spectral_centroid_hz": 2369,
+      "position": [
+        6,
+        1
+      ],
+      "camera_onset_s": 343.286,
+      "camera_frame": 10299,
+      "inside": false
+    },
+    {
+      "slot": 34,
+      "role": "probe",
+      "source_onset_s": 350.529,
+      "source_interval_s": [
+        350.513,
+        350.625
+      ],
+      "input_onset_s": 33.4,
+      "input_interval_s": [
+        33.384,
+        33.496
+      ],
+      "gain": 3.8094536176002016,
+      "spectral_centroid_hz": 662,
+      "position": [
+        3,
+        7
+      ],
+      "camera_onset_s": 350.529,
+      "camera_frame": 10516,
+      "inside": true
+    },
+    {
+      "slot": 35,
+      "role": "probe",
+      "source_onset_s": 338.482,
+      "source_interval_s": [
+        338.466,
+        338.578
+      ],
+      "input_onset_s": 34.4,
+      "input_interval_s": [
+        34.384,
+        34.496
+      ],
+      "gain": 1.8111773204218655,
+      "spectral_centroid_hz": 2455,
+      "position": [
+        4,
+        1
+      ],
+      "camera_onset_s": 338.482,
+      "camera_frame": 10154,
+      "inside": false
+    },
+    {
+      "slot": 36,
+      "role": "probe",
+      "source_onset_s": 260.844,
+      "source_interval_s": [
+        260.828,
+        260.94
+      ],
+      "input_onset_s": 35.4,
+      "input_interval_s": [
+        35.384,
+        35.496
+      ],
+      "gain": 1.1534461857799958,
+      "spectral_centroid_hz": 2405,
+      "position": [
+        1,
+        1
+      ],
+      "camera_onset_s": 260.844,
+      "camera_frame": 7825,
+      "inside": false
+    },
+    {
+      "slot": 37,
+      "role": "probe",
+      "source_onset_s": 249.684,
+      "source_interval_s": [
+        249.668,
+        249.78
+      ],
+      "input_onset_s": 36.4,
+      "input_interval_s": [
+        36.384,
+        36.496
+      ],
+      "gain": 1.7496930359161145,
+      "spectral_centroid_hz": 2581,
+      "position": [
+        5,
+        2
+      ],
+      "camera_onset_s": 249.684,
+      "camera_frame": 7491,
+      "inside": false
+    },
+    {
+      "slot": 38,
+      "role": "probe",
+      "source_onset_s": 349.091,
+      "source_interval_s": [
+        349.075,
+        349.187
+      ],
+      "input_onset_s": 37.4,
+      "input_interval_s": [
+        37.384,
+        37.496
+      ],
+      "gain": 2.5400140294214126,
+      "spectral_centroid_hz": 951,
+      "position": [
+        4,
+        5
+      ],
+      "camera_onset_s": 349.091,
+      "camera_frame": 10473,
+      "inside": true
+    },
+    {
+      "slot": 39,
+      "role": "probe",
+      "source_onset_s": 260.099,
+      "source_interval_s": [
+        260.083,
+        260.195
+      ],
+      "input_onset_s": 38.4,
+      "input_interval_s": [
+        38.384,
+        38.496
+      ],
+      "gain": 2.336118691180489,
+      "spectral_centroid_hz": 893,
+      "position": [
+        2,
+        4
+      ],
+      "camera_onset_s": 260.099,
+      "camera_frame": 7803,
+      "inside": true
+    },
+    {
+      "slot": 40,
+      "role": "probe",
+      "source_onset_s": 261.751,
+      "source_interval_s": [
+        261.735,
+        261.847
+      ],
+      "input_onset_s": 39.4,
+      "input_interval_s": [
+        39.384,
+        39.496
+      ],
+      "gain": 1.6536512137049564,
+      "spectral_centroid_hz": 919,
+      "position": [
+        6,
+        5
+      ],
+      "camera_onset_s": 261.751,
+      "camera_frame": 7853,
+      "inside": true
+    },
+    {
+      "slot": 41,
+      "role": "probe",
+      "source_onset_s": 316.41,
+      "source_interval_s": [
+        316.394,
+        316.506
+      ],
+      "input_onset_s": 40.4,
+      "input_interval_s": [
+        40.384,
+        40.496
+      ],
+      "gain": 0.7610920448789675,
+      "spectral_centroid_hz": 2479,
+      "position": [
+        4,
+        7
+      ],
+      "camera_onset_s": 316.41,
+      "camera_frame": 9492,
+      "inside": false
+    },
+    {
+      "slot": 42,
+      "role": "probe",
+      "source_onset_s": 290.318,
+      "source_interval_s": [
+        290.302,
+        290.414
+      ],
+      "input_onset_s": 41.4,
+      "input_interval_s": [
+        41.384,
+        41.496
+      ],
+      "gain": 1.3423092737452516,
+      "spectral_centroid_hz": 2373,
+      "position": [
+        1,
+        5
+      ],
+      "camera_onset_s": 290.318,
+      "camera_frame": 8710,
+      "inside": false
+    },
+    {
+      "slot": 43,
+      "role": "probe",
+      "source_onset_s": 260.27,
+      "source_interval_s": [
+        260.254,
+        260.366
+      ],
+      "input_onset_s": 42.4,
+      "input_interval_s": [
+        42.384,
+        42.496
+      ],
+      "gain": 1.981381853444677,
+      "spectral_centroid_hz": 1109,
+      "position": [
+        3,
+        1
+      ],
+      "camera_onset_s": 260.27,
+      "camera_frame": 7808,
+      "inside": true
+    },
+    {
+      "slot": 44,
+      "role": "probe",
+      "source_onset_s": 260.463,
+      "source_interval_s": [
+        260.447,
+        260.559
+      ],
+      "input_onset_s": 43.4,
+      "input_interval_s": [
+        43.384,
+        43.496
+      ],
+      "gain": 0.7648607362309693,
+      "spectral_centroid_hz": 2231,
+      "position": [
+        1,
+        3
+      ],
+      "camera_onset_s": 260.463,
+      "camera_frame": 7814,
+      "inside": false
+    },
+    {
+      "slot": 45,
+      "role": "probe",
+      "source_onset_s": 333.942,
+      "source_interval_s": [
+        333.926,
+        334.038
+      ],
+      "input_onset_s": 44.4,
+      "input_interval_s": [
+        44.384,
+        44.496
+      ],
+      "gain": 3.249175966724419,
+      "spectral_centroid_hz": 812,
+      "position": [
+        3,
+        2
+      ],
+      "camera_onset_s": 333.942,
+      "camera_frame": 10018,
+      "inside": true
+    },
+    {
+      "slot": 46,
+      "role": "probe",
+      "source_onset_s": 332.867,
+      "source_interval_s": [
+        332.851,
+        332.963
+      ],
+      "input_onset_s": 45.4,
+      "input_interval_s": [
+        45.384,
+        45.496
+      ],
+      "gain": 0.9464390425445646,
+      "spectral_centroid_hz": 2496,
+      "position": [
+        5,
+        1
+      ],
+      "camera_onset_s": 332.867,
+      "camera_frame": 9986,
+      "inside": false
+    },
+    {
+      "slot": 47,
+      "role": "probe",
+      "source_onset_s": 290.962,
+      "source_interval_s": [
+        290.946,
+        291.058
+      ],
+      "input_onset_s": 46.4,
+      "input_interval_s": [
+        46.384,
+        46.496
+      ],
+      "gain": 2.5194225240161354,
+      "spectral_centroid_hz": 1081,
+      "position": [
+        2,
+        3
+      ],
+      "camera_onset_s": 290.962,
+      "camera_frame": 8729,
+      "inside": true
+    },
+    {
+      "slot": 48,
+      "role": "probe",
+      "source_onset_s": 261.573,
+      "source_interval_s": [
+        261.557,
+        261.669
+      ],
+      "input_onset_s": 47.4,
+      "input_interval_s": [
+        47.384,
+        47.496
+      ],
+      "gain": 1.7892565205068178,
+      "spectral_centroid_hz": 1037,
+      "position": [
+        6,
+        2
+      ],
+      "camera_onset_s": 261.573,
+      "camera_frame": 7847,
+      "inside": true
+    },
+    {
+      "slot": 49,
+      "role": "probe",
+      "source_onset_s": 348.648,
+      "source_interval_s": [
+        348.632,
+        348.744
+      ],
+      "input_onset_s": 48.4,
+      "input_interval_s": [
+        48.384,
+        48.496
+      ],
+      "gain": 0.9999463189650805,
+      "spectral_centroid_hz": 2470,
+      "position": [
+        2,
+        6
+      ],
+      "camera_onset_s": 348.648,
+      "camera_frame": 10459,
+      "inside": false
+    },
+    {
+      "slot": 50,
+      "role": "probe",
+      "source_onset_s": 309.815,
+      "source_interval_s": [
+        309.799,
+        309.911
+      ],
+      "input_onset_s": 49.4,
+      "input_interval_s": [
+        49.384,
+        49.496
+      ],
+      "gain": 0.7405895093699971,
+      "spectral_centroid_hz": 2300,
+      "position": [
+        7,
+        4
+      ],
+      "camera_onset_s": 309.815,
+      "camera_frame": 9294,
+      "inside": false
+    },
+    {
+      "slot": 51,
+      "role": "probe",
+      "source_onset_s": 294.844,
+      "source_interval_s": [
+        294.828,
+        294.94
+      ],
+      "input_onset_s": 50.4,
+      "input_interval_s": [
+        50.384,
+        50.496
+      ],
+      "gain": 2.3770505246412754,
+      "spectral_centroid_hz": 966,
+      "position": [
+        3,
+        5
+      ],
+      "camera_onset_s": 294.844,
+      "camera_frame": 8845,
+      "inside": true
+    }
+  ],
+  "position_convention": "One-based [row, column] from upper left",
+  "acoustic_check": "Power-weighted centroid over the first 40 ms after each onset, using a Hann window raised to 0.4. Compare with the reference within each round or the two opening references.",
+  "construction_mask": [
+    "0001000",
+    "0011100",
+    "1111111",
+    "0111110",
+    "0011100",
+    "0110110",
+    "0100010"
+  ],
+  "coordinate_source": "Simulated 7 by 7 scan. No carved sample or physical defect map was measured.",
+  "camera_matches_audio": true
+}

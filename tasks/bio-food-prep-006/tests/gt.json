@@ -1,0 +1,26 @@
+{
+  "answer": [
+    "image 2",
+    "image 1"
+  ],
+  "labels": {
+    "0": [
+      "2",
+      "image two",
+      "image2",
+      "picture 2",
+      "green pepper",
+      "green bell pepper",
+      "green sweet pepper",
+      "green capsicum"
+    ],
+    "1": [
+      "1",
+      "image one",
+      "image1",
+      "picture 1",
+      "carrot",
+      "carrots"
+    ]
+  }
+}

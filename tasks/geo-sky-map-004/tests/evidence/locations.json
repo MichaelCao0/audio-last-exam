@@ -1,0 +1,140 @@
+{
+  "options": {
+    "A": "Shwesandaw Pagoda, Bagan, Myanmar",
+    "B": "Hunter Peak, Guadalupe Mountains, Texas, USA",
+    "C": "Mount Kita summit, Yamanashi, Japan",
+    "D": "Guadalupe Peak, Guadalupe Mountains, Texas, USA",
+    "E": "Pyathada Pagoda, Bagan, Myanmar",
+    "F": "Mount Fuji summit area, Shizuoka and Yamanashi, Japan",
+    "G": "Bush Mountain, Guadalupe Mountains, Texas, USA",
+    "H": "Bulethi Pagoda, Bagan, Myanmar"
+  },
+  "episodes": [
+    {
+      "clip": 1,
+      "label": "D",
+      "setting": "Guadalupe Peak, Guadalupe Mountains, Texas, USA",
+      "site": "Guadalupe Peak, Guadalupe Mountains, Texas, USA",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Guadalupe%20Peak%2C%20Guadalupe%20Mountains%2C%20Texas%2C%20USA",
+      "source_id": "commons-27789446",
+      "source_description": "Sunset from the summit of Guadalupe Peak, the highest point in Texas. An alternate version is available here on Youtube .",
+      "coordinates_if_provided": [
+        {
+          "lat": 31.89119,
+          "lon": -104.86075,
+          "primary": true,
+          "globe": "earth"
+        }
+      ],
+      "location_evidence": "The creator identifies the summit of Guadalupe Peak in Texas. The original video also provides coordinates.",
+      "source_interval_s": [
+        10.7,
+        18.7
+      ],
+      "input_interval_s": [
+        0,
+        8
+      ],
+      "crop_xywh": [
+        514,
+        0,
+        480,
+        270
+      ],
+      "source_size": [
+        1080,
+        606
+      ],
+      "frame": "tests/evidence/clip-1.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": -0.5067381,
+        "gain_db": -4.285571
+      },
+      "archive_clip_id": "R10"
+    },
+    {
+      "clip": 2,
+      "label": "A",
+      "setting": "Shwesandaw Pagoda, Bagan, Myanmar",
+      "site": "Shwesandaw Pagoda, Bagan, Myanmar",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Shwesandaw%20Pagoda%2C%20Bagan%2C%20Myanmar",
+      "source_id": "commons-37312381",
+      "source_description": "A sunset seen from Shwesandaw Pagoda in Bagan , Myanmar.",
+      "coordinates_if_provided": [
+        {
+          "lat": 21.163889,
+          "lon": 94.866111,
+          "primary": true,
+          "globe": "earth"
+        }
+      ],
+      "location_evidence": "The source description identifies the view as looking out from Shwesandaw Pagoda in Bagan, Myanmar. The source page also provides coordinates.",
+      "source_interval_s": [
+        4,
+        12
+      ],
+      "input_interval_s": [
+        8,
+        16
+      ],
+      "crop_xywh": [
+        560,
+        28,
+        768,
+        432
+      ],
+      "source_size": [
+        1920,
+        1080
+      ],
+      "frame": "tests/evidence/clip-2.jpg",
+      "audio": {
+        "original_channels": 1,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 20.031818
+      },
+      "archive_clip_id": "R11"
+    },
+    {
+      "clip": 3,
+      "label": "F",
+      "setting": "Mount Fuji summit area, Shizuoka and Yamanashi, Japan",
+      "site": "Mount Fuji summit area, Shizuoka and Yamanashi, Japan",
+      "map_search": "https://www.google.com/maps/search/?api=1&query=Mount%20Fuji%20summit%20area%2C%20Shizuoka%20and%20Yamanashi%2C%20Japan",
+      "source_id": "commons-27334866",
+      "source_description": "Recorded on 17 Jul 2011 morning. Mt.Fuji is the highest mountain in Japan. This video is recorded at almost 3700m above sea level. I was very happy to hike in comfortable climate and good weather.",
+      "coordinates_if_provided": [],
+      "location_evidence": "The title identifies the summit of Mount Fuji, and the creator gives an elevation of about 3,700 m. The label covers the summit area without assuming a particular trailhead or the exact highest point.",
+      "source_interval_s": [
+        599,
+        607
+      ],
+      "input_interval_s": [
+        16,
+        24
+      ],
+      "crop_xywh": [
+        620,
+        52,
+        512,
+        288
+      ],
+      "source_size": [
+        1280,
+        720
+      ],
+      "frame": "tests/evidence/clip-3.jpg",
+      "audio": {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.9471062,
+        "gain_db": 6.445901
+      },
+      "archive_clip_id": "R12"
+    }
+  ],
+  "scope": "The uploaders identify the named sites. Map search links refer to places, not exact camera coordinates. The cropped sky and eight seconds of audio may fit several sites."
+}

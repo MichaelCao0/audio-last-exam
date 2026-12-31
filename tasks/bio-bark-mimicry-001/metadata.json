@@ -1,0 +1,765 @@
+{
+  "task_id": "bio-bark-mimicry-001",
+  "review_id": "bio-bark-mimicry-001",
+  "status": "pending_evaluation",
+  "classification": {
+    "domain": "bio",
+    "chapter": 3,
+    "l1": "Biology, Agriculture and Food",
+    "l2": "Bark mimicry",
+    "abilities": [
+      "1.2.3",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "YouTube",
+    "id": "NGT2KFko9_U",
+    "title": "Farfel The Goldendoodle barking",
+    "uploader": "Farfel Goldendoodle",
+    "url": "https://www.youtube.com/watch?v=NGT2KFko9_U",
+    "original_sha256": "b1f2899c97077132849461b8f9f6ec8414b6f8119d1f8b4668a5737b997e451a",
+    "source_interval_s": [
+      21.71,
+      23.96
+    ],
+    "license": "Redistribution permission not verified"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "8d37654a073bf678f36f88588bab91b7e64c18cdfc2df5f9a56b055de224ef29",
+      "bytes": 9216044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        21.71,
+        23.96
+      ],
+      [
+        34.69,
+        36.54
+      ],
+      [
+        1.7,
+        4.1
+      ],
+      [
+        8.05,
+        10.45
+      ],
+      [
+        16.04,
+        17.64
+      ],
+      [
+        3.64,
+        5.49
+      ],
+      [
+        6.25,
+        7.8
+      ],
+      [
+        15.35,
+        17.45
+      ],
+      [
+        1.38,
+        3.63
+      ],
+      [
+        15.13,
+        17.53
+      ],
+      [
+        22.63,
+        25.03
+      ],
+      [
+        5.13,
+        7.23
+      ],
+      [
+        4.73,
+        6.58
+      ],
+      [
+        18.01,
+        19.56
+      ],
+      [
+        8.08,
+        9.93
+      ],
+      [
+        12.43,
+        14.03
+      ]
+    ],
+    "interval_convention": "[start,end) in each original video, in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 48.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "source_ids_in_playback_order": [
+      "NGT2KFko9_U",
+      "dtlAbiQik78",
+      "5r8HR7BSWqE",
+      "NOJ98xF5oQs",
+      "OWBpccB5KhA",
+      "jrW_-blb3sw",
+      "peIfrdYkPvw",
+      "HZq4i63kPzs",
+      "CX7V6V2EQLM",
+      "56shT3uQlrM",
+      "VTMw1EjDjdc",
+      "NIgVfFu9PqU",
+      "QucEKY4Ypso",
+      "ILdrO82aQRM",
+      "cfFxRp-jJFA",
+      "ab1se0dkeCU"
+    ],
+    "sequential_sources": [
+      {
+        "platform": "YouTube",
+        "id": "NGT2KFko9_U",
+        "title": "Farfel The Goldendoodle barking",
+        "uploader": "Farfel Goldendoodle",
+        "url": "https://www.youtube.com/watch?v=NGT2KFko9_U",
+        "original_sha256": "b1f2899c97077132849461b8f9f6ec8414b6f8119d1f8b4668a5737b997e451a",
+        "source_interval_s": [
+          21.71,
+          23.96
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "dtlAbiQik78",
+        "title": "Jimmy the quaker parrot barks like a dog",
+        "uploader": "Tara Birds",
+        "url": "https://www.youtube.com/watch?v=dtlAbiQik78",
+        "original_sha256": "c34c06ca4574e207f8849cbad9eda96007d090e2ad17a1c37aaac6289ca9da6a",
+        "source_interval_s": [
+          34.69,
+          36.54
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "5r8HR7BSWqE",
+        "title": "Einstein's Charming Mimicry: A Dog Concerto",
+        "uploader": "Einstein Parrot",
+        "url": "https://www.youtube.com/watch?v=5r8HR7BSWqE",
+        "original_sha256": "40723729af1df9bb430a7cbc400b81fafcbfd9fdf677539b814a1f3e48e3bbdb",
+        "source_interval_s": [
+          1.7,
+          4.1
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "NOJ98xF5oQs",
+        "title": "Bobby the Corgi Barking at Pictures",
+        "uploader": "Bobby Jones",
+        "url": "https://www.youtube.com/watch?v=NOJ98xF5oQs",
+        "original_sha256": "92912f4de4e299d1aaa52df34133c03149dd1ee15bcf87466f8dc681c14c1fce",
+        "source_interval_s": [
+          8.05,
+          10.45
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "OWBpccB5KhA",
+        "title": "My cockatiel can bark",
+        "uploader": "smartfrankie",
+        "url": "https://www.youtube.com/watch?v=OWBpccB5KhA",
+        "original_sha256": "258c585140b8e66e2a138a8ca54b81b9f3ffbc7dbd60a49ca84e74757e4f2a4d",
+        "source_interval_s": [
+          16.04,
+          17.64
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "jrW_-blb3sw",
+        "title": "German Shepherd Dog Barking Through Window #SHORTS",
+        "uploader": "MannyMoo GSD",
+        "url": "https://www.youtube.com/watch?v=jrW_-blb3sw",
+        "original_sha256": "970c37f5f0bfa5c81641648689c93575310a29ea8fd1b512dc741087179bcd24",
+        "source_interval_s": [
+          3.64,
+          5.49
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "peIfrdYkPvw",
+        "title": "Shih Tzu barking out loud",
+        "uploader": "kuwarime",
+        "url": "https://www.youtube.com/watch?v=peIfrdYkPvw",
+        "original_sha256": "cb9753400099a19a8cc203a6dda565038166602e900d93863e467ad66c8a7ee5",
+        "source_interval_s": [
+          6.25,
+          7.8
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "HZq4i63kPzs",
+        "title": "Kiwi the Eclectus Parrot barks like a dog",
+        "uploader": "VFX",
+        "url": "https://www.youtube.com/watch?v=HZq4i63kPzs",
+        "original_sha256": "324ecbc0de6990683f2b52c2a15b0c041f74ffdbb47cb71c07041d4b7ba5a097",
+        "source_interval_s": [
+          15.35,
+          17.45
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "CX7V6V2EQLM",
+        "title": "Parrot Barking Like A Dog || Mikey The Macaw",
+        "uploader": "Mikey The Macaw & Friends",
+        "url": "https://www.youtube.com/watch?v=CX7V6V2EQLM",
+        "original_sha256": "d8e5721726f9f45776e4640e0160e6dca0e74a774e0153b32fe70a4ef205e6df",
+        "source_interval_s": [
+          1.38,
+          3.63
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "56shT3uQlrM",
+        "title": "Little dog barking",
+        "uploader": "Austin Hellman",
+        "url": "https://www.youtube.com/watch?v=56shT3uQlrM",
+        "original_sha256": "dca11c56ba9eede0807bd1865896d2b42a19adf70cd8d9047697f7b44f5af743",
+        "source_interval_s": [
+          15.13,
+          17.53
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "VTMw1EjDjdc",
+        "title": "Cockatoo barks exactly like a dog",
+        "uploader": "Rumble Viral",
+        "url": "https://www.youtube.com/watch?v=VTMw1EjDjdc",
+        "original_sha256": "334ede4228b6ff2e65c40050994280c03a2c284592abc8315050a132114f0e83",
+        "source_interval_s": [
+          22.63,
+          25.03
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "NIgVfFu9PqU",
+        "title": "Dog Barks Loud",
+        "uploader": "Leafmanguy",
+        "url": "https://www.youtube.com/watch?v=NIgVfFu9PqU",
+        "original_sha256": "0eb4af6c1375a4c8a42cf63ce63ac8849678934c5ef4bb25def769bf2def0c03",
+        "source_interval_s": [
+          5.13,
+          7.23
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "QucEKY4Ypso",
+        "title": "Chihuahua Barking at her Dog Brush",
+        "uploader": "Amanda W",
+        "url": "https://www.youtube.com/watch?v=QucEKY4Ypso",
+        "original_sha256": "0d44f0f7f77d032472d35725c9140223df614762c9ea4272bab0c60ade8b4ccb",
+        "source_interval_s": [
+          4.73,
+          6.58
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "ILdrO82aQRM",
+        "title": "Cockatoo Barking like a Dog",
+        "uploader": "Puff Thecockatoo",
+        "url": "https://www.youtube.com/watch?v=ILdrO82aQRM",
+        "original_sha256": "345b5861e34c4113ed30eb4e1525487f6c8f497818c5db5270093c060d38ec7c",
+        "source_interval_s": [
+          18.01,
+          19.56
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "cfFxRp-jJFA",
+        "title": "Cockatoo Acts Like Dog and Barks at Delivery Driver || ViralHog",
+        "uploader": "ViralHog",
+        "url": "https://www.youtube.com/watch?v=cfFxRp-jJFA",
+        "original_sha256": "e1bdb3e0831625388a2f9cad26c3e2ce237e80a412cb086f292fbc9a4b6289ce",
+        "source_interval_s": [
+          8.08,
+          9.93
+        ],
+        "license": "Redistribution permission not verified"
+      },
+      {
+        "platform": "YouTube",
+        "id": "ab1se0dkeCU",
+        "title": "Tiny Dog Barking",
+        "uploader": "The Pet Collective Too",
+        "url": "https://www.youtube.com/watch?v=ab1se0dkeCU",
+        "original_sha256": "81a371d24e9e7e37ca622bff859f1789e539cd17f77b1a7cb308745c939aafd2",
+        "source_interval_s": [
+          12.43,
+          14.03
+        ],
+        "license": "Redistribution permission not verified"
+      }
+    ],
+    "segment_lengths_s": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "mono_mix": true,
+    "equalize_segments_rms": true,
+    "steps": "Decode each source as 24 kHz mono. Apply 10 ms fades, set RMS to -22.5 dBFS, round to signed 16-bit PCM, then resample with scipy.signal.resample_poly (2:1). Round, center in a 144000-frame silent slot and duplicate the mono channel. Concatenate slots. No time stretching or pitch shifts."
+  },
+  "ground_truth_check": {
+    "method": "Compare the uploader description and the animal visible around peak energy in each clip. Frame times are approximate original-video seconds from 24 fps review excerpts. The main bark-like sounds determine the label.",
+    "label_basis": "Web recordings can contain edits and incidental sounds. A second parrot is visible in interval 2. Audio alone may be ambiguous. This is an exploratory task.",
+    "frames": [
+      {
+        "path": "tests/evidence/01-before.jpg",
+        "sha256": "0498113d3765bf397487e59bd9158f7cec337fc72dc442d77176622e3215450c",
+        "bytes": 27585,
+        "time_s": 21.925,
+        "source_id": "NGT2KFko9_U",
+        "slot": 1
+      },
+      {
+        "path": "tests/evidence/01-peak.jpg",
+        "sha256": "718098784015af18cf5869e3b9e237b8e836a63d58b922f8c640ec5da438dedb",
+        "bytes": 28132,
+        "time_s": 22.045,
+        "source_id": "NGT2KFko9_U",
+        "slot": 1
+      },
+      {
+        "path": "tests/evidence/01-after.jpg",
+        "sha256": "47b69a42b8e5992934e053cadf4cfe57ee8dde32424e6882c714d840a60d63d2",
+        "bytes": 28348,
+        "time_s": 22.165,
+        "source_id": "NGT2KFko9_U",
+        "slot": 1
+      },
+      {
+        "path": "tests/evidence/02-before.jpg",
+        "sha256": "73e1a20cfbea653d817071e35e4ce02fba156efb5a056fd0e95f3129e4abbde0",
+        "bytes": 17329,
+        "time_s": 34.955,
+        "source_id": "dtlAbiQik78",
+        "slot": 2
+      },
+      {
+        "path": "tests/evidence/02-peak.jpg",
+        "sha256": "5a4fa1d265b3d738e1406c3d95589ec3ab4a1d9a88f4b966a0057690608ce480",
+        "bytes": 17500,
+        "time_s": 35.075,
+        "source_id": "dtlAbiQik78",
+        "slot": 2
+      },
+      {
+        "path": "tests/evidence/02-after.jpg",
+        "sha256": "1b2f7eff5927b9b74fecb8845c203041a929f7857f8a6a37c4e3c6d56626e864",
+        "bytes": 16440,
+        "time_s": 35.195,
+        "source_id": "dtlAbiQik78",
+        "slot": 2
+      },
+      {
+        "path": "tests/evidence/03-before.jpg",
+        "sha256": "ae64313b2f7b2b177ec7f379f47408027cc5a34a51dd7591f6a2601968a63465",
+        "bytes": 23276,
+        "time_s": 2.695,
+        "source_id": "5r8HR7BSWqE",
+        "slot": 3
+      },
+      {
+        "path": "tests/evidence/03-peak.jpg",
+        "sha256": "4a1ea8b36ce1f49d7855c00d8c4cc185094167129b76b224f4cee49eb782df04",
+        "bytes": 23899,
+        "time_s": 2.815,
+        "source_id": "5r8HR7BSWqE",
+        "slot": 3
+      },
+      {
+        "path": "tests/evidence/03-after.jpg",
+        "sha256": "0d67f83f6132618d45f34e0b5e8daeda2ee339214a86f59e4af320f744b7639e",
+        "bytes": 16725,
+        "time_s": 2.935,
+        "source_id": "5r8HR7BSWqE",
+        "slot": 3
+      },
+      {
+        "path": "tests/evidence/04-before.jpg",
+        "sha256": "0537531ea8b00f63d8ee1997a444aff7f94e0a74be71d08b6640e55fb0848f09",
+        "bytes": 37565,
+        "time_s": 9.795,
+        "source_id": "NOJ98xF5oQs",
+        "slot": 4
+      },
+      {
+        "path": "tests/evidence/04-peak.jpg",
+        "sha256": "b783d47d7a2d83307ae15476444cd65893c1d9cbcbbe223a9432ef4508c74303",
+        "bytes": 37598,
+        "time_s": 9.915,
+        "source_id": "NOJ98xF5oQs",
+        "slot": 4
+      },
+      {
+        "path": "tests/evidence/04-after.jpg",
+        "sha256": "1bac1ebf7ab6ca7208a018e70ca671fa53c887b6b79f8b70796b0a52e0db0a7d",
+        "bytes": 37752,
+        "time_s": 10.035,
+        "source_id": "NOJ98xF5oQs",
+        "slot": 4
+      },
+      {
+        "path": "tests/evidence/05-before.jpg",
+        "sha256": "3e67645ef045bccc0f70119c9ecac1a0c2187ba228bb542bac1dcfd590b33a9a",
+        "bytes": 16280,
+        "time_s": 17.095,
+        "source_id": "OWBpccB5KhA",
+        "slot": 5
+      },
+      {
+        "path": "tests/evidence/05-peak.jpg",
+        "sha256": "72b2ada6fb5680749214de7d18cd6c86fbdeb308e9ec20742a65dbb6ea63af05",
+        "bytes": 15283,
+        "time_s": 17.215,
+        "source_id": "OWBpccB5KhA",
+        "slot": 5
+      },
+      {
+        "path": "tests/evidence/05-after.jpg",
+        "sha256": "f359aac4966e30c0a5daaa50226fcf7b611e30f2be9651fc916c0c351a082d26",
+        "bytes": 14579,
+        "time_s": 17.335,
+        "source_id": "OWBpccB5KhA",
+        "slot": 5
+      },
+      {
+        "path": "tests/evidence/06-before.jpg",
+        "sha256": "a08320cf1e4c5c453305bb7fe39ad24356c97c52fdb098a98d399f68b46e3036",
+        "bytes": 31266,
+        "time_s": 3.795,
+        "source_id": "jrW_-blb3sw",
+        "slot": 6
+      },
+      {
+        "path": "tests/evidence/06-peak.jpg",
+        "sha256": "5a4cac223954bcd2bc69ae28016173904e2f138720634a940cb968945f3d6be2",
+        "bytes": 29553,
+        "time_s": 3.915,
+        "source_id": "jrW_-blb3sw",
+        "slot": 6
+      },
+      {
+        "path": "tests/evidence/06-after.jpg",
+        "sha256": "b01db26e523a23d88c6ea0385eaeb1becb87e2b333d7ad917e363e041b427957",
+        "bytes": 29758,
+        "time_s": 4.035,
+        "source_id": "jrW_-blb3sw",
+        "slot": 6
+      },
+      {
+        "path": "tests/evidence/07-before.jpg",
+        "sha256": "653e19cc9b0e530cff462a0b87b97628c9c93191419c28e83e4585683a89bf27",
+        "bytes": 12237,
+        "time_s": 6.995,
+        "source_id": "peIfrdYkPvw",
+        "slot": 7
+      },
+      {
+        "path": "tests/evidence/07-peak.jpg",
+        "sha256": "8d23ae356b3ba083f2e96985ede7d1fac36c986f52e07c6351e6714f15aa0e99",
+        "bytes": 12420,
+        "time_s": 7.115,
+        "source_id": "peIfrdYkPvw",
+        "slot": 7
+      },
+      {
+        "path": "tests/evidence/07-after.jpg",
+        "sha256": "d0284973ef5c172cf1eb32ca3fff6b7542db650e82b05affb0dc2e2e9a0bf3b3",
+        "bytes": 12084,
+        "time_s": 7.235,
+        "source_id": "peIfrdYkPvw",
+        "slot": 7
+      },
+      {
+        "path": "tests/evidence/08-before.jpg",
+        "sha256": "4e2dc864b7f349840bd4640dea0498ff38077927e9a6fef73c7d3fed3a2ced06",
+        "bytes": 20789,
+        "time_s": 15.675,
+        "source_id": "HZq4i63kPzs",
+        "slot": 8
+      },
+      {
+        "path": "tests/evidence/08-peak.jpg",
+        "sha256": "93ba077136f0c4d5caf0efcee316b32f264d3dca6e052822166f0971cc4a406a",
+        "bytes": 20122,
+        "time_s": 15.795,
+        "source_id": "HZq4i63kPzs",
+        "slot": 8
+      },
+      {
+        "path": "tests/evidence/08-after.jpg",
+        "sha256": "fe8a557fe00a803790fc7aa2712fc4e74214a82457b702f811696aafc79114ce",
+        "bytes": 20181,
+        "time_s": 15.915,
+        "source_id": "HZq4i63kPzs",
+        "slot": 8
+      },
+      {
+        "path": "tests/evidence/09-before.jpg",
+        "sha256": "d7c8266764e9aeb92a8c421a79db743351e721e1ba9904862019b33478749f6e",
+        "bytes": 20200,
+        "time_s": 2.385,
+        "source_id": "CX7V6V2EQLM",
+        "slot": 9
+      },
+      {
+        "path": "tests/evidence/09-peak.jpg",
+        "sha256": "80236afd2a330093e7543eedc951d30bb4300fba51eb9b94573b7469466ed3d2",
+        "bytes": 20155,
+        "time_s": 2.505,
+        "source_id": "CX7V6V2EQLM",
+        "slot": 9
+      },
+      {
+        "path": "tests/evidence/09-after.jpg",
+        "sha256": "ddf06f72b079aebe89e369a6b107e6bef9c9700d96492ba29aa7edf2823a721a",
+        "bytes": 20099,
+        "time_s": 2.625,
+        "source_id": "CX7V6V2EQLM",
+        "slot": 9
+      },
+      {
+        "path": "tests/evidence/10-before.jpg",
+        "sha256": "c07e2c967fbf14ba642a88d4c4a8f3cf141a8596229cf22675161a1bce4b8eaf",
+        "bytes": 11008,
+        "time_s": 15.335,
+        "source_id": "56shT3uQlrM",
+        "slot": 10
+      },
+      {
+        "path": "tests/evidence/10-peak.jpg",
+        "sha256": "c625fbf3de19e0657975af08f4acea751ba97e34b79beea8f66a7919fc3ed1d1",
+        "bytes": 11837,
+        "time_s": 15.455,
+        "source_id": "56shT3uQlrM",
+        "slot": 10
+      },
+      {
+        "path": "tests/evidence/10-after.jpg",
+        "sha256": "d1de843c050b299d250ae2f6cb63d8f77228376214bc955fe9172c98787b8d12",
+        "bytes": 11402,
+        "time_s": 15.575,
+        "source_id": "56shT3uQlrM",
+        "slot": 10
+      },
+      {
+        "path": "tests/evidence/11-before.jpg",
+        "sha256": "aa2195c2fa1936fab2dba6625c81b406381858e4a27a9e3a9e33edd82208ddc5",
+        "bytes": 9733,
+        "time_s": 23.885,
+        "source_id": "VTMw1EjDjdc",
+        "slot": 11
+      },
+      {
+        "path": "tests/evidence/11-peak.jpg",
+        "sha256": "17378ac65bc776c4e19be830e4734c04828be56112c5b7a19f34aa5c965ef768",
+        "bytes": 9821,
+        "time_s": 24.005,
+        "source_id": "VTMw1EjDjdc",
+        "slot": 11
+      },
+      {
+        "path": "tests/evidence/11-after.jpg",
+        "sha256": "518ed785aab9ac5c37ca869f5de3d13357a4770f0c7a3d6cfe7e6ff8960e7860",
+        "bytes": 9985,
+        "time_s": 24.125,
+        "source_id": "VTMw1EjDjdc",
+        "slot": 11
+      },
+      {
+        "path": "tests/evidence/12-before.jpg",
+        "sha256": "c2ee8b25c4945e0aa63fd7830c22744f77fac028d707128cf1fba4a58e60cf4f",
+        "bytes": 24701,
+        "time_s": 5.425,
+        "source_id": "NIgVfFu9PqU",
+        "slot": 12
+      },
+      {
+        "path": "tests/evidence/12-peak.jpg",
+        "sha256": "f35ae8e3de38b97200e099a0b64de88bc67ba2a1f9ffffd53a195ec77ed9913b",
+        "bytes": 19593,
+        "time_s": 5.545,
+        "source_id": "NIgVfFu9PqU",
+        "slot": 12
+      },
+      {
+        "path": "tests/evidence/12-after.jpg",
+        "sha256": "75296d03b843c56fc95c531c801bab878362e3073c7640eab3a6d789a85dd384",
+        "bytes": 22405,
+        "time_s": 5.665,
+        "source_id": "NIgVfFu9PqU",
+        "slot": 12
+      },
+      {
+        "path": "tests/evidence/13-before.jpg",
+        "sha256": "8da9daca651d7bd2f2af20c58c68d81a7aefca2ce79c0b051b58702d2f1fead6",
+        "bytes": 35748,
+        "time_s": 5.215,
+        "source_id": "QucEKY4Ypso",
+        "slot": 13
+      },
+      {
+        "path": "tests/evidence/13-peak.jpg",
+        "sha256": "4f368cf009630b0c1d11370370c12499ad7de805f52335edb00e281ab0e2ad5b",
+        "bytes": 45413,
+        "time_s": 5.335,
+        "source_id": "QucEKY4Ypso",
+        "slot": 13
+      },
+      {
+        "path": "tests/evidence/13-after.jpg",
+        "sha256": "e079cc83fb0101ea3bde34227769f138d47e5edf93ce9b9380dfc510e3de229a",
+        "bytes": 40640,
+        "time_s": 5.455,
+        "source_id": "QucEKY4Ypso",
+        "slot": 13
+      },
+      {
+        "path": "tests/evidence/14-before.jpg",
+        "sha256": "44c587d7247608873eabbe3f3936b32ac55ecd86d71b3138c10ff2511a0922ed",
+        "bytes": 7783,
+        "time_s": 18.625,
+        "source_id": "ILdrO82aQRM",
+        "slot": 14
+      },
+      {
+        "path": "tests/evidence/14-peak.jpg",
+        "sha256": "df917be419f854ff568a6b64fe56a6567d56e1382a27028276c130d95b9e4151",
+        "bytes": 8494,
+        "time_s": 18.745,
+        "source_id": "ILdrO82aQRM",
+        "slot": 14
+      },
+      {
+        "path": "tests/evidence/14-after.jpg",
+        "sha256": "c0865d5147b50ffd9a62c37efb4e57d859af0fe75e7fac42aa39dc0d98fd372b",
+        "bytes": 7776,
+        "time_s": 18.865,
+        "source_id": "ILdrO82aQRM",
+        "slot": 14
+      },
+      {
+        "path": "tests/evidence/15-before.jpg",
+        "sha256": "aab4fa053f38b5891bd21907da9ba7c5bc50c7bf2a07c39dbe110af319a032fe",
+        "bytes": 12694,
+        "time_s": 8.285,
+        "source_id": "cfFxRp-jJFA",
+        "slot": 15
+      },
+      {
+        "path": "tests/evidence/15-peak.jpg",
+        "sha256": "74d6dbfc94bdf46dadaac11726c2064f102fa6f85f822106e24626a65afc3b29",
+        "bytes": 12851,
+        "time_s": 8.405,
+        "source_id": "cfFxRp-jJFA",
+        "slot": 15
+      },
+      {
+        "path": "tests/evidence/15-after.jpg",
+        "sha256": "add122fddc98d77a49d0a2cdc097e0291bcaf6661479ce89dc08b6c0e2c5e644",
+        "bytes": 11556,
+        "time_s": 8.525,
+        "source_id": "cfFxRp-jJFA",
+        "slot": 15
+      },
+      {
+        "path": "tests/evidence/16-before.jpg",
+        "sha256": "47edfbd7e2a47701bdab6d4d417ac136ff02d0ca1c26a92d16a51b7757e3d72c",
+        "bytes": 20322,
+        "time_s": 13.355,
+        "source_id": "ab1se0dkeCU",
+        "slot": 16
+      },
+      {
+        "path": "tests/evidence/16-peak.jpg",
+        "sha256": "d1f32b2d0775585e95669c82abfda1dbb13deebafe5fcea78682798bf07c78d6",
+        "bytes": 19336,
+        "time_s": 13.475,
+        "source_id": "ab1se0dkeCU",
+        "slot": 16
+      },
+      {
+        "path": "tests/evidence/16-after.jpg",
+        "sha256": "411f17895cf49322febd17eac51868e5f0b29d711b8b6ea0753f3c7730b94678",
+        "bytes": 19297,
+        "time_s": 13.595,
+        "source_id": "ab1se0dkeCU",
+        "slot": 16
+      }
+    ],
+    "record": "tests/evidence/labels.json",
+    "record_sha256": "405e9eefa0b8cdbf94f5bc4f366f8b25bce0a09371c1e72bf29480b07f87383f",
+    "checks": [
+      "Original source, interval and visual evidence for each label",
+      "Exact ordered comparison of all sixteen labels"
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "bio-bark-mimicry-001",
+  "criterion": "Require a single JSON field named answer whose string matches all 16 uppercase A/B labels exactly. No partial credit."
+}

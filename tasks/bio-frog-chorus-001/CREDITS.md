@@ -1,0 +1,7 @@
+## bio-frog-chorus-001
+
+[Frogs Pelophylax ridibundus with two vocal sacs calling (video).webm](https://commons.wikimedia.org/wiki/File:Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_(video).webm) by Vassia Atanassova - Spiritia. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Original file](https://upload.wikimedia.org/wikipedia/commons/2/2a/Frogs_Pelophylax_ridibundus_with_two_vocal_sacs_calling_%28video%29.webm).
+
+The released MP4 and WAV each span 19.000 s. The 25 fps silent H.264 video is a continuous 1280 x 720 crop at (470,250) from source frames 7 through 481 inclusive, starting at source PTS 0.283 s. Frames 0 through 249 of the clip show both frogs. At 10.000 s a fixed opaque 544 x 464 rectangle at (736,112) in the crop covers the target frog and its reflection for all 225 remaining frames. The rest of the scene continues live, including the foreground frog. The occlusion is applied to decoded pixels before encoding and remains constant independent of calls. The unaltered stereo recording from 0.280 to 19.280 s is decoded to 48 kHz PCM. The source frame sample is 3 ms later than the sound start. Unmasked evidence frames are scaled to 896 x 504 from the same crop. Adapted media retain CC BY-SA 4.0. A cropped answer video retains the full audio interval, encoded to AAC for human review.
+
+Original SHA-256 `c4ad5bd829303ab83093bd681d0ef31d2a48fb3ba5a4a0a1d018f8432ca19f9d`.

@@ -1,0 +1,19 @@
+{
+  "answer": [
+    "Beijing",
+    "S1 Line"
+  ],
+  "labels": {
+    "0": [
+      "Beijing City"
+    ],
+    "1": [
+      "S1",
+      "Line S1",
+      "Beijing Subway S1 Line",
+      "Beijing Subway Line S1",
+      "Beijing S1 Line",
+      "Mentougou Line"
+    ]
+  }
+}

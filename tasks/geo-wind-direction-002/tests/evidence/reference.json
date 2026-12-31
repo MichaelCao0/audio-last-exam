@@ -1,0 +1,65 @@
+{
+  "review_code": "W02",
+  "source_url": "https://deovr.com/2u8ncp",
+  "activity_url": "https://www.strava.com/activities/15576523817",
+  "input_clips": [
+    {
+      "input_interval_s": [
+        0,
+        6
+      ],
+      "source_interval_s": [
+        1172,
+        1178
+      ],
+      "heading": "E",
+      "heading_evidence": "The morning sun is ahead on the return to Reef Island.",
+      "rms_dbfs": -17.7587
+    },
+    {
+      "input_interval_s": [
+        6.5,
+        12.5
+      ],
+      "source_interval_s": [
+        426,
+        432
+      ],
+      "heading": "W",
+      "heading_evidence": "The runner casts a long shadow ahead on the opposite leg.",
+      "rms_dbfs": -24.4109
+    }
+  ],
+  "route": {
+    "location": "Reef Island bridge, Bahrain",
+    "url": "https://www.openstreetmap.org/way/1126443841",
+    "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+    "endpoints_in_first_clip_travel_order": [
+      {
+        "node_id": 12848105742,
+        "lat": 26.2411896,
+        "lon": 50.5602699
+      },
+      {
+        "node_id": 12848105745,
+        "lat": 26.2411838,
+        "lon": 50.5616732
+      }
+    ],
+    "first_clip_route_bearing_deg": 90.26,
+    "method": "Initial bearing from the mapped endpoints, clockwise from true north. Use the forward view and morning light to choose the direction of travel along the axis. Round to the nearest cardinal direction."
+  },
+  "wind": {
+    "source": "Video description by the runner",
+    "scope": "unreported",
+    "from": null,
+    "speed_mph": null,
+    "clip_level_measurement": null
+  },
+  "rms_method": "20 log10 of the root mean square of one PCM channel divided by 32768, over each six-second interval of input.wav. The channels are identical.",
+  "limitations": "Running speed, breathing, footfalls, traffic and microphone motion can change the sound level. No segment has an independent measurement of the ambient wind. Neither task has established that both modalities are necessary.",
+  "original_pilot_prompt_zh": "这是一次独立盲测。北半球，当地上午。同一名跑者在同一条直路上反向跑过两次，各 6 秒，按片段 1、2 编号，播放顺序不代表拍摄先后。可用打码后的第一视角画面和同步低频录音。\n请判断拍摄时的环境自然风从哪个地理方向吹来。按气象学惯例填来向。另请判断跑者各段的前进方向。请把有证据支持的结论与被要求做的八选一猜测分开。\n只可以使用本题 lab 提供的媒体，不能联网、搜索或使用文件名等元数据。对每段调用一次 frames 看同一时段的连续抽帧。对每段调用 listen 尝试听录音，只依据实际传入的录音，不提供音量或频谱测量值。若听不到请明确说明。\n只输出一份 JSON。wind_from 填八方位之一或“无法确定”。forced_wind 即使依据不足也给出一个八选一最佳猜测。八方位用中文“北、东北、东、东南、南、西南、西、西北”。confidence 表示最佳猜测正确的主观概率，0 至 1。headings 按顺序填跑者最接近的东、南、西、北，证据不足可填“无法确定”。单段只填一项。louder_part 是两段中低频声整体更响的段号，单段、无声或不能判断时填 0。audio_mode 填“直接听到”“未能听到”或“无音频”，evidence 用不超过 140 字写出可核查的观察和主要限制。禁止将跑步朝向或音量差本身当作气象实测。不要输出分析过程。\n字段为 wind_from, forced_wind, confidence, headings, louder_part, audio_mode, evidence。",
+  "louder_clip": 1,
+  "difference_db": 6.6522,
+  "grading_note": "No ambient wind label is available. Only the ordered headings and the louder clip are graded."
+}

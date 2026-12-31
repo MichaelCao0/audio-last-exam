@@ -1,0 +1,90 @@
+{
+  "task_id": "geo-soundscape-003",
+  "status": "pending_evaluation",
+  "review_id": "geo-soundscape-003",
+  "classification": {
+    "domain": "geo",
+    "chapter": 5,
+    "l1": "Architecture and Earth Science",
+    "l2": "Setting and time of day",
+    "abilities": [
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ],
+    "skill": "Sources and properties"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "VTEnMWocAl4",
+    "url": "https://www.youtube.com/watch?v=VTEnMWocAl4",
+    "title": "Walking In A Snowy ❄️ Morning In Finland | with a relaxing walking-on-snow sound",
+    "uploader": "Shiri Way",
+    "original_sha256": "3731a2a5595fa48405a8ebae949105fa342b383ade02ddba634ccb552dc0e780"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "bacf84b499d536d2d9214dded78e406c3989f562a6cbf87d4c5556adf6862430",
+      "bytes": 1536044
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        55.0,
+        63.0
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 8.0,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "master_gain": 1,
+    "additional_tracks": [],
+    "segment_lengths_s": [
+      8.0
+    ]
+  },
+  "ground_truth_check": {
+    "method": "The creator describes a morning walk in Tampere. The street footage confirms the snow cover. Snow alone does not establish the month, so the month is excluded.",
+    "frames": [
+      {
+        "time_s": 3.2,
+        "description": "Opening street view",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "2f2f210af6ad1cdc17d38037fffa0711b38dc9db4ef805695042692108544aae",
+        "source_id": "VTEnMWocAl4"
+      },
+      {
+        "time_s": 57.2,
+        "description": "Walking in snow",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "14cea3ae19dc5efb2070b98b6cf9c02ebc823c4ddf970b750966c4c3ca27ae51",
+        "source_id": "VTEnMWocAl4"
+      },
+      {
+        "time_s": 115.3,
+        "description": "Urban road surface",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "b50e0a5682a3bbc49bdddb6e58251f05f881c9cabacf19066c8ab986cfe126d2",
+        "source_id": "VTEnMWocAl4"
+      }
+    ],
+    "checks": [
+      "Street in Tampere, Finland",
+      "Snow-covered road",
+      "Morning"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "The location, road condition and time of day must all match."
+}

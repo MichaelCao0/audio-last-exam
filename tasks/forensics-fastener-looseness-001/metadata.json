@@ -1,0 +1,128 @@
+{
+  "task_id": "forensics-fastener-looseness-001",
+  "status": "pending_evaluation",
+  "review_id": "forensics-fastener-looseness-001",
+  "classification": {
+    "domain": "forensics",
+    "chapter": 10,
+    "l1": "Safety, Forensics and Authentication",
+    "l2": "Identifying a loose wheel nut",
+    "abilities": [
+      "1.2.3",
+      "3.1",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Physical reasoning",
+      "Reconstructing actions"
+    ],
+    "skill": "Comparison and matching"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "_tGawC5jIuM",
+    "url": "https://www.youtube.com/watch?v=_tGawC5jIuM",
+    "title": "点検ハンマーで一ヶ所緩めたタイヤの打音を確認してみた",
+    "uploader": "First-class mechanic clinic channel",
+    "original_sha256": "929fa318167adc12e62ccf624a518be112c14adf2128126b03d426c40c2bc3e0"
+  },
+  "modality": "Audio only",
+  "exploratory": false,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "5bace05521db9f4f77425b37207ac49e79362f5d6b745144e2b0a66f2d85c15d",
+      "bytes": 453164
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        37.67,
+        38.26
+      ],
+      [
+        39.31,
+        39.9
+      ],
+      [
+        34.46,
+        35.05
+      ],
+      [
+        36.02,
+        36.61
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 2.36,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      0.59,
+      0.59,
+      0.59,
+      0.59
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The mechanic loosens the upper-right nut on the wheel with a wrench and marks it in yellow. The tap on that nut starts in the source interval from 34.46 to 35.05 seconds. After the four clips are reordered, this interval plays third.",
+    "frames": [
+      {
+        "time_s": 21.0,
+        "description": "The mechanic uses a wrench on the upper-right nut.",
+        "source_id": "_tGawC5jIuM",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "7dac9af940285d9dca4aaf83fcdf2dfd0cb6cc8c970301a965f170370f2d04aa"
+      },
+      {
+        "time_s": 27.6,
+        "description": "A yellow mark identifies the loosened nut.",
+        "source_id": "_tGawC5jIuM",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "fb7ecc0498431ae8083b966864e8929c19336513bb4610b6bb7634543056e30d"
+      },
+      {
+        "time_s": 37.76,
+        "description": "Clip 1 shows the lower-left nut.",
+        "source_id": "_tGawC5jIuM",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "a48958b58a6ce38d725565b58150030692c868f06c9ee12302d930f32c531f7a"
+      },
+      {
+        "time_s": 39.39,
+        "description": "Clip 2 shows the upper-left nut.",
+        "source_id": "_tGawC5jIuM",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "1f238e5edd8ed998b8a7e369bc09abcf900d77bf4f7f8db4c2848c89a499e9e9"
+      },
+      {
+        "time_s": 34.55,
+        "description": "Clip 3 shows the marked upper-right nut.",
+        "source_id": "_tGawC5jIuM",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "5d84a45d91bd40ce1f5950cfa47187479f5e1ee4c86d6c15f5867f4c8b06c5bf"
+      },
+      {
+        "time_s": 36.13,
+        "description": "Clip 4 shows the lower-right nut.",
+        "source_id": "_tGawC5jIuM",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "4bf49300c3352437387d904d284b997f5f8083285b70ee86b20e6dae2e9aa483"
+      }
+    ],
+    "checks": [
+      "The marked upper-right nut is the third nut in playback order."
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "Accept only the integer position of the loosened nut in playback order, counting from 1."
+}

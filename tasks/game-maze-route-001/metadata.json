@@ -1,0 +1,132 @@
+{
+  "task_id": "game-maze-route-001",
+  "status": "pending_evaluation",
+  "review_id": "game-maze-route-001",
+  "classification": {
+    "domain": "game",
+    "chapter": 7,
+    "l1": "Games, Magic and Puzzles",
+    "l2": "Reconstructing walls in a wraparound maze",
+    "abilities": [
+      "1.2.1",
+      "1.2.2",
+      "2.1",
+      "3.1",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle spatial differences",
+      "Subtle timing differences",
+      "Linking cues over time",
+      "Physical reasoning",
+      "Reconstructing spaces"
+    ],
+    "skill": "Sequence reconstruction"
+  },
+  "source": {
+    "platform": "youtube",
+    "id": "dfUaEDO3qoo",
+    "url": "https://www.youtube.com/watch?v=dfUaEDO3qoo",
+    "title": "Marble Maze Puzzle Box",
+    "uploader": "Turnvater Janosch",
+    "original_sha256": "2d5816da15da5d2b10a3a230edce885b3ee079b6d76e313de139b08b28b3d6e2"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "bc8ebd94b73723d145270f2e78dfbce218cdbbda49dc407f3683a130a31e7f49",
+      "bytes": 28818052
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        0,
+        150.0937917
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_duration_s": 0,
+    "still_times_s": [],
+    "audio_duration_s": 150.0937917,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "video_audio_streams": 0,
+    "segment_lengths_s": [
+      150.0937917
+    ],
+    "additional_tracks": [],
+    "master_gain": 1,
+    "equalize_segments_rms": false,
+    "mono_mix": false,
+    "untrimmed_original_audio": true
+  },
+  "ground_truth_check": {
+    "method": "Check the finish face and top at 33.6 s, the stepped face at 45.37 and 47.70 s, the opposite face at 67.17 and 67.80 s and the rest of the top at 54.47 and 72.03 s. The finish, stepped, opposite and top faces span rows 1–4, 4–8, 8–11 and 11–14. The top loops to row 1. Count shared corners once. Thick gray lines are partitions and solid gray blocks are impassable. Thin arrows and the finish dot are markers. The layout follows the creator's diagram, with some partitions visible during construction. The recording omits tilt direction, so the layout may be underdetermined.",
+    "frames": [
+      {
+        "time_s": 33.6,
+        "description": "Junction of finish face and top",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-01.jpg",
+        "sha256": "79acabe09eb803cfccb14e97dd9dafb0c6b398069d15ddeb825cde39e3484fd5"
+      },
+      {
+        "time_s": 45.37,
+        "description": "Stepped partitions underneath",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-02.jpg",
+        "sha256": "b5911f9764e4b5a393e3cc36308915a9891d0316b3a4aaf8143e1f74e3f2f9fa"
+      },
+      {
+        "time_s": 47.7,
+        "description": "Underside from the reverse view",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-03.jpg",
+        "sha256": "8469efc1a6ab5dfcbbc3f142b77642acd12550b286ec5b270e22c57aacfe1311"
+      },
+      {
+        "time_s": 67.17,
+        "description": "Rear zigzag and partitions",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-04.jpg",
+        "sha256": "add97497f568655a46b3f513bafc137b59ef600d4b86ea69fb06a1dbb51326ff"
+      },
+      {
+        "time_s": 67.8,
+        "description": "Rear meets underside",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-05.jpg",
+        "sha256": "9138fffe6cb0c5ad2f53ce832bbed5219a7c1ce9f9807c35c9b1b063076de1e5"
+      },
+      {
+        "time_s": 54.47,
+        "description": "Full top view",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-06.jpg",
+        "sha256": "4e6adcde3eeb5479dc85f35fd88a1d698d631507b27f50047e0239cffc651996"
+      },
+      {
+        "time_s": 72.03,
+        "description": "Top reconnects to finish face",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-07.jpg",
+        "sha256": "1ab3b98f6129b8c742be6a521b66945079f20ee013ca29c483e6c78f180f7762"
+      },
+      {
+        "time_s": 111.63,
+        "description": "Partitions and mechanism under construction",
+        "source_id": "dfUaEDO3qoo",
+        "path": "tests/evidence/frame-08.jpg",
+        "sha256": "b01289a65e321fe32178e79c14a6cbbd563982a52baa5ea954a5ea6737806c3b"
+      }
+    ],
+    "checks": [
+      "The model's JSON array of 14 rows"
+    ]
+  },
+  "overlapping_tasks": [],
+  "criterion": "All 11 boundary decisions in each of 14 rows must match. Allow cyclic row shifts and any combination of whole-grid horizontal or vertical reflections. Missing rows, a single wrong edge, independent row flips or a verbal outline fail."
+}

@@ -1,0 +1,188 @@
+{
+  "task_id": "geo-sky-map-004",
+  "status": "pending_evaluation",
+  "review_id": "geo-sky-map-004",
+  "classification": {
+    "chapter": 5,
+    "domain": "geo",
+    "l1": "Architecture and Earth Science",
+    "l2": "Geolocation of outdoor recordings",
+    "skill": "Identifying named places from clouds and ambient sound",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing spaces"
+    ]
+  },
+  "source": {
+    "id": "commons-27789446",
+    "platform": "Wikimedia Commons",
+    "title": "Guadalupe Peak sunset.webm",
+    "url": "https://commons.wikimedia.org/wiki/File:Guadalupe_Peak_sunset.webm",
+    "uploader": "Fredlyfish4",
+    "original_sha256": "5a5f08e11171edaa6eaacac84551e21b131c5343cf56816f7d6be3d3412cc89c",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Fredlyfish4",
+    "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+    "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Guadalupe_Peak_sunset.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_file_version": "original",
+    "commons_master_sha1": "f6b0b60aa065bf8b4e5f23aa92d661c3945b6a54"
+  },
+  "sources": [
+    {
+      "id": "commons-27789446",
+      "platform": "Wikimedia Commons",
+      "title": "Guadalupe Peak sunset.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Guadalupe_Peak_sunset.webm",
+      "uploader": "Fredlyfish4",
+      "original_sha256": "5a5f08e11171edaa6eaacac84551e21b131c5343cf56816f7d6be3d3412cc89c",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Fredlyfish4",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Guadalupe_Peak_sunset.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "f6b0b60aa065bf8b4e5f23aa92d661c3945b6a54"
+    },
+    {
+      "id": "commons-37312381",
+      "platform": "Wikimedia Commons",
+      "title": "Sunset seen from Shwesandaw Pagoda, Bagan, Myanmar - 20141209.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Sunset_seen_from_Shwesandaw_Pagoda,_Bagan,_Myanmar_-_20141209.webm",
+      "uploader": "Jacklee .",
+      "original_sha256": "b11a2b4fa4427b339feb5dec2e23080c46aa8cae1a2aa06965ccea450e8c54c6",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Jacklee .",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sunset_seen_from_Shwesandaw_Pagoda%2C_Bagan%2C_Myanmar_-_20141209.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "f1866f502878a210b77368a8568a8486f9c26ba8"
+    },
+    {
+      "id": "commons-27334866",
+      "platform": "Wikimedia Commons",
+      "title": "富士山頂御来光 Go-raikou(The sunrise) at summit of Mt.Fuji HDR-CX560V.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A0%82%E5%BE%A1%E6%9D%A5%E5%85%89_Go-raikou(The_sunrise)_at_summit_of_Mt.Fuji_HDR-CX560V.webm",
+      "uploader": "redwing115",
+      "original_sha256": "0591ba9fb558745ea282ad37e36186dbfcc1ce4ba4029f56e16585aa57fa3ac1",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "redwing115",
+      "modifications": "8 s excerpt, resampled and level adjusted audio, silent scaled sky view. See crop and gain in the evidence record.",
+      "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A0%82%E5%BE%A1%E6%9D%A5%E5%85%89_Go-raikou%28The_sunrise%29_at_summit_of_Mt.Fuji_HDR-CX560V.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_file_version": "original",
+      "commons_master_sha1": "7c04cb0c7e7b17c611e73f0a8a55ceb4245dcb59"
+    }
+  ],
+  "modality": "Audio with full video",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "007bb589f277e464dd065c7595f97696116817991344ca0ea8fc87f695d9ae9e",
+      "bytes": 4608044
+    },
+    {
+      "path": "environment/assets/input.mp4",
+      "sha256": "96d24453ff265e1af071c3b88ba9d6e519c52c56d4b17a0f5a9730614da7b323",
+      "bytes": 2412810
+    }
+  ],
+  "processing": {
+    "source_intervals_s": [
+      [
+        10.7,
+        18.7
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        599,
+        607
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "input_start_s": [
+      0,
+      8,
+      16
+    ],
+    "segment_lengths_s": [
+      8,
+      8,
+      8
+    ],
+    "video_duration_s": 24,
+    "video_fps": 24,
+    "video_audio_streams": 0,
+    "still_times_s": [],
+    "audio_duration_s": 24,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "description": "Contiguous synchronized excerpts. Each frame is cropped from its own original video. Sound is decoded directly from that original over the matching time range. Stereo channels remain in order. Mono is duplicated. Fixed gain per excerpt to -23 dBFS RMS with -3 dBFS peak cap and 10 ms endpoint fades. No inference of stereo direction is required.",
+    "segment_audio": [
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": -0.5067381,
+        "gain_db": -4.285571
+      },
+      {
+        "original_channels": 1,
+        "identical_output_channels": true,
+        "channel_correlation": 1.0,
+        "gain_db": 20.031818
+      },
+      {
+        "original_channels": 2,
+        "identical_output_channels": false,
+        "channel_correlation": 0.9471062,
+        "gain_db": 6.445901
+      }
+    ]
+  },
+  "ground_truth_check": {
+    "method": "Location from the uploader and the uncropped scene. The evidence record identifies each source, interval and crop. Grade the named site at the stated granularity.",
+    "record": "tests/evidence/locations.json",
+    "record_sha256": "094acfabe150f9edcb97423fd1c4b6c5bb05d2179a2c5f31115533b33f6e12fa",
+    "frames": [
+      {
+        "path": "tests/evidence/clip-1.jpg",
+        "sha256": "ddf08af87e533e1c1db31ae8135408c0325fb5cd27de34d0720c420a705983e3",
+        "bytes": 61162,
+        "time_s": 14.7,
+        "source_id": "commons-27789446",
+        "description": "Clip 1: Guadalupe Peak sunset.webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-2.jpg",
+        "sha256": "d5ba4e692f2561eb35f442dbc7f7707622646184d3573d7a768e83a775d041c1",
+        "bytes": 50587,
+        "time_s": 8,
+        "source_id": "commons-37312381",
+        "description": "Clip 2: Sunset seen from Shwesandaw Pagoda, Bagan, Myanmar - 20141209.webm. A green outline, if present, shows the sky crop."
+      },
+      {
+        "path": "tests/evidence/clip-3.jpg",
+        "sha256": "08f239170f07c780060144c947dcd293c64bbafc45caafc9006f5855aed45bdd",
+        "bytes": 39460,
+        "time_s": 603,
+        "source_id": "commons-27334866",
+        "description": "Clip 3 shows sunrise in the summit area of Mount Fuji. A green outline, if present, shows the sky crop."
+      }
+    ]
+  },
+  "overlapping_tasks": []
+}
