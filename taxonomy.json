@@ -72,18 +72,18 @@
       "prefix": "music",
       "name": "Music and Acoustics",
       "scope": "Pitch, notation, instruments, rhythm and stereo imaging",
-      "count": 6,
+      "count": 9,
       "regular": 2,
-      "exploratory": 4
+      "exploratory": 7
     },
     {
       "chapter": 9,
       "prefix": "comm",
       "name": "Language and Human–Computer Interaction",
       "scope": "Speech, writing, input devices and user actions",
-      "count": 10,
+      "count": 12,
       "regular": 1,
-      "exploratory": 9
+      "exploratory": 11
     },
     {
       "chapter": 10,
@@ -108,17 +108,17 @@
     {
       "id": 1,
       "name": "Sensitivity",
-      "count": 136
+      "count": 138
     },
     {
       "id": 2,
       "name": "Capacity",
-      "count": 106
+      "count": 111
     },
     {
       "id": 3,
       "name": "Decoding",
-      "count": 144
+      "count": 148
     }
   ],
   "abilities": [
@@ -147,7 +147,7 @@
       "code": "1.2.3",
       "name": "Subtle acoustic differences",
       "group": 1,
-      "count": 94,
+      "count": 96,
       "scope": "Detect small changes in pitch, timbre, intensity, resonance or decay."
     },
     {
@@ -168,14 +168,14 @@
       "code": "2.1",
       "name": "Linking cues over time",
       "group": 2,
-      "count": 75,
+      "count": 80,
       "scope": "Connect clues from different parts of a recording to infer event order or changes of state."
     },
     {
       "code": "2.2",
       "name": "Tracking multiple sources",
       "group": 2,
-      "count": 36,
+      "count": 39,
       "scope": "Follow individual sources as they alternate or overlap and attribute each sound to a person or object."
     },
     {
@@ -196,7 +196,7 @@
       "code": "3.2",
       "name": "Applying domain knowledge",
       "group": 3,
-      "count": 74,
+      "count": 77,
       "scope": "Use specialized knowledge to infer what produced a sound, why it occurred or what it represents."
     },
     {
@@ -210,7 +210,7 @@
       "code": "3.4",
       "name": "Reconstructing spaces",
       "group": 3,
-      "count": 27,
+      "count": 28,
       "scope": "Infer the acoustic setting, object layout, relative positions or a path through space from sound."
     }
   ]

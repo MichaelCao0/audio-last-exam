@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "ale/music-sidechain-repair-001"
+version = "ale-20270101.1"
+description = "Fix the automatic volume dip in a broadcast mix"
+keywords = ["ale", "audio-reasoning", "music"]
+
+[metadata]
+review_id = "music-sidechain-repair-001"
+domain = "music"
+abilities = ["1.2.3", "2.1", "3.2"]
+benchmark = "Audio Last Exam"
+status = "pending_evaluation"
+taxonomy_l1 = "Music and Acoustics"
+taxonomy_l2 = "Repairing a stereo sidechain preset"
+ability = "Sound production"
+modality = "Audio only"
+exploratory = true
+audio_duration_sec = 25
+video_duration_sec = 0
+sample_rate = 48000
+reward_rule = "1 for a fully correct response, 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

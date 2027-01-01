@@ -3519,6 +3519,87 @@
     ]
   },
   {
+    "id": "music-voice-stealing-001",
+    "task": "music-voice-stealing-001",
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Inferring a keyboard voice allocation rule",
+    "abilities": [
+      "2.1",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound production",
+    "duration": 12,
+    "mode": "Audio only",
+    "source": "voice-allocation-probes-01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ]
+  },
+  {
+    "id": "music-sidechain-repair-001",
+    "task": "music-sidechain-repair-001",
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Repairing a stereo sidechain preset",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound production",
+    "duration": 25,
+    "mode": "Audio only",
+    "source": "broadcast-ducking-probes-01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ]
+  },
+  {
+    "id": "music-envelope-retrigger-001",
+    "task": "music-envelope-retrigger-001",
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Predicting level and brightness on a legato press",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound production",
+    "duration": 4,
+    "mode": "Audio only",
+    "source": "envelope-probes-01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ]
+  },
+  {
     "id": "comm-braille-input-001",
     "task": "comm-braille-input-001",
     "chapter": 9,
@@ -3826,6 +3907,58 @@
       "Linking cues over time",
       "Processing dense events",
       "Physical reasoning"
+    ]
+  },
+  {
+    "id": "comm-speaker-handoff-001",
+    "task": "comm-speaker-handoff-001",
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Tracking voices across two quiz rounds",
+    "abilities": [
+      "2.1",
+      "2.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing spaces"
+    ],
+    "skill": "Content decoding",
+    "duration": 14,
+    "mode": "Audio only",
+    "source": "audiomnist-brudex-quiz-01",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
+    ]
+  },
+  {
+    "id": "comm-meeting-overlap-001",
+    "task": "comm-meeting-overlap-001",
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Word attribution during overlapping speech",
+    "abilities": [
+      "2.1",
+      "2.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources"
+    ],
+    "skill": "Content decoding",
+    "duration": 28.3,
+    "mode": "Audio only",
+    "source": "notsofar-mtg-32007",
+    "visible": 0,
+    "explore": true,
+    "media": [
+      "input.wav"
     ]
   },
   {

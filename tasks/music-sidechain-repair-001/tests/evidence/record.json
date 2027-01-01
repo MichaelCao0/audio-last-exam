@@ -1,0 +1,386 @@
+{
+  "order": [
+    "detector B",
+    "link on",
+    "slow"
+  ],
+  "target": [
+    0,
+    1,
+    0
+  ],
+  "fault": [
+    1,
+    0,
+    1
+  ],
+  "accepted": [
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "inference": {
+    "first": {
+      "possible_normal_fault": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "common_minimal": []
+    },
+    "second": {
+      "possible_normal_fault": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "common_minimal": []
+    },
+    "both": {
+      "possible_normal_fault": [
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "common_minimal": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "aggregate_rms": {
+      "possible_normal_fault": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "common_minimal": []
+    }
+  },
+  "hidden_checks": [
+    {
+      "action": [],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        3
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        4
+      ],
+      "max_error_db": 6.124
+    },
+    {
+      "action": [
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        2
+      ],
+      "max_error_db": 6.124
+    },
+    {
+      "action": [
+        1,
+        3
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        4
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        5
+      ],
+      "max_error_db": 0.0
+    },
+    {
+      "action": [
+        2,
+        3
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2,
+        4
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        3,
+        4
+      ],
+      "max_error_db": 0.0
+    },
+    {
+      "action": [
+        3,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        4,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        2,
+        3
+      ],
+      "max_error_db": 0.0
+    },
+    {
+      "action": [
+        1,
+        2,
+        4
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        2,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        3,
+        4
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        3,
+        5
+      ],
+      "max_error_db": 6.124
+    },
+    {
+      "action": [
+        1,
+        4,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2,
+        3,
+        4
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2,
+        3,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2,
+        4,
+        5
+      ],
+      "max_error_db": 0.0
+    },
+    {
+      "action": [
+        3,
+        4,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "max_error_db": 12.0
+    },
+    {
+      "action": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_error_db": 6.124
+    },
+    {
+      "action": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_error_db": 12.0
+    }
+  ],
+  "derivation": "Block RMS identifies B, independent channels and a 320 ms release. The original uses A, linked channels and a 70 ms release. Only [1,5] and [3,4] restore all three settings with two presses. Check every subset on two additional trigger patterns."
+}

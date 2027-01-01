@@ -1,0 +1,143 @@
+{
+  "recording_type": "Controlled stereo mix of isolated speech. The quiz setting is fictional.",
+  "enrollment_order": [
+    "02",
+    "19",
+    "09"
+  ],
+  "enrollment_digits": [
+    0,
+    1,
+    8
+  ],
+  "rounds": [
+    [
+      {
+        "speaker": "19",
+        "digit": 6,
+        "azimuth_degrees": -60,
+        "center_s": 9.92
+      },
+      {
+        "speaker": "02",
+        "digit": 4,
+        "azimuth_degrees": 60,
+        "center_s": 10.04
+      }
+    ],
+    [
+      {
+        "speaker": "02",
+        "digit": 9,
+        "azimuth_degrees": -60,
+        "center_s": 12.21
+      },
+      {
+        "speaker": "19",
+        "digit": 2,
+        "azimuth_degrees": 60,
+        "center_s": 12.34
+      }
+    ]
+  ],
+  "reference": "Each enrollment is three seconds long with the same RMS. Times below are dry-voice centers. Negative azimuth is left.",
+  "spatial_response": {
+    "record": "https://zenodo.org/records/7986447",
+    "asset": "rir.zip",
+    "condition": "low",
+    "run": 1,
+    "ear_channels_one_based": [
+      5,
+      6
+    ],
+    "direction_checks": {
+      "L": {
+        "peak_samples": [
+          407,
+          431
+        ],
+        "LR_energy_db": 10.54
+      },
+      "R": {
+        "peak_samples": [
+          299,
+          273
+        ],
+        "LR_energy_db": -10.81
+      }
+    }
+  },
+  "clip_index": {
+    "base_url": "https://github.com/soerenab/AudioMNIST/tree/630d7dab4c040882834de6fa21baf9a60372accd/data",
+    "path": "<two-digit speaker ID>/<file name>",
+    "units": "Original 48000 Hz samples. Intervals are half-open active speech before padding and convolution.",
+    "files": {
+      "6_19_15.wav": {
+        "sha256": "a7e239f3ec66ef92927cd71211b8651b75b2e8f80dbc8d7c34a978fa633f0600",
+        "start_sample": 3360,
+        "end_sample": 33600
+      },
+      "9_02_29.wav": {
+        "sha256": "edb08ab458a1269e461e19660ba60ad660e57c3cf10bb7a6a012433901195b75",
+        "start_sample": 0,
+        "end_sample": 38400
+      },
+      "2_19_21.wav": {
+        "sha256": "821c0297ea462fd8222d2fdd0f6b20a31378acef622b5985037be97477ecdd27",
+        "start_sample": 480,
+        "end_sample": 26880
+      },
+      "0_02_7.wav": {
+        "sha256": "be33e4d037457c28dc89fa6ba26e13bcf3d2d262d05a5ffbab33cb1e079e9305",
+        "start_sample": 960,
+        "end_sample": 33120
+      },
+      "1_02_9.wav": {
+        "sha256": "7d0378914078920749823efa43c2f18a2fe9344e891c9eb2b236320868aa32a9",
+        "start_sample": 0,
+        "end_sample": 28320
+      },
+      "8_02_4.wav": {
+        "sha256": "354e38ac249ead38d1a69d45e10251d5aeff15952716b00e758c8755cc4e5a1a",
+        "start_sample": 0,
+        "end_sample": 27360
+      },
+      "0_19_7.wav": {
+        "sha256": "0d43a80503350c02ddd17bf02b00b7c1692d996db87f618bfc231bece5c7e6c0",
+        "start_sample": 2880,
+        "end_sample": 26880
+      },
+      "1_19_9.wav": {
+        "sha256": "866e7443fba454fe0dfffe6820d617f219abae18a77745f4f17e4871fbf42112",
+        "start_sample": 4320,
+        "end_sample": 24480
+      },
+      "8_19_4.wav": {
+        "sha256": "741a60f5d3f3a0e39d00c6aad8cf4644729a951c0e0c6af8bd6b1d54c37df076",
+        "start_sample": 4320,
+        "end_sample": 19680
+      },
+      "0_09_7.wav": {
+        "sha256": "a22ccde951c032a83788b2181a96d2767e921fe77174d60695ef5b62240b4684",
+        "start_sample": 4320,
+        "end_sample": 35520
+      },
+      "1_09_9.wav": {
+        "sha256": "bd1140410679e128ae9834406c65e1c058ee5f743956a26996e7e19b2a428f7f",
+        "start_sample": 3840,
+        "end_sample": 26880
+      },
+      "8_09_4.wav": {
+        "sha256": "35698e99c260912f8ef719054030eac437d03899721112352785a68bfd28edf8",
+        "start_sample": 4800,
+        "end_sample": 14880
+      },
+      "4_02_17.wav": {
+        "sha256": "34d009c14e675307fde93912e1b3eeb9e12051c78b2ba59f52e6aca54335a5e7",
+        "start_sample": 0,
+        "end_sample": 24960
+      }
+    }
+  },
+  "derivation": "The first left voice is 19, the second enrollment. Voice 19 says two on the right in round two. Voice 02 says nine on the left."
+}

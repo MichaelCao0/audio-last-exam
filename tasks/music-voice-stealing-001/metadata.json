@@ -1,0 +1,88 @@
+{
+  "task_id": "music-voice-stealing-001",
+  "status": "pending_evaluation",
+  "review_id": "music-voice-stealing-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Inferring a keyboard voice allocation rule",
+    "abilities": [
+      "2.1",
+      "2.2",
+      "3.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound production"
+  },
+  "source": {
+    "platform": "generated",
+    "id": "voice-allocation-probes-01",
+    "title": "Three-voice cutoff tests"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "500cf8236207d2adf46e63f1fe7d9db5f33fbf42de294330aaf86753d6da804d",
+      "bytes": 2304044
+    }
+  ],
+  "processing": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "audio_duration_s": 12,
+    "video_duration_s": 0,
+    "input_intervals_s": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        9,
+        12
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_audio_streams": 0,
+    "mono_mix": true
+  },
+  "ground_truth_check": {
+    "method": "In demo 1 the oldest and fading voices coincide. In demo 2 the quietest and fading voices coincide. Only release priority fits both. The test tails belong to tones 2 and 3.",
+    "frames": [],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "12ee397f9c56bc3036e9b49aefd5b0f9016bc9ec003f86acc10fdee8e48e6e98",
+    "checks": [
+      2,
+      3
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/audit.md",
+        "bytes": 903,
+        "sha256": "e402805c0a6b01613ef5ad4f8c11e133ed94b4caced12b61cea829c5ec2a6ac9"
+      },
+      {
+        "path": "tests/evidence/reproduce.py",
+        "bytes": 4443,
+        "sha256": "c8337404f1e806844d8d38121759ebb4d3e04652fa86df27cb8fe49c95df488d"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "voice-allocation-probes-01",
+  "criterion": "All entries must match in order."
+}

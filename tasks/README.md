@@ -182,7 +182,7 @@ Dice, coin games, tabletop games, mechanical puzzles and skill challenges.
 | [`game-tabletop-identify-001`](game-tabletop-identify-001/) | [Short impacts on a game table](game-tabletop-identify-001/instruction.md) | Applying domain knowledge | Audio only · 4.3 s | 0.1–4.4 | [Evidence](game-tabletop-identify-001/metadata.json) · Exploratory |
 
 <a id="music"></a>
-### Music & acoustics · 6 tasks
+### Music & acoustics · 9 tasks
 
 Pitch, notation, instruments, rhythm and stereo imaging.
 
@@ -194,9 +194,12 @@ Pitch, notation, instruments, rhythm and stereo imaging.
 | [`music-tap-dance-001`](music-tap-dance-001/) | [Hard-soled dancing shoes](music-tap-dance-001/instruction.md) | Subtle timing differences<br>Tracking multiple sources<br>Processing dense events | Audio only · 11 s | 9.0–20.0 | [Evidence](music-tap-dance-001/metadata.json) · Exploratory |
 | [`music-nonet-seating-001`](music-nonet-seating-001/) | [Instrument positions in a mixed nonet](music-nonet-seating-001/instruction.md) | Subtle spatial differences<br>Tracking multiple sources<br>Applying domain knowledge<br>Reconstructing spaces | Audio with still images · 30 s | 1820–1850 | [Evidence](music-nonet-seating-001/metadata.json) · Exploratory |
 | [`music-wind-seating-001`](music-wind-seating-001/) | [Instrument pairs in a wind nonet](music-wind-seating-001/instruction.md) | Subtle spatial differences<br>Tracking multiple sources<br>Applying domain knowledge<br>Reconstructing spaces | Audio with still images · 80 s | 2960–3040 | [Evidence](music-wind-seating-001/metadata.json) · Exploratory |
+| [`music-voice-stealing-001`](music-voice-stealing-001/) | [Which sound will the keyboard cut off?](music-voice-stealing-001/instruction.md) | Linking cues over time<br>Tracking multiple sources<br>Applying domain knowledge | Audio only · 12 s | Synthesized | [Evidence](music-voice-stealing-001/metadata.json) · Exploratory |
+| [`music-sidechain-repair-001`](music-sidechain-repair-001/) | [Fix the automatic volume dip in a broadcast mix](music-sidechain-repair-001/instruction.md) | Subtle acoustic differences<br>Linking cues over time<br>Applying domain knowledge | Audio only · 25 s | Synthesized | [Evidence](music-sidechain-repair-001/metadata.json) · Exploratory |
+| [`music-envelope-retrigger-001`](music-envelope-retrigger-001/) | [Will the next key make the sound swell again?](music-envelope-retrigger-001/instruction.md) | Subtle acoustic differences<br>Linking cues over time<br>Applying domain knowledge | Audio only · 4 s | Synthesized | [Evidence](music-envelope-retrigger-001/metadata.json) · Exploratory |
 
 <a id="comm"></a>
-### Language & HCI · 10 tasks
+### Language & HCI · 12 tasks
 
 Speech, writing, input devices and user actions.
 
@@ -212,6 +215,8 @@ Speech, writing, input devices and user actions.
 | [`comm-keyboard-text-003`](comm-keyboard-text-003/) | [Two keyboards typing at once](comm-keyboard-text-003/instruction.md) | Brief transients<br>Subtle timing differences<br>Subtle acoustic differences<br>Tracking multiple sources<br>Applying domain knowledge<br>Reconstructing actions | Audio only · 2.297 s | 1.19–3.487 · 2 tracks | [Evidence](comm-keyboard-text-003/metadata.json) · Exploratory |
 | [`comm-rotary-dial-001`](comm-rotary-dial-001/) | [The rotary dial](comm-rotary-dial-001/instruction.md) | Subtle timing differences<br>Processing dense events<br>Applying domain knowledge<br>Reconstructing actions | Audio with opening video · 20.08 s<br>Video 2.5 s | 0.4–20.48 | [Evidence](comm-rotary-dial-001/metadata.json) · Standard |
 | [`comm-scroll-divider-001`](comm-scroll-divider-001/) | [Page breaks during scrolling](comm-scroll-divider-001/instruction.md) | Subtle timing differences<br>Linking cues over time<br>Processing dense events<br>Physical reasoning | Audio with full video · 3.167 s | 1.983–5.15 | [Evidence](comm-scroll-divider-001/metadata.json) · Exploratory |
+| [`comm-speaker-handoff-001`](comm-speaker-handoff-001/) | [Who started on the left, and what did they say next?](comm-speaker-handoff-001/instruction.md) | Linking cues over time<br>Tracking multiple sources<br>Reconstructing spaces | Audio only · 14 s | Controlled mix | [Evidence](comm-speaker-handoff-001/metadata.json) · Exploratory |
+| [`comm-meeting-overlap-001`](comm-meeting-overlap-001/) | [Who said geometry each time?](comm-meeting-overlap-001/instruction.md) | Linking cues over time<br>Tracking multiple sources | Audio only · 28.3 s | Meeting clips | [Evidence](comm-meeting-overlap-001/metadata.json) · Exploratory |
 
 <a id="forensics"></a>
 ### Forensics · 13 tasks

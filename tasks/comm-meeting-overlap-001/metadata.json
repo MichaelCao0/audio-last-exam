@@ -1,0 +1,88 @@
+{
+  "task_id": "comm-meeting-overlap-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-meeting-overlap-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Word attribution during overlapping speech",
+    "abilities": [
+      "2.1",
+      "2.2"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "NOTSOFAR-1",
+    "id": "notsofar-mtg-32007",
+    "title": "Financial education for kids",
+    "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR/tree/ba8fd0f034ce185fe4d24f47e53b4b8194795f07/benchmark-datasets/eval_set/240629.1_eval_small_with_GT/MTG/MTG_32007"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "169ce7cf24b750c0ae2d5c1c601960e8932ab8974f6331597015894f52243864",
+      "bytes": 5433644
+    }
+  ],
+  "processing": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "audio_duration_s": 28.3,
+    "video_duration_s": 0,
+    "input_intervals_s": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        16,
+        28.3
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_audio_streams": 0,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "D and A said geometry in that order. B said different over the first occurrence. Different began 0.53 s earlier. Word spans overlap by 0.47 s. Free-vocabulary ASR on separate headsets independently gives a 0.42 s overlap. Room channels are synchronized, not binaural.",
+    "frames": [],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "282c2c27c0fd6d96bfda7f7622867d742528d5bf81a909e030e46f3089fc3e5f",
+    "checks": [
+      "D",
+      "A",
+      "B",
+      2
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/audit.md",
+        "bytes": 1681,
+        "sha256": "12497468849853e915aec97babfd118fd8f317a1763bb9d191e6eb89266e6208"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "notsofar-mtg-32007",
+  "criterion": "All entries must match in order."
+}

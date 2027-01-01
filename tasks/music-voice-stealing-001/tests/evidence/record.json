@@ -1,0 +1,109 @@
+{
+  "hz": [
+    260,
+    430,
+    730,
+    1130
+  ],
+  "probes": [
+    [
+      [
+        1,
+        3,
+        2
+      ],
+      2,
+      1
+    ],
+    [
+      [
+        2,
+        1,
+        3
+      ],
+      3,
+      3
+    ],
+    [
+      [
+        3,
+        2,
+        1
+      ],
+      1,
+      2
+    ],
+    [
+      [
+        1,
+        3,
+        2
+      ],
+      2,
+      3
+    ]
+  ],
+  "measured_order_weak_release_and_loss": [
+    [
+      [
+        1,
+        2,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        3,
+        3
+      ],
+      3
+    ],
+    [
+      [
+        3,
+        1,
+        2
+      ],
+      null
+    ],
+    [
+      [
+        1,
+        2,
+        3
+      ],
+      null
+    ]
+  ],
+  "compatible": [
+    [
+      "oldest",
+      "released"
+    ],
+    [
+      "quietest",
+      "released"
+    ]
+  ],
+  "same_queries_different_calibration": {
+    "oldest": [
+      3,
+      1
+    ],
+    "quietest": [
+      1,
+      2
+    ],
+    "released": [
+      2,
+      3
+    ]
+  },
+  "answer": [
+    2,
+    3
+  ],
+  "derivation": "In demo 1 the oldest and fading voices coincide. In demo 2 the quietest and fading voices coincide. Only release priority fits both. The test tails belong to tones 2 and 3."
+}

@@ -1,0 +1,46 @@
+{
+  "rules": {
+    "R": "reset",
+    "C": "continue attack from current",
+    "L": "legato"
+  },
+  "pair": "LC",
+  "compatible": {
+    "held": [
+      "CC",
+      "CL",
+      "LC",
+      "LL"
+    ],
+    "tail": [
+      "RC",
+      "LC"
+    ],
+    "held+tail": [
+      "LC"
+    ]
+  },
+  "measured_50ms": {
+    "held": [
+      0.6506,
+      0.6506
+    ],
+    "tail": [
+      0.2517,
+      0.6515
+    ]
+  },
+  "sustain_before": [
+    0.6,
+    0.6
+  ],
+  "unplayed_after": [
+    0.6,
+    0.8499
+  ],
+  "answer": [
+    0,
+    1
+  ],
+  "derivation": "Only legato level and continued brightness fit both probes. At 50 ms the held level stays at 0.60 and brightness rises from 0.60 to 0.85."
+}

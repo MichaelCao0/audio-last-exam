@@ -1,0 +1,80 @@
+{
+  "task_id": "music-envelope-retrigger-001",
+  "status": "pending_evaluation",
+  "review_id": "music-envelope-retrigger-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Predicting level and brightness on a legato press",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound production"
+  },
+  "source": {
+    "platform": "generated",
+    "id": "envelope-probes-01",
+    "title": "Held and released key tests"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "f891b2ee51adcd801df5f302c80beaffb67adf3aa3396d7221a7bc70df1b214b",
+      "bytes": 768044
+    }
+  ],
+  "processing": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "audio_duration_s": 4,
+    "video_duration_s": 0,
+    "input_intervals_s": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_audio_streams": 0,
+    "mono_mix": true
+  },
+  "ground_truth_check": {
+    "method": "Only legato level and continued brightness fit both probes. At 50 ms the held level stays at 0.60 and brightness rises from 0.60 to 0.85.",
+    "frames": [],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "eb067b7c68755bfc7f7ee38a6a5f4208040ddb99407c89ec1f7a2512f256f1fc",
+    "checks": [
+      0,
+      1
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/audit.md",
+        "bytes": 1019,
+        "sha256": "ba51a7f09431dea88390218de6187d38ef6b7977ed7a9194dc5ca81cdd5db3a9"
+      },
+      {
+        "path": "tests/evidence/reproduce.py",
+        "bytes": 4400,
+        "sha256": "7243d38032d2add11ff6a5c71589d1f889255f43f1a9d42ff880027c98dcc555"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "envelope-probes-01",
+  "criterion": "All entries must match in order."
+}

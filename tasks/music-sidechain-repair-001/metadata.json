@@ -1,0 +1,117 @@
+{
+  "task_id": "music-sidechain-repair-001",
+  "status": "pending_evaluation",
+  "review_id": "music-sidechain-repair-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Repairing a stereo sidechain preset",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge"
+    ],
+    "skill": "Sound production"
+  },
+  "source": {
+    "platform": "generated",
+    "id": "broadcast-ducking-probes-01",
+    "title": "Level dip and recovery tests"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "a2ec2b481521d68761b298d1a49654485afd4219551bf18ff6a11ce554dc846d",
+      "bytes": 4800044
+    }
+  ],
+  "processing": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "audio_duration_s": 25,
+    "video_duration_s": 0,
+    "input_intervals_s": [
+      [
+        0.0,
+        2.4
+      ],
+      [
+        2.5,
+        4.9
+      ],
+      [
+        5.0,
+        7.4
+      ],
+      [
+        7.5,
+        9.9
+      ],
+      [
+        10.0,
+        12.4
+      ],
+      [
+        12.5,
+        14.9
+      ],
+      [
+        15.0,
+        17.4
+      ],
+      [
+        17.5,
+        19.9
+      ],
+      [
+        20.0,
+        22.4
+      ],
+      [
+        22.5,
+        24.9
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_audio_streams": 0,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Block RMS identifies B, independent channels and a 320 ms release. The original uses A, linked channels and a 70 ms release. Only [1,5] and [3,4] restore all three settings with two presses. Check every subset on two additional trigger patterns.",
+    "frames": [],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "950109aca33d4c8103159c236d290fa6965d7401784625520057855ed66134a1",
+    "checks": [
+      "B",
+      0,
+      320,
+      [
+        1,
+        5
+      ]
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/audit.md",
+        "bytes": 1206,
+        "sha256": "57f36203e82b93b6629f422ce035c673a9fc0782a636f8983ab567d441d2c009"
+      },
+      {
+        "path": "tests/evidence/reproduce.py",
+        "bytes": 6187,
+        "sha256": "11f5d689f623829a4ebcaa06f6d7c44bc28b0d9d6a0a02ea1da90a8007b7a588"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "broadcast-ducking-probes-01",
+  "criterion": "Match all faulty settings and either shortest repair."
+}

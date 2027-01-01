@@ -1,0 +1,90 @@
+{
+  "task_id": "comm-speaker-handoff-001",
+  "status": "pending_evaluation",
+  "review_id": "comm-speaker-handoff-001",
+  "classification": {
+    "domain": "comm",
+    "chapter": 9,
+    "l1": "Language and Human–Computer Interaction",
+    "l2": "Tracking voices across two quiz rounds",
+    "abilities": [
+      "2.1",
+      "2.2",
+      "3.4"
+    ],
+    "ability_names": [
+      "Linking cues over time",
+      "Tracking multiple sources",
+      "Reconstructing spaces"
+    ],
+    "skill": "Content decoding"
+  },
+  "source": {
+    "platform": "derived",
+    "id": "audiomnist-brudex-quiz-01",
+    "title": "Two rounds of overlapping English digits",
+    "url": "https://github.com/soerenab/AudioMNIST/tree/630d7dab4c040882834de6fa21baf9a60372accd/data",
+    "room_response": "https://zenodo.org/records/7986447"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "sha256": "d5d2e4e1e8beb2930095ddd03a1e9aa352526d9f301ec684bdeb7ceb0e11d2de",
+      "bytes": 2688044
+    }
+  ],
+  "processing": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "audio_duration_s": 14,
+    "video_duration_s": 0,
+    "input_intervals_s": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        9,
+        11.5
+      ],
+      [
+        11.5,
+        14
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_audio_streams": 0,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "The first left voice is 19, the second enrollment. Voice 19 says two on the right in round two. Voice 02 says nine on the left.",
+    "frames": [],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "f92dd18d62347e70cd04c81175523854cad15d73cff27ae3efe5057488f0e5dd",
+    "checks": [
+      "B",
+      2,
+      9
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/audit.md",
+        "bytes": 1621,
+        "sha256": "9e98a17f9b0575cf039791d9cbc0e3fcc3b7f4844158d1623175f6da7d6c6a98"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "audiomnist-brudex-quiz-01",
+  "criterion": "All entries must match in order."
+}
