@@ -1,22 +1,16 @@
-# Who said “geometry” each time?
+# Auditory reasoning
 
-You're checking the minutes of a discussion about what schools should teach. The transcript contains **geometry** twice. Someone says **different** over the first occurrence. The transcript has lost the speaker labels.
+Listen to `/workspace/input.wav`. Four people at a meeting speak individually for four seconds each, in order A through D. Three six-second exchanges follow.
 
-Listen to `/workspace/input.wav`. The first four clips are voice samples from elsewhere in the meeting. Use them to identify the speakers in the final room recording.
+For each overlapping pair, who said each word, and which word started first?
 
-| Time | Recording |
-|---|---|
-| 0–4 s | Speaker A |
-| 4–8 s | Speaker B |
-| 8–12 s | Speaker C |
-| 12–16 s | Speaker D |
-| 16–28.3 s | The exchange to check |
+1. First exchange — credit, talking
+2. Second exchange — taxes, first occurrence of five
+3. Second exchange — different, geometry
+4. Third exchange — middle, absolutely
 
-Answer the following in order.
+Compare word onsets even if a sentence began earlier.
 
-1. Who said **geometry** the first time?
-2. Who said **geometry** the second time?
-3. Who said **different**?
-4. Which word **started** first in the overlap? Use 1 for the first **geometry** or 2 for **different**. Compare word onsets, regardless of who started their sentence first.
+## Submission
 
-Write a JSON object with only the key `answer` to `/workspace/answer.json`. Its value must be an array of three speaker letters (A, B, C or D) followed by one integer. Letters may repeat. All four entries must be correct.
+Write a JSON object to `/workspace/answer.json` with only the field `"answer"`. Return four arrays in the order above. Each contains two speaker letters in the listed word order, then the integer 1 or 2 for the earlier word. All entries must be correct.

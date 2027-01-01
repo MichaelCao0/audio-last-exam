@@ -1,109 +1,196 @@
 {
-  "hz": [
-    260,
-    430,
-    730,
-    1130
-  ],
-  "probes": [
+  "notes": [
     [
-      [
-        1,
-        3,
-        2
-      ],
-      2,
-      1
+      {
+        "midi": 57,
+        "on_ms": 160,
+        "off_ms": 2640,
+        "velocity": 104,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 64,
+        "on_ms": 477,
+        "off_ms": 2640,
+        "velocity": 87,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 60,
+        "on_ms": 890,
+        "off_ms": 2640,
+        "velocity": 109,
+        "voice_end_ms": 1750
+      },
+      {
+        "midi": 71,
+        "on_ms": 1210,
+        "off_ms": 2640,
+        "velocity": 96,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 67,
+        "on_ms": 1750,
+        "off_ms": 2640,
+        "velocity": 105,
+        "voice_end_ms": 2640
+      }
     ],
     [
-      [
-        2,
-        1,
-        3
-      ],
-      3,
-      3
+      {
+        "midi": 70,
+        "on_ms": 160,
+        "off_ms": 2640,
+        "velocity": 84,
+        "voice_end_ms": 1767
+      },
+      {
+        "midi": 58,
+        "on_ms": 490,
+        "off_ms": 2640,
+        "velocity": 108,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 65,
+        "on_ms": 879,
+        "off_ms": 2640,
+        "velocity": 96,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 62,
+        "on_ms": 1218,
+        "off_ms": 2640,
+        "velocity": 91,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 74,
+        "on_ms": 1767,
+        "off_ms": 2640,
+        "velocity": 106,
+        "voice_end_ms": 2640
+      }
     ],
     [
-      [
-        3,
-        2,
-        1
-      ],
-      1,
-      2
+      {
+        "midi": 63,
+        "on_ms": 160,
+        "off_ms": 2640,
+        "velocity": 107,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 72,
+        "on_ms": 503,
+        "off_ms": 2640,
+        "velocity": 96,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 55,
+        "on_ms": 868,
+        "off_ms": 2640,
+        "velocity": 83,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 67,
+        "on_ms": 1226,
+        "off_ms": 2640,
+        "velocity": 101,
+        "voice_end_ms": 1784
+      },
+      {
+        "midi": 60,
+        "on_ms": 1784,
+        "off_ms": 2640,
+        "velocity": 92,
+        "voice_end_ms": 2640
+      }
     ],
     [
-      [
-        1,
-        3,
-        2
-      ],
-      2,
-      3
+      {
+        "midi": 65,
+        "on_ms": 160,
+        "off_ms": 2640,
+        "velocity": 99,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 53,
+        "on_ms": 516,
+        "off_ms": 2640,
+        "velocity": 109,
+        "voice_end_ms": 1801
+      },
+      {
+        "midi": 60,
+        "on_ms": 857,
+        "off_ms": 2640,
+        "velocity": 92,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 69,
+        "on_ms": 1234,
+        "off_ms": 2640,
+        "velocity": 84,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 72,
+        "on_ms": 1801,
+        "off_ms": 2640,
+        "velocity": 97,
+        "voice_end_ms": 2640
+      }
+    ],
+    [
+      {
+        "midi": 66,
+        "on_ms": 160,
+        "off_ms": 2640,
+        "velocity": 83,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 62,
+        "on_ms": 529,
+        "off_ms": 2640,
+        "velocity": 92,
+        "voice_end_ms": 1818
+      },
+      {
+        "midi": 69,
+        "on_ms": 846,
+        "off_ms": 2640,
+        "velocity": 96,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 59,
+        "on_ms": 1242,
+        "off_ms": 2640,
+        "velocity": 104,
+        "voice_end_ms": 2640
+      },
+      {
+        "midi": 73,
+        "on_ms": 1818,
+        "off_ms": 2640,
+        "velocity": 108,
+        "voice_end_ms": 2640
+      }
     ]
   ],
-  "measured_order_weak_release_and_loss": [
-    [
-      [
-        1,
-        2,
-        1
-      ],
-      1
-    ],
-    [
-      [
-        2,
-        3,
-        3
-      ],
-      3
-    ],
-    [
-      [
-        3,
-        1,
-        2
-      ],
-      null
-    ],
-    [
-      [
-        1,
-        2,
-        3
-      ],
-      null
-    ]
-  ],
-  "compatible": [
-    [
-      "oldest",
-      "released"
-    ],
-    [
-      "quietest",
-      "released"
-    ]
-  ],
-  "same_queries_different_calibration": {
-    "oldest": [
-      3,
-      1
-    ],
-    "quietest": [
-      1,
-      2
-    ],
-    "released": [
-      2,
-      3
-    ]
-  },
   "answer": [
+    3,
+    1,
+    4,
     2,
-    3
-  ],
-  "derivation": "In demo 1 the oldest and fading voices coincide. In demo 2 the quietest and fading voices coincide. Only release priority fits both. The test tails belong to tones 2 and 3."
+    2
+  ]
 }

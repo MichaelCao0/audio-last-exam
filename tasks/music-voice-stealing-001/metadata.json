@@ -6,7 +6,7 @@
     "domain": "music",
     "chapter": 8,
     "l1": "Music and Acoustics",
-    "l2": "Inferring a keyboard voice allocation rule",
+    "l2": "Identifying lost voices in held chords",
     "abilities": [
       "2.1",
       "2.2",
@@ -21,22 +21,22 @@
   },
   "source": {
     "platform": "generated",
-    "id": "voice-allocation-probes-01",
-    "title": "Three-voice cutoff tests"
+    "id": "held-chord-dropout-02",
+    "title": "Which held note was cut short?"
   },
   "modality": "Audio only",
   "exploratory": true,
   "assets": [
     {
       "path": "environment/assets/input.wav",
-      "sha256": "500cf8236207d2adf46e63f1fe7d9db5f33fbf42de294330aaf86753d6da804d",
-      "bytes": 2304044
+      "bytes": 2880044,
+      "sha256": "bc408444ccd80d623182e58eab72b3a5e1902adaa751c7da75beed40d31f5ab9"
     }
   ],
   "processing": {
     "sample_rate_hz": 48000,
     "channels": 2,
-    "audio_duration_s": 12,
+    "audio_duration_s": 15,
     "video_duration_s": 0,
     "input_intervals_s": [
       [
@@ -54,6 +54,10 @@
       [
         9,
         12
+      ],
+      [
+        12,
+        15
       ]
     ],
     "interval_convention": "[start,end) in playback order",
@@ -61,28 +65,31 @@
     "mono_mix": true
   },
   "ground_truth_check": {
-    "method": "In demo 1 the oldest and fading voices coincide. In demo 2 the quietest and fading voices coincide. Only release priority fits both. The test tails belong to tones 2 and 3.",
+    "method": "Find the earlier voice whose end precedes its key release and report its position in the attack order.",
     "frames": [],
     "record": "tests/evidence/record.json",
-    "record_sha256": "12ee397f9c56bc3036e9b49aefd5b0f9016bc9ec003f86acc10fdee8e48e6e98",
+    "record_sha256": "90c95808d7a1de7cd68da5b5cff52211eb0158217d5fcfd5047bb5cf6345fc6f",
     "checks": [
+      3,
+      1,
+      4,
       2,
-      3
+      2
     ],
     "files": [
       {
         "path": "tests/evidence/audit.md",
-        "bytes": 903,
-        "sha256": "e402805c0a6b01613ef5ad4f8c11e133ed94b4caced12b61cea829c5ec2a6ac9"
+        "bytes": 791,
+        "sha256": "1fe8c478bcdfa8c7dab5b9ec2ae5bd1ff05039e4c0f529073ed195d4e13cd413"
       },
       {
         "path": "tests/evidence/reproduce.py",
-        "bytes": 4443,
-        "sha256": "c8337404f1e806844d8d38121759ebb4d3e04652fa86df27cb8fe49c95df488d"
+        "bytes": 2828,
+        "sha256": "770feeb31f2e4daa2e09a4f285a0a5f0098e047237d691df3d55d4274b4335d3"
       }
     ]
   },
   "overlapping_tasks": [],
-  "split_group": "voice-allocation-probes-01",
-  "criterion": "All entries must match in order."
+  "split_group": "held-chord-dropout-02",
+  "criterion": "All required entries must be correct and in order."
 }

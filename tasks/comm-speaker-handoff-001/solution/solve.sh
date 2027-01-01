@@ -3,5 +3,5 @@ set -euo pipefail
 workspace="${ALE_WORKSPACE_DIR:-/workspace}"
 mkdir -p "$workspace"
 cat > "$workspace/answer.json" <<'EXPECTED'
-{"answer": ["B", 2, 9]}
+{"answer": [["C", 5, "R"], ["A", 9, "L"]]}
 EXPECTED

@@ -1,143 +1,213 @@
 {
-  "recording_type": "Controlled stereo mix of isolated speech. The quiz setting is fictional.",
-  "enrollment_order": [
-    "02",
-    "19",
-    "09"
+  "reference_labels": [
+    "09",
+    "04",
+    "19"
   ],
-  "enrollment_digits": [
+  "reference_digits": [
     0,
     1,
     8
   ],
-  "rounds": [
+  "source_files": {
+    "0_09_7.wav": {
+      "sha256": "a22ccde951c032a83788b2181a96d2767e921fe77174d60695ef5b62240b4684",
+      "samples": [
+        4800,
+        36000
+      ]
+    },
+    "1_09_9.wav": {
+      "sha256": "bd1140410679e128ae9834406c65e1c058ee5f743956a26996e7e19b2a428f7f",
+      "samples": [
+        3840,
+        26880
+      ]
+    },
+    "8_09_4.wav": {
+      "sha256": "35698e99c260912f8ef719054030eac437d03899721112352785a68bfd28edf8",
+      "samples": [
+        4800,
+        14880
+      ]
+    },
+    "0_04_7.wav": {
+      "sha256": "ece0b8a652cdba042d9afa271318b7ed15b976ddf8f7d590196bcbf4401ffa68",
+      "samples": [
+        4800,
+        29280
+      ]
+    },
+    "1_04_9.wav": {
+      "sha256": "6c2da02180528b5630919d8c3b00744ba8d96a3ec40acfca379288a72487bf37",
+      "samples": [
+        4320,
+        21120
+      ]
+    },
+    "8_04_4.wav": {
+      "sha256": "8e997979ba85fd5ce898c49bb13806b2f5a1b5e83a6b6c6483c2c3a159b33cf2",
+      "samples": [
+        4800,
+        19200
+      ]
+    },
+    "0_19_7.wav": {
+      "sha256": "0d43a80503350c02ddd17bf02b00b7c1692d996db87f618bfc231bece5c7e6c0",
+      "samples": [
+        4320,
+        27360
+      ]
+    },
+    "1_19_9.wav": {
+      "sha256": "866e7443fba454fe0dfffe6820d617f219abae18a77745f4f17e4871fbf42112",
+      "samples": [
+        4320,
+        24480
+      ]
+    },
+    "8_19_4.wav": {
+      "sha256": "741a60f5d3f3a0e39d00c6aad8cf4644729a951c0e0c6af8bd6b1d54c37df076",
+      "samples": [
+        4800,
+        19200
+      ]
+    },
+    "6_19_15.wav": {
+      "sha256": "a7e239f3ec66ef92927cd71211b8651b75b2e8f80dbc8d7c34a978fa633f0600",
+      "samples": [
+        3840,
+        30720
+      ]
+    },
+    "4_09_17.wav": {
+      "sha256": "dcd09b761e22020d88fb80c7647fc445d2621c6dec07bff1bc0d81eda76a5438",
+      "samples": [
+        3840,
+        35520
+      ]
+    },
+    "2_09_21.wav": {
+      "sha256": "9d351171ddf16e654739d94c8112a249156af1e93291e3c9bacd367e646174f1",
+      "samples": [
+        4800,
+        22560
+      ]
+    },
+    "5_19_14.wav": {
+      "sha256": "18360acfa19ac2554cda04eaccc2a3fea472c85668562b93221ce396fca938a1",
+      "samples": [
+        4800,
+        21600
+      ]
+    },
+    "3_09_26.wav": {
+      "sha256": "97e657c333d19971baa12cb5b1325c76a0ab8d44a132fa4deebc8e8c289ce5f7",
+      "samples": [
+        4800,
+        30240
+      ]
+    },
+    "6_04_15.wav": {
+      "sha256": "f328bdae1c36851d62e7c16d55aafd5d245521903d644d57f60815a14788085c",
+      "samples": [
+        5280,
+        27360
+      ]
+    },
+    "9_09_29.wav": {
+      "sha256": "e1a58bcb5739a2eb401897c1ff78985a362eea408f775a290a05e5bcae987772",
+      "samples": [
+        4320,
+        38880
+      ]
+    },
+    "4_04_17.wav": {
+      "sha256": "e556f9c70beb3224eadb8f5ef6ec5565d7c64213beb803fa0e4c06614a75f920",
+      "samples": [
+        4320,
+        21600
+      ]
+    }
+  },
+  "ir_sha256": [
+    "eeaa741d85cec79660ab32153b42ce1cb2214ae8864d9491ef13ff7a43f44b14",
+    "80b97cbb1c3e5ff3a72ca03378a00263e2fe68bd9680d2fac55bea577d503a9c"
+  ],
+  "round_columns": [
+    "participant",
+    "digit",
+    "onset_s_in_round",
+    "gain_db"
+  ],
+  "rounds_L_R": [
     [
-      {
-        "speaker": "19",
-        "digit": 6,
-        "azimuth_degrees": -60,
-        "center_s": 9.92
-      },
-      {
-        "speaker": "02",
-        "digit": 4,
-        "azimuth_degrees": 60,
-        "center_s": 10.04
-      }
+      [
+        "19",
+        6,
+        0.68,
+        -1.3
+      ],
+      [
+        "09",
+        4,
+        0.53,
+        1.3
+      ]
     ],
     [
-      {
-        "speaker": "02",
-        "digit": 9,
-        "azimuth_degrees": -60,
-        "center_s": 12.21
-      },
-      {
-        "speaker": "19",
-        "digit": 2,
-        "azimuth_degrees": 60,
-        "center_s": 12.34
-      }
+      [
+        "09",
+        2,
+        0.55,
+        -1.3
+      ],
+      [
+        "19",
+        5,
+        0.7,
+        1.3
+      ]
+    ],
+    [
+      [
+        "09",
+        3,
+        0.53,
+        1.3
+      ],
+      [
+        "04",
+        6,
+        0.66,
+        -1.3
+      ]
+    ],
+    [
+      [
+        "09",
+        9,
+        0.64,
+        1.3
+      ],
+      [
+        "04",
+        4,
+        0.52,
+        -1.3
+      ]
     ]
   ],
-  "reference": "Each enrollment is three seconds long with the same RMS. Times below are dry-voice centers. Negative azimuth is left.",
-  "spatial_response": {
-    "record": "https://zenodo.org/records/7986447",
-    "asset": "rir.zip",
-    "condition": "low",
-    "run": 1,
-    "ear_channels_one_based": [
+  "answer": [
+    [
+      "C",
       5,
-      6
+      "R"
     ],
-    "direction_checks": {
-      "L": {
-        "peak_samples": [
-          407,
-          431
-        ],
-        "LR_energy_db": 10.54
-      },
-      "R": {
-        "peak_samples": [
-          299,
-          273
-        ],
-        "LR_energy_db": -10.81
-      }
-    }
-  },
-  "clip_index": {
-    "base_url": "https://github.com/soerenab/AudioMNIST/tree/630d7dab4c040882834de6fa21baf9a60372accd/data",
-    "path": "<two-digit speaker ID>/<file name>",
-    "units": "Original 48000 Hz samples. Intervals are half-open active speech before padding and convolution.",
-    "files": {
-      "6_19_15.wav": {
-        "sha256": "a7e239f3ec66ef92927cd71211b8651b75b2e8f80dbc8d7c34a978fa633f0600",
-        "start_sample": 3360,
-        "end_sample": 33600
-      },
-      "9_02_29.wav": {
-        "sha256": "edb08ab458a1269e461e19660ba60ad660e57c3cf10bb7a6a012433901195b75",
-        "start_sample": 0,
-        "end_sample": 38400
-      },
-      "2_19_21.wav": {
-        "sha256": "821c0297ea462fd8222d2fdd0f6b20a31378acef622b5985037be97477ecdd27",
-        "start_sample": 480,
-        "end_sample": 26880
-      },
-      "0_02_7.wav": {
-        "sha256": "be33e4d037457c28dc89fa6ba26e13bcf3d2d262d05a5ffbab33cb1e079e9305",
-        "start_sample": 960,
-        "end_sample": 33120
-      },
-      "1_02_9.wav": {
-        "sha256": "7d0378914078920749823efa43c2f18a2fe9344e891c9eb2b236320868aa32a9",
-        "start_sample": 0,
-        "end_sample": 28320
-      },
-      "8_02_4.wav": {
-        "sha256": "354e38ac249ead38d1a69d45e10251d5aeff15952716b00e758c8755cc4e5a1a",
-        "start_sample": 0,
-        "end_sample": 27360
-      },
-      "0_19_7.wav": {
-        "sha256": "0d43a80503350c02ddd17bf02b00b7c1692d996db87f618bfc231bece5c7e6c0",
-        "start_sample": 2880,
-        "end_sample": 26880
-      },
-      "1_19_9.wav": {
-        "sha256": "866e7443fba454fe0dfffe6820d617f219abae18a77745f4f17e4871fbf42112",
-        "start_sample": 4320,
-        "end_sample": 24480
-      },
-      "8_19_4.wav": {
-        "sha256": "741a60f5d3f3a0e39d00c6aad8cf4644729a951c0e0c6af8bd6b1d54c37df076",
-        "start_sample": 4320,
-        "end_sample": 19680
-      },
-      "0_09_7.wav": {
-        "sha256": "a22ccde951c032a83788b2181a96d2767e921fe77174d60695ef5b62240b4684",
-        "start_sample": 4320,
-        "end_sample": 35520
-      },
-      "1_09_9.wav": {
-        "sha256": "bd1140410679e128ae9834406c65e1c058ee5f743956a26996e7e19b2a428f7f",
-        "start_sample": 3840,
-        "end_sample": 26880
-      },
-      "8_09_4.wav": {
-        "sha256": "35698e99c260912f8ef719054030eac437d03899721112352785a68bfd28edf8",
-        "start_sample": 4800,
-        "end_sample": 14880
-      },
-      "4_02_17.wav": {
-        "sha256": "34d009c14e675307fde93912e1b3eeb9e12051c78b2ba59f52e6aca54335a5e7",
-        "start_sample": 0,
-        "end_sample": 24960
-      }
-    }
-  },
-  "derivation": "The first left voice is 19, the second enrollment. Voice 19 says two on the right in round two. Voice 02 says nine on the left."
+    [
+      "A",
+      9,
+      "L"
+    ]
+  ]
 }

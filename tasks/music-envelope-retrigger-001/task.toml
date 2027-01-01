@@ -3,22 +3,22 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "ale/music-envelope-retrigger-001"
-version = "ale-20270101.1"
-description = "Will the next key make the sound swell again?"
+version = "ale-20270102.1"
+description = "Which keystrokes overlapped?"
 keywords = ["ale", "audio-reasoning", "music"]
 
 [metadata]
 review_id = "music-envelope-retrigger-001"
 domain = "music"
-abilities = ["1.2.3", "2.1", "3.2"]
+abilities = ["1.2.2", "1.2.3", "2.1", "3.2", "3.3"]
 benchmark = "Audio Last Exam"
 status = "pending_evaluation"
 taxonomy_l1 = "Music and Acoustics"
-taxonomy_l2 = "Predicting level and brightness on a legato press"
+taxonomy_l2 = "Recovering key overlaps from monophonic phrasing"
 ability = "Sound production"
 modality = "Audio only"
 exploratory = true
-audio_duration_sec = 4
+audio_duration_sec = 10
 video_duration_sec = 0
 sample_rate = 48000
 reward_rule = "1 for a fully correct response, 0 otherwise"

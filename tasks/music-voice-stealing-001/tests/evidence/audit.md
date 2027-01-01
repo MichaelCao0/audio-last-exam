@@ -1,7 +1,7 @@
-# Does the disappearing voice identify the rule?
+# Held keys and occupied voices
 
-The first demonstration eliminates quietest-first. The second eliminates oldest-first. Neither demonstration by itself determines the rule. In the two prediction clips, the earliest, weakest and fading tones are all different.
+Each clip is an original five-key polyphony test. A controlled voice dropout simulates a four-voice instrument. All key-up times are identical within a clip. At the fifth attack, one occupied voice enters a short release and its slot is reassigned. The other three original voices continue. Each of the four positions is affected at least once across the five clips.
 
-Keeping the query PCM fixed and replacing the demonstration policy yields three distinct answer pairs. An oldest-only heuristic gives [3, 1], a quietest-only heuristic [1, 2], and the fading heuristic [2, 3]. The last guess succeeds on the submitted instance even without calibration. Its success on one instance does not show that the policy was inferred.
+The answer is the entry index of the prematurely ended voice. Voices have different levels, non-monotone pitch order and overlapping harmonics. Reversing the playback order of the five clips must reverse the five entries. The task does not require assuming a specific manufacturer's allocator.
 
-Run reproduce.py with NumPy to verify the observed calibration losses, the held-out outcomes and the matched policies. A separate windowed Fourier check of the WAV recovered the same two predictions without using the event log. The task has a small hypothesis space.
+Run `python reproduce.py` with NumPy to verify the event log against the audio and the answer.

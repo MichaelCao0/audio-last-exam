@@ -69,8 +69,7 @@ def judge(file, rule):
                           parse_float=Decimal, parse_constant=reject_constant)
         if type(data) is not dict or set(data) != {"answer"}:
             return False, "expected_single_answer_field"
-        match = any(equal(data["answer"], expected, rule)
-                    for expected in [rule["answer"], *rule["alternate_answers"]])
+        match = equal(data["answer"], rule["answer"], rule)
         return match, "correct" if match else "incorrect_or_wrong_type"
     except (ValueError, OSError, ArithmeticError, DecimalException, RecursionError, OverflowError):
         return False, "invalid_answer"

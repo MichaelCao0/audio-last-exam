@@ -1,132 +1,182 @@
 {
   "meeting": "MTG_32007",
-  "title": "Financial education for kids",
-  "source_sha256": "4609e6f6d6d7443ad43af49a77105bc98679af15081c9896ba1ab655a73d4700",
-  "enrollment": {
-    "close_talk/CT_22.wav": {
-      "sha256": "099c0b6c4084cc75aa72c4be0877cd29fa0b474af13618434e6c564a9fc3fbb1",
-      "interval_s": [
-        6.76,
-        10.26
-      ]
-    },
-    "close_talk/CT_21.wav": {
+  "transcript_sha256": "4609e6f6d6d7443ad43af49a77105bc98679af15081c9896ba1ab655a73d4700",
+  "files": {
+    "21": {
       "sha256": "2c889950a90215674859126025636e6bdb945828a20cf8948525c0aaa88864e6",
-      "interval_s": [
+      "reference_s": [
         86.76,
         90.26
-      ]
+      ],
+      "gain": 55.91902
     },
-    "close_talk/CT_20.wav": {
+    "20": {
       "sha256": "f4191213a4db18ae667eaa81667894465edbe702c73100e87788d5197f45c649",
-      "interval_s": [
+      "reference_s": [
         297.37,
         300.87
-      ]
+      ],
+      "gain": 26.63857
     },
-    "close_talk/CT_24.wav": {
+    "24": {
       "sha256": "a3970ed99a1d7c8af4deb19ac3c88a3078bad1cebad5ed0a7b058184319b442e",
-      "interval_s": [
+      "reference_s": [
         229.73,
         233.23
-      ]
+      ],
+      "gain": 72.84872
     },
-    "mc_plaza_0/ch0.wav": {
-      "sha256": "a23f101200dd1ce9be7218f046bcff45d3dea4da46da2eecdb83b5a4e339bc6f",
-      "interval_s": [
-        139,
-        151.3
-      ]
-    },
-    "mc_plaza_0/ch3.wav": {
-      "sha256": "1a8929aa2149478e4844e5562a050401d921041bc93e261513e18978202e707c",
-      "interval_s": [
-        139,
-        151.3
-      ]
+    "22": {
+      "sha256": "099c0b6c4084cc75aa72c4be0877cd29fa0b474af13618434e6c564a9fc3fbb1",
+      "reference_s": [
+        6.76,
+        10.26
+      ],
+      "gain": 17.56443
     }
   },
-  "target": [
+  "labels": {
+    "21": "A",
+    "20": "B",
+    "24": "C",
+    "22": "D"
+  },
+  "word_pairs": [
     {
-      "token": "geometry",
-      "ct": "24",
-      "label": "D",
-      "annotated_word_s": [
-        142.49,
-        143.35
+      "interval_s": [
+        152.65,
+        158.35
       ],
-      "ct_asr_s": [
-        142.48,
-        143.23
+      "padding_per_side_s": 0.15,
+      "speakers": [
+        "20",
+        "21",
+        "22"
       ],
-      "plaza_norm_xcorr_lag_ms": [
-        [
-          0.421,
-          0.25
-        ],
-        [
-          0.334,
-          0.125
-        ]
-      ]
+      "words": [
+        {
+          "text": "credit",
+          "start": 155.03,
+          "end": 155.35,
+          "person": "22",
+          "label": "D"
+        },
+        {
+          "text": "talking",
+          "start": 154.91,
+          "end": 155.28,
+          "person": "20",
+          "label": "B"
+        }
+      ],
+      "overlap_s": 0.25
     },
     {
-      "token": "different",
-      "ct": "21",
-      "label": "B",
-      "annotated_word_s": [
-        141.96,
-        142.96
+      "interval_s": [
+        138.15,
+        143.85
       ],
-      "ct_asr_s": [
-        141.94,
-        142.9
+      "padding_per_side_s": 0.15,
+      "speakers": [
+        "21",
+        "24"
       ],
-      "plaza_norm_xcorr_lag_ms": [
-        [
-          0.239,
-          1.938
-        ],
-        [
-          0.253,
-          1.25
-        ]
-      ]
+      "words": [
+        {
+          "text": "taxes",
+          "start": 140.25,
+          "end": 141.1,
+          "person": "21",
+          "label": "A"
+        },
+        {
+          "text": "five",
+          "start": 140.51,
+          "end": 140.95,
+          "person": "24",
+          "label": "C"
+        }
+      ],
+      "overlap_s": 0.44
     },
     {
-      "token": "geometry",
-      "ct": "22",
-      "label": "A",
-      "annotated_word_s": [
-        146.94,
-        147.74
+      "interval_s": [
+        138.15,
+        143.85
       ],
-      "ct_asr_s": [
-        147.01,
-        147.7
+      "padding_per_side_s": 0.15,
+      "speakers": [
+        "21",
+        "24"
       ],
-      "plaza_norm_xcorr_lag_ms": [
-        [
-          0.45,
-          -0.25
-        ],
-        [
-          0.45,
-          -0.562
-        ]
-      ]
+      "words": [
+        {
+          "text": "different",
+          "start": 141.96,
+          "end": 142.96,
+          "person": "21",
+          "label": "A"
+        },
+        {
+          "text": "geometry",
+          "start": 142.49,
+          "end": 143.35,
+          "person": "24",
+          "label": "C"
+        }
+      ],
+      "overlap_s": 0.47
+    },
+    {
+      "interval_s": [
+        187.15,
+        192.85
+      ],
+      "padding_per_side_s": 0.15,
+      "speakers": [
+        "20",
+        "22",
+        "24"
+      ],
+      "words": [
+        {
+          "text": "middle",
+          "start": 190.91,
+          "end": 191.17,
+          "person": "20",
+          "label": "B"
+        },
+        {
+          "text": "absolutely",
+          "start": 190.71,
+          "end": 191.4,
+          "person": "24",
+          "label": "C"
+        }
+      ],
+      "overlap_s": 0.26
     }
   ],
-  "overlap_s": 0.42,
-  "annotation_overlap_s": 0.47,
-  "reference_order": [
-    "CT_22",
-    "CT_21",
-    "CT_20",
-    "CT_24"
-  ],
-  "derivation": "D and A said geometry in that order. B said different over the first occurrence. Different began 0.53 s earlier. Word spans overlap by 0.47 s. Free-vocabulary ASR on separate headsets independently gives a 0.42 s overlap. Room channels are synchronized, not binaural.",
-  "verification": "The pairs under plaza_norm_xcorr_lag_ms give signed peak normalized correlations and lags in ms between each close mic and room channels 0 and 3. ASR is supplementary. Times are relative to the original meeting.",
-  "license": "CC BY 4.0",
-  "processing": "Use each 3.5 s close-mic window with 0.25 s of silence at either end. Use both room channels from 139 to 151.30 s. Remove DC and apply 20 ms fades. Match RMS per excerpt, sharing gain across the room pair. Resample from 16 to 48 kHz and peak normalize together."
+  "answer": [
+    [
+      "D",
+      "B",
+      2
+    ],
+    [
+      "A",
+      "C",
+      1
+    ],
+    [
+      "A",
+      "C",
+      1
+    ],
+    [
+      "B",
+      "C",
+      2
+    ]
+  ]
 }

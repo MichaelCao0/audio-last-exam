@@ -1,6 +1,6 @@
 # Audio sources
 
-[AudioMNIST](https://github.com/soerenab/AudioMNIST/tree/630d7dab4c040882834de6fa21baf9a60372accd/data) by Becker et al. supplies 13 digit clips. [BRUDEX](https://zenodo.org/records/7986447) by Fejgin, Middelberg and Doclo supplies two binaural room responses. The digit recordings were trimmed, level matched, convolved and mixed. The full source files are not included.
+[AudioMNIST](https://github.com/soerenab/AudioMNIST/tree/630d7dab4c040882834de6fa21baf9a60372accd/data) by Becker et al. supplies 17 digit clips. [BRUDEX](https://zenodo.org/records/7986447) by Fejgin, Middelberg and Doclo supplies two binaural room responses. The digit recordings were band-limited, faded, level matched, convolved and mixed. The full source files are not included.
 
 ## AudioMNIST
 

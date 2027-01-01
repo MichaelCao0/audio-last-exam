@@ -1,0 +1,78 @@
+{
+  "controls": [
+    [
+      {
+        "attack": 8,
+        "release": 98,
+        "threshold": -25,
+        "ratio": 2
+      },
+      {
+        "attack": 8,
+        "release": 98,
+        "threshold": -25,
+        "ratio": 7
+      }
+    ],
+    [
+      {
+        "attack": 6,
+        "release": 115,
+        "threshold": -15,
+        "ratio": 4
+      },
+      {
+        "attack": 6,
+        "release": 115,
+        "threshold": -24,
+        "ratio": 4
+      }
+    ],
+    [
+      {
+        "attack": 12,
+        "release": 238,
+        "threshold": -23,
+        "ratio": 4
+      },
+      {
+        "attack": 12,
+        "release": 56,
+        "threshold": -23,
+        "ratio": 4
+      }
+    ],
+    [
+      {
+        "attack": 3,
+        "release": 135,
+        "threshold": -20,
+        "ratio": 5
+      },
+      {
+        "attack": 32,
+        "release": 135,
+        "threshold": -20,
+        "ratio": 5
+      }
+    ]
+  ],
+  "answer": [
+    [
+      "ratio",
+      "up"
+    ],
+    [
+      "threshold",
+      "down"
+    ],
+    [
+      "release",
+      "down"
+    ],
+    [
+      "attack",
+      "up"
+    ]
+  ]
+}

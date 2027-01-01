@@ -1,46 +1,129 @@
 {
-  "rules": {
-    "R": "reset",
-    "C": "continue attack from current",
-    "L": "legato"
-  },
-  "pair": "LC",
-  "compatible": {
-    "held": [
-      "CC",
-      "CL",
-      "LC",
-      "LL"
+  "notes": [
+    [
+      {
+        "midi": 57,
+        "velocity": 97,
+        "on_ms": 180,
+        "off_ms": 544
+      },
+      {
+        "midi": 64,
+        "velocity": 86,
+        "on_ms": 590,
+        "off_ms": 1124
+      },
+      {
+        "midi": 60,
+        "velocity": 113,
+        "on_ms": 1060,
+        "off_ms": 1412
+      },
+      {
+        "midi": 66,
+        "velocity": 94,
+        "on_ms": 1380,
+        "off_ms": 1955
+      },
+      {
+        "midi": 69,
+        "velocity": 106,
+        "on_ms": 1990,
+        "off_ms": 2369
+      },
+      {
+        "midi": 62,
+        "velocity": 96,
+        "on_ms": 2420,
+        "off_ms": 2908
+      },
+      {
+        "midi": 65,
+        "velocity": 114,
+        "on_ms": 2860,
+        "off_ms": 3137
+      },
+      {
+        "midi": 59,
+        "velocity": 79,
+        "on_ms": 3180,
+        "off_ms": 3692
+      },
+      {
+        "midi": 64,
+        "velocity": 109,
+        "on_ms": 3720,
+        "off_ms": 4290
+      }
     ],
-    "tail": [
-      "RC",
-      "LC"
-    ],
-    "held+tail": [
-      "LC"
+    [
+      {
+        "midi": 57,
+        "velocity": 101,
+        "on_ms": 180,
+        "off_ms": 642
+      },
+      {
+        "midi": 64,
+        "velocity": 96,
+        "on_ms": 590,
+        "off_ms": 1016
+      },
+      {
+        "midi": 60,
+        "velocity": 90,
+        "on_ms": 1060,
+        "off_ms": 1423
+      },
+      {
+        "midi": 66,
+        "velocity": 114,
+        "on_ms": 1380,
+        "off_ms": 1959
+      },
+      {
+        "midi": 69,
+        "velocity": 88,
+        "on_ms": 1990,
+        "off_ms": 2486
+      },
+      {
+        "midi": 62,
+        "velocity": 107,
+        "on_ms": 2420,
+        "off_ms": 2822
+      },
+      {
+        "midi": 65,
+        "velocity": 89,
+        "on_ms": 2860,
+        "off_ms": 3128
+      },
+      {
+        "midi": 59,
+        "velocity": 116,
+        "on_ms": 3180,
+        "off_ms": 3762
+      },
+      {
+        "midi": 64,
+        "velocity": 96,
+        "on_ms": 3720,
+        "off_ms": 4290
+      }
     ]
-  },
-  "measured_50ms": {
-    "held": [
-      0.6506,
-      0.6506
-    ],
-    "tail": [
-      0.2517,
-      0.6515
-    ]
-  },
-  "sustain_before": [
-    0.6,
-    0.6
-  ],
-  "unplayed_after": [
-    0.6,
-    0.8499
   ],
   "answer": [
-    0,
-    1
-  ],
-  "derivation": "Only legato level and continued brightness fit both probes. At 50 ms the held level stays at 0.60 and brightness rises from 0.60 to 0.85."
+    [
+      2,
+      3,
+      6
+    ],
+    [
+      1,
+      3,
+      5,
+      8
+    ]
+  ]
 }

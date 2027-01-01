@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "ale/comm-speaker-handoff-001"
-version = "ale-20270101.1"
-description = "Who started on the left, and what did they say next?"
+version = "ale-20270102.1"
+description = "Tracking a contestant across two rounds"
 keywords = ["ale", "audio-reasoning", "comm"]
 
 [metadata]
@@ -14,11 +14,11 @@ abilities = ["2.1", "2.2", "3.4"]
 benchmark = "Audio Last Exam"
 status = "pending_evaluation"
 taxonomy_l1 = "Language and Human–Computer Interaction"
-taxonomy_l2 = "Tracking voices across two quiz rounds"
+taxonomy_l2 = "Following speakers across two quiz games"
 ability = "Content decoding"
 modality = "Audio only"
 exploratory = true
-audio_duration_sec = 14
+audio_duration_sec = 17
 video_duration_sec = 0
 sample_rate = 48000
 reward_rule = "1 for a fully correct response, 0 otherwise"

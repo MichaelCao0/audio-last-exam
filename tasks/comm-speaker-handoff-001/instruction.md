@@ -1,19 +1,11 @@
-# Who started on the left, and what did they call out next?
+# Auditory reasoning
 
-You are checking the score sheet for a quiz show. Two contestants call out their answers at the same time. They may switch places between rounds. **Follow the contestant you hear on the left in round one.**
+Listen to the stereo recording in `/workspace/input.wav`. Contestants A, B and C try the microphone in order, three seconds each.
 
-Listen to the 14-second stereo recording in `/workspace/input.wav`. Left and right are from the listener’s perspective.
+Two games follow, starting at 9 and 13 seconds. Each has two 2-second rounds. The same two contestants play both rounds of a game, each calling out one digit at the same time. They may switch sides.
 
-| Time | What you hear |
-|---|---|
-| 0–9 s | Three contestants try the microphone individually. Label them A, B and C in order, three seconds each. |
-| 9–11.5 s | Round one. Two of the contestants each say one digit in English, one on the left and one on the right. |
-| 11.5–14 s | Round two. The same two people call out another pair of digits. |
+In each game, who was on your left in round one? What did that person call out in round two, and from which side?
 
-The two digits in each round are different. Report the following in order.
+## Submission
 
-1. Which contestant was on the left in round one?
-2. What digit did **that contestant** say in round two?
-3. What digit came from **the left** in round two?
-
-If the contestants stayed in place, the last two answers will match. Write a JSON object with only the key `answer` to `/workspace/answer.json`. Its value must be an array containing the contestant letter (A, B or C) followed by two integers from 0 to 9. All three entries must be correct.
+Write a JSON object to `/workspace/answer.json` with only the field `"answer"`. Return two arrays in game order, each containing the contestant letter, the digit as an integer and "L" or "R" from the listener's perspective. All entries must be correct.

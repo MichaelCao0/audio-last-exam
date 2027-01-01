@@ -1,133 +1,81 @@
-"""Nonmelodic polyphony tests. Render calibration, withhold both query outcomes."""
-
-import json
-import wave
-from pathlib import Path
+"""Voice dropout fixtures. All five keys remain down. Mute one occupied slot at note five."""
 
 import numpy as np
 
-FS = 48000
-T = np.arange(3 * FS) / FS
-F = [260, 430, 730, 1130]
-# Slots are ordered by pitch. Each tuple gives trigger order, quietest track, fading track.
-probes = [([1, 3, 2], 2, 1), ([2, 1, 3], 3, 3), ([3, 2, 1], 1, 2), ([1, 3, 2], 2, 3)]
+SR = 48000
+# MIDI note numbers in key-down order, velocities, and the key whose voice is taken.
+CASES = [
+    ([57, 64, 60, 71, 67], [104, 87, 109, 96, 105], 60),
+    ([70, 58, 65, 62, 74], [84, 108, 96, 91, 106], 70),
+    ([63, 72, 55, 67, 60], [107, 96, 83, 101, 92], 67),
+    ([65, 53, 60, 69, 72], [99, 109, 92, 84, 97], 53),
+    ([66, 62, 69, 59, 73], [83, 92, 96, 104, 108], 62),
+]
 
 
-def victim(i, rule):
-    order, quiet, tail = probes[i]
-    return {"oldest": order[0], "quietest": quiet, "released": tail}[rule]
-
-
-def ramp(start, duration):
-    return 0.5 - 0.5 * np.cos(np.pi * np.clip((T - start) / duration, 0, 1))
-
-
-def render(i, rule=None):
-    order, quiet, tail = probes[i]
-    x = np.zeros_like(T)
-    for tag, hz in enumerate(F[:3], 1):
-        y = (0.037 if tag == quiet else 0.145) * ramp(
-            0.3 + 0.46 * order.index(tag), 0.012
+def events(i, case):
+    p, v, lost = case
+    assert len(set(p)) == 5 and lost in p[:4]
+    t = [160, 477 + 13 * i, 890 - 11 * i, 1210 + 8 * i, 1750 + 17 * i]
+    return [
+        dict(
+            midi=n,
+            on_ms=s,
+            off_ms=2640,
+            velocity=a,
+            voice_end_ms=t[-1] if n == lost else 2640,
         )
-        if tag == tail:
-            y *= 1 - 0.48 * ramp(1.52, 0.57)
-        if rule and tag == victim(i, rule):
-            y *= 1 - ramp(2.1, 0.009)
-        x += y * np.sin(2 * np.pi * hz * T + 0.83 * tag)
-    if rule:
-        x += 0.106 * ramp(2.1, 0.009) * np.sin(2 * np.pi * F[3] * T)
-        x *= 1 - ramp(2.71, 0.04)
-    else:
-        x *= 1 - ramp(2.094, 0.006)
-    assert np.max(abs(x)) < 0.95
-    return np.rint(x * 32767).astype("<i2")
-
-
-def readout(x, t):
-    sub = x[round((t - 0.02) * FS) : round((t + 0.02) * FS)] / 32767.0
-    w = np.hanning(len(sub))
-    return (
-        2
-        * abs(np.exp(-2j * np.pi * np.outer(F, np.arange(len(sub)) / FS)) @ (sub * w))
-        / w.sum()
-    )
-
-
-def infer(x):
-    old = 1 + readout(x, 0.52)[:3].argmax()
-    before = readout(x, 2.065)[:3]
-    quiet = 1 + before.argmin()
-    relative = before / readout(x, 1.45)[:3]
-    fade = 1 + relative.argmin()
-    assert np.sum(relative < 0.8) == 1
-    assert np.sort(before)[1] / min(before) > 1.6
-    after = readout(x, 2.37)
-    lost = None
-    if after[3] > 0.05:
-        assert np.sum(after[:3] < 0.003) == 1
-        lost = 1 + after[:3].argmin()
-    return list(map(int, [old, quiet, fade])), None if lost is None else int(lost)
-
-
-def solve(clips):
-    observations = [infer(x) for x in clips]
-    models = [
-        [i for i in range(3) if rule[i] == lost] for rule, lost in observations[:2]
+        for n, s, a in zip(p, t, v)
     ]
-    shared = set(models[0]) & set(models[1])
-    assert len(shared) == 1
-    rule_id = next(iter(shared))
-    return observations, models, [obs[0][rule_id] for obs in observations[2:]]
 
 
-def reproduce():
-    bank = ["oldest", "quietest", "released"]
-    x = np.concatenate([render(i, "released" if i < 2 else None) for i in range(4)])
-    with wave.open("input.wav", "wb") as f:
-        f.setparams((2, 2, FS, 0, "NONE", "not compressed"))
-        f.writeframes(np.repeat(x, 2).astype("<i2").tobytes())
-    with wave.open("input.wav", "rb") as f:
-        clips = list(
-            np.split(np.frombuffer(f.readframes(f.getnframes()), "<i2")[::2], 4)
+def render(log):
+    t = np.arange(SR * 3) / SR
+    out = np.zeros_like(t)
+    for e in log:
+        u = np.maximum(t - e["on_ms"] / 1000, 0)
+        v = e["velocity"] / 110
+        env = (1 - np.exp(-u / 0.012)) * (0.76 + 0.24 * np.exp(-u / 0.43))
+        release = 0.009 if e["voice_end_ms"] < e["off_ms"] else 0.075
+        env *= np.exp(-np.maximum(t - e["voice_end_ms"] / 1000, 0) / release)
+        ph = 2 * np.pi * 440 * 2 ** ((e["midi"] - 69) / 12) * u
+        # Detuned reeds with a softer third harmonic and a decaying attack spectrum.
+        osc = np.sin(ph) + 0.33 * np.sin(ph * 1.0027 + 0.35)
+        osc += sum(
+            np.sin(k * ph + 0.19 * k)
+            * (0.45 + 0.45 * np.exp(-u / 0.16)) ** (k - 1)
+            / k**0.64
+            for k in range(2, 9)
         )
-    obs, models, answer = solve(clips)
-    assert all(len(s) == 2 for s in models)
-    controls = {}
-    for rule in bank:
-        pack = [render(i, rule) for i in [0, 1]] + clips[2:]
-        pred = solve(pack)[2]
-        measured = [infer(render(i, rule))[1] for i in [2, 3]]
-        assert pred == measured
-        controls[rule] = pred
-    assert len(set(map(tuple, controls.values()))) == 3
-    report = dict(
-        hz=F,
-        probes=probes,
-        measured_order_weak_release_and_loss=obs,
-        compatible=[[bank[i] for i in m] for m in models],
-        same_queries_different_calibration=controls,
-        answer=answer,
-    )
-    print(report)
-    Path("record.json").write_text(json.dumps(report, indent=2) + "\n")
+        out += osc * v * env
+    y = np.tanh(out * 0.32)
+    y[-2400:] *= np.linspace(1, 0, 2400)
+    return y
+
+
+def build():
+    logs = [events(i, case) for i, case in enumerate(CASES)]
+    x = np.concatenate([render(z) for z in logs])
+    pcm = np.rint(x * 0.49 * 32767 / np.max(abs(x))).astype("<i2")
+    answer = []
+    for log in logs:
+        (j,) = [i + 1 for i, e in enumerate(log) if e["voice_end_ms"] < e["off_ms"]]
+        answer.append(j)
+    return np.repeat(pcm[:, None], 2, axis=1), dict(notes=logs, answer=answer)
 
 
 if __name__ == "__main__":
-    import os
-    import tempfile
+    import json
+    import wave
+    from pathlib import Path
 
-    # Rebuild in isolation. Never overwrite a task input or the verification record.
-    ref = Path(__file__).resolve().parents[2] / "environment/assets/input.wav"
-    start = os.getcwd()
-    with tempfile.TemporaryDirectory() as wd:
-        try:
-            os.chdir(wd)
-            reproduce()
-            with wave.open(str(ref), "rb") as a, wave.open("input.wav", "rb") as b:
-                assert a.getparams() == b.getparams()
-                delta = np.frombuffer(a.readframes(a.getnframes()), "<i2").astype(
-                    int
-                ) - np.frombuffer(b.readframes(b.getnframes()), "<i2")
-                assert np.max(np.abs(delta)) <= 1
-        finally:
-            os.chdir(start)
+    folder = Path(__file__).resolve().parents[2]
+    audio, record = build()
+    with wave.open(str(folder / "environment/assets/input.wav")) as f:
+        assert (f.getframerate(), f.getnchannels(), f.getsampwidth()) == (48000, 2, 2)
+        y = np.frombuffer(f.readframes(f.getnframes()), "<i2").reshape(-1, 2)
+    assert audio.shape == y.shape and np.max(abs(audio.astype(int) - y)) <= 1
+    assert (
+        record["answer"] == json.loads((folder / "tests/gt.json").read_text())["answer"]
+    )
+    print(record["answer"])

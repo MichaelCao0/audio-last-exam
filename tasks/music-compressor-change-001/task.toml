@@ -2,23 +2,23 @@ schema_version = "1.4"
 artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
-name = "ale/music-sidechain-repair-001"
-version = "ale-20270101.1"
-description = "Fix the automatic volume dip in a broadcast mix"
+name = "ale/music-compressor-change-001"
+version = "ale-20270102.1"
+description = "Which compressor setting changed?"
 keywords = ["ale", "audio-reasoning", "music"]
 
 [metadata]
-review_id = "music-sidechain-repair-001"
+review_id = "music-compressor-change-001"
 domain = "music"
-abilities = ["1.2.3", "2.1", "3.2"]
+abilities = ["1.2.3", "2.1", "3.2", "3.3"]
 benchmark = "Audio Last Exam"
 status = "pending_evaluation"
 taxonomy_l1 = "Music and Acoustics"
-taxonomy_l2 = "Repairing a stereo sidechain preset"
+taxonomy_l2 = "Diagnosing compressor changes in paired exports"
 ability = "Sound production"
 modality = "Audio only"
 exploratory = true
-audio_duration_sec = 25
+audio_duration_sec = 24
 video_duration_sec = 0
 sample_rate = 48000
 reward_rule = "1 for a fully correct response, 0 otherwise"

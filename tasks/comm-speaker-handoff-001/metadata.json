@@ -6,7 +6,7 @@
     "domain": "comm",
     "chapter": 9,
     "l1": "Language and Human–Computer Interaction",
-    "l2": "Tracking voices across two quiz rounds",
+    "l2": "Following speakers across two quiz games",
     "abilities": [
       "2.1",
       "2.2",
@@ -21,8 +21,8 @@
   },
   "source": {
     "platform": "derived",
-    "id": "audiomnist-brudex-quiz-01",
-    "title": "Two rounds of overlapping English digits",
+    "id": "audiomnist-brudex-quiz-02",
+    "title": "Tracking a contestant across two rounds",
     "url": "https://github.com/soerenab/AudioMNIST/tree/630d7dab4c040882834de6fa21baf9a60372accd/data",
     "room_response": "https://zenodo.org/records/7986447"
   },
@@ -31,14 +31,14 @@
   "assets": [
     {
       "path": "environment/assets/input.wav",
-      "sha256": "d5d2e4e1e8beb2930095ddd03a1e9aa352526d9f301ec684bdeb7ceb0e11d2de",
-      "bytes": 2688044
+      "bytes": 3264044,
+      "sha256": "aa43a0f5f1a8a169094109d829b04eedbf82f7a2a53ad838543f376446d3389e"
     }
   ],
   "processing": {
     "sample_rate_hz": 48000,
     "channels": 2,
-    "audio_duration_s": 14,
+    "audio_duration_s": 17,
     "video_duration_s": 0,
     "input_intervals_s": [
       [
@@ -55,11 +55,19 @@
       ],
       [
         9,
-        11.5
+        11
       ],
       [
-        11.5,
-        14
+        11,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
       ]
     ],
     "interval_convention": "[start,end) in playback order",
@@ -67,24 +75,36 @@
     "mono_mix": false
   },
   "ground_truth_check": {
-    "method": "The first left voice is 19, the second enrollment. Voice 19 says two on the right in round two. Voice 02 says nine on the left.",
+    "method": "Match the first left speaker to a reference, then read the same speaker’s digit and side in the second round of each game.",
     "frames": [],
     "record": "tests/evidence/record.json",
-    "record_sha256": "f92dd18d62347e70cd04c81175523854cad15d73cff27ae3efe5057488f0e5dd",
+    "record_sha256": "45b46429113127743bd681072a5eb68f702ab88d5b0e3fb82927eb5e70823fa5",
     "checks": [
-      "B",
-      2,
-      9
+      [
+        "C",
+        5,
+        "R"
+      ],
+      [
+        "A",
+        9,
+        "L"
+      ]
     ],
     "files": [
       {
         "path": "tests/evidence/audit.md",
-        "bytes": 1621,
-        "sha256": "9e98a17f9b0575cf039791d9cbc0e3fcc3b7f4844158d1623175f6da7d6c6a98"
+        "bytes": 1174,
+        "sha256": "7d9d119c44f99a712155acfba7bbd6eaa1a66c238b5b698e2801c1b851ee4a52"
+      },
+      {
+        "path": "tests/evidence/reproduce.py",
+        "bytes": 3711,
+        "sha256": "a4cc02cbb364040ce3e7dd510f8cf3edaa465c73581b2d7601d9c6604d80358f"
       }
     ]
   },
   "overlapping_tasks": [],
-  "split_group": "audiomnist-brudex-quiz-01",
-  "criterion": "All entries must match in order."
+  "split_group": "audiomnist-brudex-quiz-02",
+  "criterion": "All required entries must be correct and in order."
 }

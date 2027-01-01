@@ -3,22 +3,22 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "ale/comm-meeting-overlap-001"
-version = "ale-20270101.1"
-description = "Who said geometry each time?"
+version = "ale-20270102.1"
+description = "Who said each overlapping word?"
 keywords = ["ale", "audio-reasoning", "comm"]
 
 [metadata]
 review_id = "comm-meeting-overlap-001"
 domain = "comm"
-abilities = ["2.1", "2.2"]
+abilities = ["1.2.2", "1.3", "2.1", "2.2"]
 benchmark = "Audio Last Exam"
 status = "pending_evaluation"
 taxonomy_l1 = "Language and Human–Computer Interaction"
-taxonomy_l2 = "Word attribution during overlapping speech"
+taxonomy_l2 = "Word attribution and onset order in four overlapping pairs"
 ability = "Content decoding"
 modality = "Audio only"
 exploratory = true
-audio_duration_sec = 28.3
+audio_duration_sec = 34
 video_duration_sec = 0
 sample_rate = 48000
 reward_rule = "1 for a fully correct response, 0 otherwise"

@@ -1,7 +1,7 @@
-# Are both tests needed?
+# Separating release tails from held keys
 
-Enumerating the nine rule pairs leaves four compatible pairs after the held test alone, two after the tail test alone, and one after both. See record.json and reproduce.py. The rules for level and brightness differ. Copying the level response into the brightness field fails.
+The two takes use the same pitch sequence and note-on times. Key velocities vary. A transition counts if the second key goes down strictly before the first comes up. The note log records millisecond times. Compare adjacent events within each take. A release tail can be audible after key-up and is insufficient evidence on its own.
 
-A short measurement is sufficient. A second analysis used 40 ms windows centered at 0.33 s, 3.15 s and a settled reference at 0.74 s. The measured RMS values were approximately 0.120, 0.047 and 0.110. The high-frequency energy fractions were 0.526, 0.531 and 0.488. These windows exclude the switch transient. Both measurements in the first test exceed the settled reference. Only brightness exceeds it in the second. This identifies the level rule as legato and the brightness rule as continue. The pending event itself is never played.
+The monophonic synth gives the most recently pressed key priority. A continuous gate preserves the filter envelope, while a fresh gate starts a new attack. Both takes contain adjacent notes with and without overlap. Some transitions are played alike in both takes, so a simple difference between the two takes cannot label them all.
 
-This tests a small specified state machine. Short-window analysis is a valid solution, so the task should not be treated as evidence of general synthesizer reverse engineering.
+Run `python reproduce.py` with NumPy to check the render and key timings.

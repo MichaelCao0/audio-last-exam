@@ -1,0 +1,120 @@
+{
+  "task_id": "music-compressor-change-001",
+  "status": "pending_evaluation",
+  "review_id": "music-compressor-change-001",
+  "classification": {
+    "domain": "music",
+    "chapter": 8,
+    "l1": "Music and Acoustics",
+    "l2": "Diagnosing compressor changes in paired exports",
+    "abilities": [
+      "1.2.3",
+      "2.1",
+      "3.2",
+      "3.3"
+    ],
+    "ability_names": [
+      "Subtle acoustic differences",
+      "Linking cues over time",
+      "Applying domain knowledge",
+      "Reconstructing actions"
+    ],
+    "skill": "Sound production"
+  },
+  "source": {
+    "platform": "generated",
+    "id": "compressor-ab-02",
+    "title": "Which compressor setting changed?"
+  },
+  "modality": "Audio only",
+  "exploratory": true,
+  "assets": [
+    {
+      "path": "environment/assets/input.wav",
+      "bytes": 4608044,
+      "sha256": "4fb1a0acafa0476d02ed8309dbc7bb9245a96266eb9aa03bab476f3d1fabce22"
+    }
+  ],
+  "processing": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "audio_duration_s": 24,
+    "video_duration_s": 0,
+    "input_intervals_s": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        21,
+        24
+      ]
+    ],
+    "interval_convention": "[start,end) in playback order",
+    "video_audio_streams": 0,
+    "mono_mix": false
+  },
+  "ground_truth_check": {
+    "method": "Compare each pair of logged settings. Report the only changed control and the direction of its numerical change.",
+    "frames": [],
+    "record": "tests/evidence/record.json",
+    "record_sha256": "15268fb4eec0aa311da7c04e6f4dbaae8538ab097ce925258ef656d91ef193aa",
+    "checks": [
+      [
+        "ratio",
+        "up"
+      ],
+      [
+        "threshold",
+        "down"
+      ],
+      [
+        "release",
+        "down"
+      ],
+      [
+        "attack",
+        "up"
+      ]
+    ],
+    "files": [
+      {
+        "path": "tests/evidence/audit.md",
+        "bytes": 882,
+        "sha256": "da5c66ef2575cf608f68bf035d8ddc2f24c7cccdfd948564487942272b944367"
+      },
+      {
+        "path": "tests/evidence/reproduce.py",
+        "bytes": 4469,
+        "sha256": "2e4f96e7e179c177064433afa449f5265d785bdba99707d525a43421fb63b28e"
+      }
+    ]
+  },
+  "overlapping_tasks": [],
+  "split_group": "compressor-ab-02",
+  "criterion": "All required entries must be correct and in order."
+}

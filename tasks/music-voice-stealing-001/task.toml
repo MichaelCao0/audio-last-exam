@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "ale/music-voice-stealing-001"
-version = "ale-20270101.1"
-description = "Which sound will the keyboard cut off?"
+version = "ale-20270102.1"
+description = "Which held note was cut short?"
 keywords = ["ale", "audio-reasoning", "music"]
 
 [metadata]
@@ -14,11 +14,11 @@ abilities = ["2.1", "2.2", "3.2"]
 benchmark = "Audio Last Exam"
 status = "pending_evaluation"
 taxonomy_l1 = "Music and Acoustics"
-taxonomy_l2 = "Inferring a keyboard voice allocation rule"
+taxonomy_l2 = "Identifying lost voices in held chords"
 ability = "Sound production"
 modality = "Audio only"
 exploratory = true
-audio_duration_sec = 12
+audio_duration_sec = 15
 video_duration_sec = 0
 sample_rate = 48000
 reward_rule = "1 for a fully correct response, 0 otherwise"

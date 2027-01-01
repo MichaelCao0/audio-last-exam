@@ -194,9 +194,9 @@
 | [`music-tap-dance-001`](music-tap-dance-001/) | [硬底舞鞋](music-tap-dance-001/instruction.md) | 细小时序差异<br>多声源追踪及关联<br>密集事件注意与处理 | 纯音频 · 11 s | 9.0–20.0 | [核验](music-tap-dance-001/metadata.json) · 探索 |
 | [`music-nonet-seating-001`](music-nonet-seating-001/) | [混合九重奏中的乐器位置](music-nonet-seating-001/instruction.md) | 细小空间差异<br>多声源追踪及关联<br>跨领域知识关联<br>空间环境重建 | 音频与静态图片 · 30 s | 1820–1850 | [核验](music-nonet-seating-001/metadata.json) · 探索 |
 | [`music-wind-seating-001`](music-wind-seating-001/) | [管乐九重奏中的乐器位置](music-wind-seating-001/instruction.md) | 细小空间差异<br>多声源追踪及关联<br>跨领域知识关联<br>空间环境重建 | 音频与静态图片 · 80 s | 2960–3040 | [核验](music-wind-seating-001/metadata.json) · 探索 |
-| [`music-voice-stealing-001`](music-voice-stealing-001/) | [按下第四个键，哪个音会消失？](music-voice-stealing-001/instruction.md) | 跨时间关联<br>多声源追踪及关联<br>跨领域知识关联 | 纯音频 · 12 s | 合成试音 | [核验](music-voice-stealing-001/metadata.json) · 探索 |
-| [`music-sidechain-repair-001`](music-sidechain-repair-001/) | [直播调音台的自动压低功能怎么修？](music-sidechain-repair-001/instruction.md) | 细小声学差异<br>跨时间关联<br>跨领域知识关联 | 纯音频 · 25 s | 合成试音 | [核验](music-sidechain-repair-001/metadata.json) · 探索 |
-| [`music-envelope-retrigger-001`](music-envelope-retrigger-001/) | [连按第二键，声音还会重新变响吗？](music-envelope-retrigger-001/instruction.md) | 细小声学差异<br>跨时间关联<br>跨领域知识关联 | 纯音频 · 4 s | 合成试音 | [核验](music-envelope-retrigger-001/metadata.json) · 探索 |
+| [`music-voice-stealing-001`](music-voice-stealing-001/) | [按下第五个键时哪个音被截断？](music-voice-stealing-001/instruction.md) | 跨时间关联<br>多声源追踪及关联<br>跨领域知识关联 | 纯音频 · 15 s | 合成试音 | [核验](music-voice-stealing-001/metadata.json) · 探索 |
+| [`music-compressor-change-001`](music-compressor-change-001/) | [混音师调整了压缩器的哪个参数？](music-compressor-change-001/instruction.md) | 细小声学差异<br>跨时间关联<br>跨领域知识关联<br>行为过程重建 | 纯音频 · 24 s | 合成试音 | [核验](music-compressor-change-001/metadata.json) · 探索 |
+| [`music-envelope-retrigger-001`](music-envelope-retrigger-001/) | [合成器演奏中哪些按键有重叠？](music-envelope-retrigger-001/instruction.md) | 细小时序差异<br>细小声学差异<br>跨时间关联<br>跨领域知识关联<br>行为过程重建 | 纯音频 · 10 s | 合成试音 | [核验](music-envelope-retrigger-001/metadata.json) · 探索 |
 
 <a id="comm"></a>
 ### 语言与人机交互 · 12 题
@@ -215,8 +215,8 @@
 | [`comm-keyboard-text-003`](comm-keyboard-text-003/) | [两把键盘同时打字](comm-keyboard-text-003/instruction.md) | 极短瞬态<br>细小时序差异<br>细小声学差异<br>多声源追踪及关联<br>跨领域知识关联<br>行为过程重建 | 纯音频 · 2.297 s | 1.19–3.487 · 2 轨 | [核验](comm-keyboard-text-003/metadata.json) · 探索 |
 | [`comm-rotary-dial-001`](comm-rotary-dial-001/) | [旋转拨号盘](comm-rotary-dial-001/instruction.md) | 细小时序差异<br>密集事件注意与处理<br>跨领域知识关联<br>行为过程重建 | 音频与开头画面 · 20.08 s<br>画面 2.5 s | 0.4–20.48 | [核验](comm-rotary-dial-001/metadata.json) · 常规 |
 | [`comm-scroll-divider-001`](comm-scroll-divider-001/) | [滚轮与跨页时刻](comm-scroll-divider-001/instruction.md) | 细小时序差异<br>跨时间关联<br>密集事件注意与处理<br>规律与物理推断 | 全程音视频 · 3.167 s | 1.983–5.15 | [核验](comm-scroll-divider-001/metadata.json) · 探索 |
-| [`comm-speaker-handoff-001`](comm-speaker-handoff-001/) | [第一轮在左边的选手，第二轮报了几？](comm-speaker-handoff-001/instruction.md) | 跨时间关联<br>多声源追踪及关联<br>空间环境重建 | 纯音频 · 14 s | 受控混音 | [核验](comm-speaker-handoff-001/metadata.json) · 探索 |
-| [`comm-meeting-overlap-001`](comm-meeting-overlap-001/) | [会议中两次说出 geometry 的分别是谁？](comm-meeting-overlap-001/instruction.md) | 跨时间关联<br>多声源追踪及关联 | 纯音频 · 28.3 s | 真实会议 | [核验](comm-meeting-overlap-001/metadata.json) · 探索 |
+| [`comm-speaker-handoff-001`](comm-speaker-handoff-001/) | [跟踪两场抢答赛中第一轮在左侧的选手](comm-speaker-handoff-001/instruction.md) | 跨时间关联<br>多声源追踪及关联<br>空间环境重建 | 纯音频 · 17 s | 受控混音 | [核验](comm-speaker-handoff-001/metadata.json) · 探索 |
+| [`comm-meeting-overlap-001`](comm-meeting-overlap-001/) | [重叠的词分别是谁说的，哪个先开始？](comm-meeting-overlap-001/instruction.md) | 细小时序差异<br>掩蔽下的弱声<br>跨时间关联<br>多声源追踪及关联 | 纯音频 · 34 s | 真实会议 | [核验](comm-meeting-overlap-001/metadata.json) · 探索 |
 
 <a id="forensics"></a>
 ### 安全取证与鉴真 · 13 题

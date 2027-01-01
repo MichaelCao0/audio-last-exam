@@ -1,131 +1,84 @@
-"""Reproduce the two switch tests and audit all nine state-machine pairs."""
-
-import json
-import wave
-from itertools import product
-from pathlib import Path
+"""Original mono lead synth. Score key overlap from the event log, independent of audio."""
 
 import numpy as np
 
-FS = 48000
-t = np.arange(2 * FS) / FS
+SR = 48000
+NOTES = [57, 64, 60, 66, 69, 62, 65, 59, 64]
+START = [180, 590, 1060, 1380, 1990, 2420, 2860, 3180, 3720]
+# Signed duration from next note-on to previous note-off, in milliseconds.
+GATES = [[-46, 64, 32, -35, -51, 48, -43, -28], [52, -44, 43, -31, 66, -38, -52, 42]]
+VELOCITY = [
+    [97, 86, 113, 94, 106, 96, 114, 79, 109],
+    [101, 96, 90, 114, 88, 107, 89, 116, 96],
+]
 
 
-def normal(u):
-    return np.where(
-        u < 0, 0, np.where(u < 0.2, 5 * u, np.maximum(0.60, 1 - 2 * (u - 0.2)))
-    )
-
-
-def env(rule, test):
-    # Seconds from start of a 2 s take.
-    base = normal(t - 0.2)
-    event = {"held": 0.28, "tail": 1.1, "forecast": 0.9}[test]
-    if test == "tail":
-        base = np.where(t < 0.9, base, np.maximum(0, 0.6 - (t - 0.9)))
-    if rule == "L" and test != "tail":
-        out = base
-    else:
-        initial = 0.4 if test != "forecast" else 0.6
-        offset = initial / 5 if rule == "C" else 0
-        attack = normal(t - event + offset)
-        ramp = np.clip((t - event) / 0.006, 0, 1)
-        out = base * (1 - ramp) + attack * ramp
-    return out * np.clip((1.85 - t) / 0.30, 0, 1)
-
-
-def render(vol, bright, test):
-    def shape(x):
-        return np.convolve(x, np.hanning(241) / 120, "same")
-
-    v, h = shape(env(vol, test)), shape(env(bright, test))
-    share = 0.08 + 0.68 * h
-    ph = 2 * np.pi * 200 * t
-    low = np.sin(ph)
-    high = (np.sin(5 * ph) + 0.6 * np.sin(8 * ph)) / np.sqrt(1 + 0.6**2)
-    y = 0.26 * v * (np.sqrt(1 - share) * low + np.sqrt(share) * high)
-    assert np.max(abs(y)) < 0.95
-    return np.rint(y * 32767).astype("<i2")
-
-
-def measure(y, time):
-    k = round(time * FS)
-    x = y[k - 480 : k + 480].astype(float) / 32767
-    p = abs(np.fft.rfft(x * np.hanning(len(x)))) ** 2
-    share = sum(p[13:]) / sum(p)
-    return np.array([np.sqrt(2 * np.mean(x * x)) / 0.26, (share - 0.08) / 0.68])
-
-
-def reproduce():
-    chosen = "LC"
-    pcm = {
-        a + b: {s: render(a, b, s) for s in ["held", "tail", "forecast"]}
-        for a, b in product("RCL", repeat=2)
-    }
-    takes = pcm[chosen]
-    path = Path("input.wav")
-    with wave.open(str(path), "wb") as f:
-        f.setparams((2, 2, FS, 0, "NONE", "not compressed"))
-        f.writeframes(
-            np.repeat(np.concatenate([takes["held"], takes["tail"]]), 2)
-            .astype("<i2")
-            .tobytes()
+def events(i, gates):
+    return [
+        dict(
+            midi=p,
+            velocity=VELOCITY[i][j],
+            on_ms=t,
+            off_ms=START[j + 1] + gates[j] if j < len(gates) else 4290,
         )
-    with wave.open(str(path), "rb") as f:
-        z = np.frombuffer(f.readframes(f.getnframes()), "<i2")[::2]
-    observed = dict(zip(["held", "tail"], np.split(z, 2)))
-    options = {}
-    expected = {"R": -1, "C": 1, "L": 0}
+        for j, (p, t) in enumerate(zip(NOTES, START))
+    ]
 
-    def decide(m):
-        return np.sign(np.round((m - 0.6) * 10)).astype(int).tolist()
 
-    for pair, v in pcm.items():
-        y = measure(v["forecast"], 0.95)
-        assert decide(y) == [expected[x] for x in pair], (pair, y)
-    for sel in [["held"], ["tail"], ["held", "tail"]]:
-        choices = [
-            pair
-            for pair, v in pcm.items()
-            if all(np.max(abs(v[s].astype(int) - observed[s])) <= 1 for s in sel)
-        ]
-        options["+".join(sel)] = choices
-    assert (
-        options["held+tail"] == [chosen]
-        and min(len(options["held"]), len(options["tail"])) > 1
+def truth(log):
+    return [
+        j + 1 for j, (a, b) in enumerate(zip(log, log[1:])) if b["on_ms"] < a["off_ms"]
+    ]
+
+
+def render(log):
+    t = np.arange(5 * SR) / SR
+    on = np.array([e["on_ms"] for e in log]) / 1000
+    off = np.array([e["off_ms"] for e in log]) / 1000
+    key = np.searchsorted(on, t, side="right") - 1
+    pitch = np.array([e["midi"] for e in log])[np.maximum(0, key)]
+    level = np.array([e["velocity"] for e in log])[np.maximum(0, key)] / 105
+    # Last-key priority. The amplitude and filter EG restart only on a new gate.
+    start = np.maximum.accumulate(np.where(np.r_[True, off[:-1] <= on[1:]], on, 0))
+    age = np.maximum(t - start[key], 0)
+    vel = np.convolve(level**0.85, np.hanning(385) / 192, mode="same")
+    a = (1 - np.exp(-age / 0.009)) * (0.75 + 0.25 * np.exp(-age / 0.091))
+    a *= np.exp(-np.maximum(t - off[key], 0) / 0.135)
+    bright = 0.34 + 0.60 * np.exp(-age / 0.088) + 0.042 * np.sin(2 * np.pi * 3.1 * t)
+    f = 440 * 2 ** ((pitch - 69 + 0.046 * np.sin(2 * np.pi * 5.1 * t)) / 12)
+    phase = 2 * np.pi * np.cumsum(f) / SR
+    y = sum(
+        bright ** (k - 1)
+        * (np.sin(k * phase) + 0.42 * np.sin(k * phase * 1.0032 + 0.32))
+        / (k**0.79)
+        for k in range(1, 13)
     )
-    report = dict(
-        rules={"R": "reset", "C": "continue attack from current", "L": "legato"},
-        pair=chosen,
-        compatible=options,
-        measured_50ms={
-            s: measure(observed[s], time).round(4).tolist()
-            for s, time in [("held", 0.33), ("tail", 1.15)]
-        },
-        sustain_before=measure(takes["forecast"], 0.85).round(4).tolist(),
-        unplayed_after=measure(takes["forecast"], 0.95).round(4).tolist(),
-        answer=decide(measure(takes["forecast"], 0.95)),
+    y = np.tanh(y * a * vel * 0.76)
+    y[-4800:] *= np.linspace(1, 0, 4800)
+    return y
+
+
+def build():
+    logs = [events(i, g) for i, g in enumerate(GATES)]
+    x = np.concatenate([render(log) for log in logs])
+    pcm = np.rint(x * 0.39 * 32767 / np.max(abs(x))).astype("<i2")
+    return np.repeat(pcm[:, None], 2, axis=1), dict(
+        notes=logs, answer=[truth(log) for log in logs]
     )
-    print(report)
-    Path("record.json").write_text(json.dumps(report, indent=2) + "\n")
 
 
 if __name__ == "__main__":
-    import os
-    import tempfile
+    import json
+    import wave
+    from pathlib import Path
 
-    # Rebuild in isolation. Never overwrite a task input or the verification record.
-    ref = Path(__file__).resolve().parents[2] / "environment/assets/input.wav"
-    start = os.getcwd()
-    with tempfile.TemporaryDirectory() as wd:
-        try:
-            os.chdir(wd)
-            reproduce()
-            with wave.open(str(ref), "rb") as a, wave.open("input.wav", "rb") as b:
-                assert a.getparams() == b.getparams()
-                delta = np.frombuffer(a.readframes(a.getnframes()), "<i2").astype(
-                    int
-                ) - np.frombuffer(b.readframes(b.getnframes()), "<i2")
-                assert np.max(np.abs(delta)) <= 1
-        finally:
-            os.chdir(start)
+    folder = Path(__file__).resolve().parents[2]
+    audio, record = build()
+    with wave.open(str(folder / "environment/assets/input.wav")) as f:
+        assert (f.getframerate(), f.getnchannels(), f.getsampwidth()) == (48000, 2, 2)
+        y = np.frombuffer(f.readframes(f.getnframes()), "<i2").reshape(-1, 2)
+    assert audio.shape == y.shape and np.max(abs(audio.astype(int) - y)) <= 1
+    assert (
+        record["answer"] == json.loads((folder / "tests/gt.json").read_text())["answer"]
+    )
+    print(record["answer"])
